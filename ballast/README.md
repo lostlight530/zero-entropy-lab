@@ -29,7 +29,7 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 ## 当前入口
 
-- 最新 Daily: [2026-11-28 Kafka transaction finalization timeout and producer fencing versus exact external effect and LSO visibility](records/2026-11-28.md)
+- 最新 Daily: [2026-11-29 SQLite deferred constraint failure versus transaction survival and committed effect](records/2026-11-29.md)
 - 当前月度事实源: [2026-11](records/2026-11.md)
 - 最新特殊专题: [2026-11-25 Git LFS 对象上传重试与 digest 验证](special/2026-11-25-github-lfs-retry-object.md)
 - 当前 Special inventory: 30 (original 9 + 21 retrospective mappings verified 2026-11-27; no new controlled experiment or independent window)
@@ -889,3 +889,8 @@ November 22 NATIVE Daily / 22 bounded research windows; existing non-overlapping
 [Current synthetic source](tools/research_actions_rerun_effect_identity_2026_11_22.js) and [exact stdout ledger](evidence/2026-11-22-actions-rerun-effect.json) now contain 51 authored trials, 51/51 shared-contract verifier agreements and 27/27 adversarial assertions, zero real effects
 
 Historical first-43-case source and evidence are retained in original Git commit `f608ab03a8ae5eedb045b246c5c6850c066caf26`, no additional Daily/research-window credit, November remains 22 NATIVE dates, CASE/METHOD/NOTES/Special/Audit/durable finding +0, full Python checker/native Node/real sink NOT_EXECUTED
+
+
+## Ballast current-state advance — 2026-11-29
+
+One original bounded local Python/SQLite experiment, 3 scenarios and 11 primitive observations, 2 COMMIT errors with transaction still open, 3 reopen controls, separate reader and retained-output verifier; no external effect sink or independent authorization authority; PARTIAL / EVIDENCE_INSUFFICIENT, full native checker NOT_EXECUTED, no CASE/METHOD/NOTES/Audit/Special promotion
