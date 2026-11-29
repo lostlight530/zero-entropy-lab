@@ -7,7 +7,7 @@ for scenario in ['repair_same_transaction','explicit_rollback','valid_first_comm
         w.execute('PRAGMA foreign_keys=ON'); w.executescript('CREATE TABLE parent(id INTEGER PRIMARY KEY); CREATE TABLE effect(id TEXT PRIMARY KEY, pid INTEGER REFERENCES parent(id) DEFERRABLE INITIALLY DEFERRED);')
         def snap(event,error=None):
             rows.append(dict(scenario=scenario,event=event,in_transaction=w.in_transaction,writer=w.execute('SELECT id,pid FROM effect ORDER BY id').fetchall(),reader=v.execute('SELECT id,pid FROM effect ORDER BY id').fetchall(),error=error))
-        w.execute('BEGIN')
+        w.execute('BEGIN');
         if scenario=='valid_first_commit': w.execute('INSERT INTO parent VALUES(7)')
         w.execute("INSERT INTO effect VALUES('op-A',7)"); snap('insert')
         try: w.execute('COMMIT'); snap('commit')
