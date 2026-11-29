@@ -1,0 +1,144 @@
+{
+  "run": "BALLAST-20261129-SQLITE-DEFERRED-FK-01",
+  "start": "2026-11-29T02:42:03.426301+00:00",
+  "end": "2026-11-29T02:42:03.443025+00:00",
+  "elapsed_ms": 16.7,
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "rows": [
+    {
+      "scenario": "repair_same_transaction",
+      "event": "insert",
+      "in_transaction": true,
+      "writer": [
+        [
+          "op-A",
+          7
+        ]
+      ],
+      "reader": [],
+      "error": null
+    },
+    {
+      "scenario": "repair_same_transaction",
+      "event": "commit_error",
+      "in_transaction": true,
+      "writer": [
+        [
+          "op-A",
+          7
+        ]
+      ],
+      "reader": [],
+      "error": "SQLITE_CONSTRAINT_FOREIGNKEY"
+    },
+    {
+      "scenario": "repair_same_transaction",
+      "event": "repair_commit",
+      "in_transaction": false,
+      "writer": [
+        [
+          "op-A",
+          7
+        ]
+      ],
+      "reader": [
+        [
+          "op-A",
+          7
+        ]
+      ],
+      "error": null
+    },
+    {
+      "scenario": "repair_same_transaction",
+      "event": "reopen",
+      "reader": [
+        [
+          "op-A",
+          7
+        ]
+      ]
+    },
+    {
+      "scenario": "explicit_rollback",
+      "event": "insert",
+      "in_transaction": true,
+      "writer": [
+        [
+          "op-A",
+          7
+        ]
+      ],
+      "reader": [],
+      "error": null
+    },
+    {
+      "scenario": "explicit_rollback",
+      "event": "commit_error",
+      "in_transaction": true,
+      "writer": [
+        [
+          "op-A",
+          7
+        ]
+      ],
+      "reader": [],
+      "error": "SQLITE_CONSTRAINT_FOREIGNKEY"
+    },
+    {
+      "scenario": "explicit_rollback",
+      "event": "rollback",
+      "in_transaction": false,
+      "writer": [],
+      "reader": [],
+      "error": null
+    },
+    {
+      "scenario": "explicit_rollback",
+      "event": "reopen",
+      "reader": []
+    },
+    {
+      "scenario": "valid_first_commit",
+      "event": "insert",
+      "in_transaction": true,
+      "writer": [
+        [
+          "op-A",
+          7
+        ]
+      ],
+      "reader": [],
+      "error": null
+    },
+    {
+      "scenario": "valid_first_commit",
+      "event": "commit",
+      "in_transaction": false,
+      "writer": [
+        [
+          "op-A",
+          7
+        ]
+      ],
+      "reader": [
+        [
+          "op-A",
+          7
+        ]
+      ],
+      "error": null
+    },
+    {
+      "scenario": "valid_first_commit",
+      "event": "reopen",
+      "reader": [
+        [
+          "op-A",
+          7
+        ]
+      ]
+    }
+  ]
+}
