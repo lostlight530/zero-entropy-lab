@@ -137,14 +137,14 @@ class Cortex:
 
                 last_line = f.readline().decode('utf-8').strip()
                 if not last_line:
-                    return "NEXUS_GENESIS_0000"
+                    raise ValueError("nonempty linked ledger has an empty tail; refusing append")
                 try:
                     return json.loads(last_line).get("hash", "NEXUS_GENESIS_0000")
                 except json.JSONDecodeError:
-                    return "NEXUS_GENESIS_0000"
+                    raise ValueError("linked ledger tail is not valid JSON; refusing append")
         except Exception as e:
             logger.error(f"Failed to read last hash from {filepath}: {e}")
-            return "NEXUS_GENESIS_0000"
+            raise
 
     def _log_to_jsonl(self, category, filename, data):
         """Append one canonical record to the linked text ledger."""
