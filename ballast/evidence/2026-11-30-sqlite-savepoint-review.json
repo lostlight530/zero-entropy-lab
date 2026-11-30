@@ -1,0 +1,92 @@
+{
+  "reviewed_head": "4bbf65699d32f8fa7c07c1a67254ea0b0cddbe64",
+  "logical_date": "2026-11-30",
+  "review_observed_by_utc": "2026-11-30T00:14:28Z",
+  "scope": "same-agent separate maintainer turn; local Python/SQLite replay, not independent external authority",
+  "runtime": {
+    "python": "3.13.5",
+    "sqlite": "3.46.1"
+  },
+  "input_git_blobs": {
+    "producer": "f962483fd9f7f42d2449652a72f41997ac5506a2",
+    "verifier": "cd4cad98dcf799dc9c93afb33c5953a86b7ef4e3",
+    "original": "80f2917b9df94e1b500521ef6f0c298172bd138f"
+  },
+  "review_git_blob": "a30b52c1ca81f7fdd8dd6015033918670e78d703",
+  "replay_git_blob": "9965e3580ec518c81ac10f2344a726e282f75fa3",
+  "commands": [
+    {
+      "entry": "python producer.py > replay.json",
+      "exit": 0
+    },
+    {
+      "entry": "python verifier.py original.json",
+      "exit": 0,
+      "stdout": "PASS scenarios=5 observations=28\nPASS tamper_rejections=7/7"
+    },
+    {
+      "entry": "python verifier.py replay.json",
+      "exit": 0,
+      "stdout": "PASS scenarios=5 observations=28\nPASS tamper_rejections=7/7"
+    },
+    {
+      "entry": "python review.py original.json replay.json",
+      "exit": 0,
+      "stdout": "PASS original=28 replay=28 exact_observations=true\nPASS strict_mutation_rejections=444/444"
+    }
+  ],
+  "old_verifier_accepted_probes": [
+    [
+      0,
+      3,
+      false
+    ],
+    [
+      4,
+      4,
+      [
+        [
+          "T",
+          "A",
+          "I1"
+        ]
+      ]
+    ],
+    [
+      10,
+      3,
+      true
+    ],
+    [
+      20,
+      4,
+      [
+        [
+          "T",
+          "A",
+          "I1"
+        ]
+      ]
+    ],
+    [
+      26,
+      4,
+      [
+        [
+          "T",
+          "A",
+          "I1"
+        ]
+      ]
+    ],
+    [
+      0,
+      1,
+      false
+    ]
+  ],
+  "full_checker": "NOT_EXECUTED: git ls-remote failed DNS; exact complete tree unavailable locally",
+  "external_authority": "NONE",
+  "semantic_contract": "SHARED",
+  "additional_research_credit": 0
+}
