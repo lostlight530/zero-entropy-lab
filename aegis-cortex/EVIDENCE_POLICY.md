@@ -33,6 +33,10 @@ Use:
 
 `SQLITE_WRITE_SUCCESS != LINKED_LEDGER_SYNC_VERIFIED`.
 
+The linked-ledger writer refuses append after an unreadable or malformed JSON tail instead of silently restarting at genesis. Preserve the failed file and inspect custody before recovery; no history repair or database rollback is implied.
+
+当前账本尾行读取或解析失败会阻止追加，不会静默重新起链、自动修复历史或回滚已提交数据库
+
 Hash linkage can support checked local content/linkage integrity; it does not prove source truth, authorship, authorization, or continuous DB↔ledger equivalence.
 
 `LOCAL_LEDGER_LINKAGE_SIGNAL / EXTERNAL_TRUTH_NOT_ESTABLISHED`.
