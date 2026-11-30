@@ -29,7 +29,7 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 ## 当前入口
 
-- 最新 Daily: [2026-11-29 SQLite deferred constraint failure versus transaction survival and committed effect](records/2026-11-29.md)
+- 最新 Daily: [2026-11-30 SQLite nested savepoint release versus durable outer commit and current effect](records/2026-11-30.md)
 - 当前月度事实源: [2026-11](records/2026-11.md)
 - 最新特殊专题: [2026-11-25 Git LFS 对象上传重试与 digest 验证](special/2026-11-25-github-lfs-retry-object.md)
 - 当前 Special inventory: 30 (original 9 + 21 retrospective mappings verified 2026-11-27; no new controlled experiment or independent window)
@@ -894,3 +894,9 @@ Historical first-43-case source and evidence are retained in original Git commit
 ## Ballast current-state advance — 2026-11-29
 
 One original bounded local Python/SQLite experiment, 3 scenarios and 11 primitive observations, 2 COMMIT errors with transaction still open, 3 reopen controls, separate reader and retained-output verifier; no external effect sink or independent authorization authority; PARTIAL / EVIDENCE_INSUFFICIENT, full native checker NOT_EXECUTED, no CASE/METHOD/NOTES/Audit/Special promotion
+
+## Ballast current-state advance — 2026-11-30
+
+[Daily](records/2026-11-30.md): five actual local SQLite scenarios, 28 primitive observations, seven rejected retained-output mutations, nested RELEASE is not outer commit and a later deletion invalidates current completion. One original local research window; no external authority or sink, no CASE/METHOD/NOTES/Special/Audit promotion
+
+[October](records/2026-10.md) and [November](records/2026-11.md) carry forward the 2026-11-30 maintenance cut; 61 proposed dated Daily paths, 60 pre-existing originals plus today's new study, no retroactive experiment credit; current November calendar interval is still open, latest six-date audit through November 24 covers the required cutoff
