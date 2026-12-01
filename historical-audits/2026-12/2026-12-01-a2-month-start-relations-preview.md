@@ -158,3 +158,22 @@
 - Do not remove this pending state merely to present twenty green completions
 - No new source IDs, scientific conclusion promotion, formal data edits or research-system refactor
 - Rollback before acceptance: close the Draft; no production state has been changed by this document
+
+## Post-A1 cloud audit and dependency reconciliation — 2026-12-01
+
+- Reviewer: Cloud Audit / 云端审计 — ChatGPT (GPT-6.2 High, maintainer-designated configuration); separate AI reviewer, not human review.
+- Authorization: maintainer explicitly delegated this original PR's bounded review, supplementation and merge; original Codex author-time preview above remains immutable in meaning.
+- Original Independent A1: [#983](https://github.com/lostlight530/zero-entropy-lab/pull/983), merged with 429 original additions (NUMERIC_MET).
+- A1 merge SHA and freshly observed main: `3eb798dfd3957380f5f40a0a65024925206d9d57`.
+- A1 retained path: `historical-audits/2026-12/2026-12-01-a1-month-start-source-custody.md`.
+- A1 retained blob: `9a03c4014503e3fed62f00cf00ce42b16127ad07`; complete document reread after merge, original PARTIAL / BOUNDED_INHERITANCE and zero December Native credit retained.
+- Original A2 preview head: `d0d7f9e2052da4e824b9ff757938c86389d985bb`; original preview blob: `e719930daa81aa291c50b82d1cee8b9f2f9e47a5`.
+- Rechecked 5/5 listed current input anchors against the nontruncated post-A1 tree; no mismatches. A1 is present at the exact reviewed blob.
+- Current dependency disposition: DEPENDENCY_MET / POST_MERGE_FRESH_READ_VERIFIED. The pending status above is the author-time state, not the current disposition.
+- Current relationship disposition: BOUNDED_DOCUMENTARY_REVIEW / MONTH_TO_DATE_OPEN; not full source recertification or scientific reproduction.
+- Scope judgment: Read retained Aegis A2 and Ballast Daily: publisher cancellation-after-commit and override bypass remain attributed; repair versus rollback shows different durable states in local fixtures. No local Zero incident or production effect claim.
+- December 2–31 remain NOT_DUE; November history and original producer failures remain intact. No new Native, Stage or periodic audit credit.
+- Source-access and execution claims above remain attributed to their original producer; cloud auditor did not rerun native code, external experiments or full test suites (NOT_EXECUTED).
+- New commit must descend from both the reviewed original preview head and the actual A1 merge; no force push or replacement PR.
+- Final head checks and GitHub merge receipt remain separate evidence, to be recorded on this PR after actual observation.
+- Rollback: normal revert of the bounded A2 delivery; do not rewrite A1 or original evidence.
