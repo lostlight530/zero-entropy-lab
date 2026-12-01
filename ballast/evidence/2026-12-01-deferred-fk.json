@@ -1,0 +1,88 @@
+{
+  "executed_at": "2026-12-01T04:07:15.514498+00:00",
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "scope": "local temporary SQLite fixtures; no external effects",
+  "trials": [
+    {
+      "path": "repair",
+      "insert_accepted": true,
+      "writer_before_commit": [
+        [
+          1,
+          7
+        ]
+      ],
+      "reader_before_commit": [],
+      "fk_check": [
+        [
+          "child",
+          1,
+          "parent",
+          0
+        ]
+      ],
+      "commit_error": {
+        "name": "SQLITE_CONSTRAINT_FOREIGNKEY",
+        "message": "FOREIGN KEY constraint failed"
+      },
+      "active_after_failure": true,
+      "writer_after_failure": [
+        [
+          1,
+          7
+        ]
+      ],
+      "reader_after_failure": [],
+      "active_after_resolution": false,
+      "reopened_child": [
+        [
+          1,
+          7
+        ]
+      ],
+      "reopened_parent": [
+        [
+          7
+        ]
+      ],
+      "reopened_fk_check": []
+    },
+    {
+      "path": "rollback",
+      "insert_accepted": true,
+      "writer_before_commit": [
+        [
+          1,
+          7
+        ]
+      ],
+      "reader_before_commit": [],
+      "fk_check": [
+        [
+          "child",
+          1,
+          "parent",
+          0
+        ]
+      ],
+      "commit_error": {
+        "name": "SQLITE_CONSTRAINT_FOREIGNKEY",
+        "message": "FOREIGN KEY constraint failed"
+      },
+      "active_after_failure": true,
+      "writer_after_failure": [
+        [
+          1,
+          7
+        ]
+      ],
+      "reader_after_failure": [],
+      "active_after_resolution": false,
+      "reopened_child": [],
+      "reopened_parent": [],
+      "reopened_fk_check": []
+    }
+  ],
+  "temporary_databases_removed": true
+}
