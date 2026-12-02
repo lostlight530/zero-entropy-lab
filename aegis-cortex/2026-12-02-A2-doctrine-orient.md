@@ -34,6 +34,9 @@ Boundary Violation: NO
 - Original Native A1 [PR #985](https://github.com/lostlight530/zero-entropy-lab/pull/985) merged at 2026-12-02T04:55:09Z; merge commit a40b1ee3f229bf14e3c13280425bbdc366424021.
 - Fresh main a40b1ee3f229bf14e3c13280425bbdc366424021 retains the full input at blob 6d3f6a32f210df74d48f0675fd0c58f20db3eb8c, read back after merge.
 - Input author-time LOCAL_CANDIDATE wording describes its earlier authoring state, not current delivery.
+- Input file: [2026-12-02-A1-reliability-observe.md](2026-12-02-A1-reliability-observe.md).
+- Local Applicability: UNKNOWN; no matching installed SDK/Zero reproduction established.
+- Remaining Uncertainty: nested runtime, compatibility fleet, permission owner and external effect receipts.
 - Native Aegis A2 is not Independent A2; Ballast is a different producer.
 
 ## RISK_CLASSIFICATION
@@ -79,3 +82,4 @@ Maintain separate source provenance, actual execution and later delivery states.
 ## BOUNDARY_CHECK
 Only this new Aegis record is proposed.
 No host code, SQLite/JSONL/hash chain, formal data, historical archive, frontend, Actions, dependency or scheduler change.
+
