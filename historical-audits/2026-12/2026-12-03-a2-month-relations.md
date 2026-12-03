@@ -185,3 +185,17 @@ No runtime, Actions, scheduler, dependency, permission, frontend, formal scienti
 Rollback: normal revert of this new review, preserving original Native/Independent history.
 After merge, verify final original head/additions/merge and retained blob on current main.
 Next daily cycle starts with fresh remote facts rather than yesterday's local working-tree assumptions.
+
+## Three-day reconciliation — corrected on 2026-12-03
+
+This is a later documentary alignment, not another Native execution, original A1/A2 delivery or periodic settlement. Original final-merged PR additions are counted separately; no correction lines backfill an earlier numerical gate.
+
+| Logical date | Original Independent A1 / final additions | Original Independent A2 / final additions | Legal review windows |
+| --- | --- | --- | --- |
+| Dec01 | [#983](https://github.com/lostlight530/zero-entropy-lab/pull/983) / 429 | [#984](https://github.com/lostlight530/zero-entropy-lab/pull/984) / 179 | A1: empty December window, authorized Nov30 exception kept separate; A2: Dec01 |
+| Dec02 | [#988](https://github.com/lostlight530/zero-entropy-lab/pull/988) / 137 | [#989](https://github.com/lostlight530/zero-entropy-lab/pull/989) / 148 | A1: Dec01; A2: Dec01–02 AS_OF |
+| Dec03 | [#993](https://github.com/lostlight530/zero-entropy-lab/pull/993) / 147 | [#994](https://github.com/lostlight530/zero-entropy-lab/pull/994) / 187 | A1: Dec01–02; A2: Dec01–03 AS_OF |
+
+Aegis source-level risks remain distinct from Zero incidents. Ballast Dec01/02 file-backed observations and Dec03 generation-fenced in-memory writes have different storage and failure conditions; memory success does not repair the retained file-permission failure or establish durability.
+
+A merged original PR is delivery evidence only. Historical candidate wording, source dates, failed attempts, unknowns and same-producer limitations remain time-scoped; Dec04 onward and closed-week/month acceptance are not supplied by this correction.
