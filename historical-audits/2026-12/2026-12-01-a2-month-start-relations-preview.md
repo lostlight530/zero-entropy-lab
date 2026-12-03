@@ -1,5 +1,7 @@
 # Independent A2 preview — zero-entropy-lab December month-to-date relations
 
+> Reader clarification — 2026-12-03: the preview/pending wording below describes original authoring time. The same original [A2 PR #984](https://github.com/lostlight530/zero-entropy-lab/pull/984) subsequently merged at 2026-12-01T05:19:12Z, merge `032f1f7043c0aa4dd93c85fa0bf8709c38ed7f4b`. Its retained post-A1 reconciliation governs the later dependency state; merge is not scientific reproduction or independent Human Review. Filename, original text and earlier execution limits are retained.
+
 - Repository: lostlight530/zero-entropy-lab
 - Logical and actual review date: 2026-12-01 Asia/Shanghai
 - Author: Codex, maintainer-requested Independent review; not a Native producer replay
