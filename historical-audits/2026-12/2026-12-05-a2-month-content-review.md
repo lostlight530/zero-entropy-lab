@@ -275,3 +275,11 @@ No rewrite of sealed archive, source history, Jules PR, dependencies, Actions, p
 A2 acceptance and current main retention must be rechecked after its own last write and merge.
 Risk: documentary interpretation remains bounded by named objects and source populations.
 Rollback: normally revert this exact focused delivery; do not force-push or rewrite historical commits.
+
+## Concurrent scheduled lifecycle recheck
+
+After the source cut above, scheduled run [47471800313](https://github.com/lostlight530/zero-entropy-lab/actions/runs/47471800313) advanced main to af5a52532fbb8fc6533e721f7ea90ee6cd2a84ef. Its changed paths do not overlap this A2 or the accepted research outputs.
+Runner compiled39 backend Python files, configured tests completed successfully; expected malformed-ledger/denied-binding controls are not unhandled production errors.
+Final cloud ledger check: entities4096, relations4007, files11, hash records8103, duplicate/dangling/invalid0, hash broken0. Current JSONL was independently parsed and predecessor links checked at this exact main; entities4096/relations4007, duplicate IDs/relations0, invalid0, dangling0.
+Three new archive paths retain exact prior-current blobs; no previously existing archive overwritten. Cognitive projection reports nodes3195/edges238 and FRAGMENTED_3_ORPHANS; this is a differently scoped projection, not an aggregate JSONL count or a dangling-relation failure. No topology repair is asserted.
+The own branch is advanced by a two-parent cloud merge commit using the latest main tree plus this A2 only, without force push; new head checks and postmerge retention remain required. The prior source cut is preserved rather than silently redated.
