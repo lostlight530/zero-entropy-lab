@@ -80,3 +80,17 @@ W49 and December remain OPEN. No weekly/monthly FINAL, D-series or Independent t
 
 ## BOUNDARY_CHECK
 Only this new orientation record; no host runtime, archives, dependencies, Actions, permissions or frontend change.
+
+## Same-day cloud continuation — five-day reliability boundary
+
+ChatGPT cloud reviewer, 2026-12-05; the original Native A2 identity and NO_HOST_PROMOTION remain unchanged.
+
+- [Dec01 A2](2026-12-01-A2-doctrine-orient.md): transaction selection/copy/pointer/outcome receipts are separate; release acceptance is not local reliability.
+- [Dec02 A2](2026-12-02-A2-doctrine-orient.md): exact denial survives later default changes only if decision and scope survive save/restore; #995 repaired earlier author-time metadata, not host behavior.
+- [Dec03 A2](2026-12-03-A2-doctrine-orient.md): allocation limits, live resource ownership and terminal completion are distinct checks.
+- [Dec04 A2](2026-12-04-A2-doctrine-orient.md): authenticated principal, authorization, retry identity and effect outcome must not be collapsed; #1001 retained external-risk scope.
+- Dec05: invocation membership and explicit/default policy provenance refine replay eligibility. The ADK duplicate guard tolerates missing invocation IDs while anchor selection filters mismatched IDs when current ID is present; compatibility does not establish authority.
+
+Proposed risk control: combine the current generation predicate with request digest and authenticated scope at the effect boundary. The same-day [Ballast owner](../ballast/records/2026-12-05.md) contains a synthetic SQLite comparison; it is a separate authored fixture, not kernel evidence or proof of independently enforced authority. A lost response remains unresolved until authoritative effect readback even if all local recovery predicates pass.
+
+EXTERNAL_RISK / LOCAL_INCIDENT_NOT_ESTABLISHED / EXISTING_DEFENSE_NOT_ASSESSED / MEASURED_EFFECTIVENESS_NOT_ESTABLISHED. No host mutation, external SDK execution, adoption or new Native/period credit.
