@@ -594,19 +594,19 @@
     "huggingface/smolagents": {
       "documents": {
         "README.md": {
-          "blob_sha": "5791ceb568926613f92891e81fdd3ea1c508e1bd",
-          "commit_sha": "474bb3314bb6b6e18d8a743f5f6582c06dd3b6e2",
-          "content_hash": "7ebffce05a57928182fc5e1d1efd67d59650e3aa98a5665aed508d14bf83af12",
+          "blob_sha": "7f6b4f3b40ae1a69c113a64897cf2919663300e2",
+          "commit_sha": "628ee5c0cba8f778d2032a16a050d72d174b88ac",
+          "content_hash": "ec0b437265d33e508859c29de9caa40a28dab654ed434e441482d63984cf8314",
           "entity_id": "doc_huggingface_smolagents_readme_md_7c8af38d981a",
-          "observed_blob_sha": "5791ceb568926613f92891e81fdd3ea1c508e1bd",
-          "observed_commit_sha": "474bb3314bb6b6e18d8a743f5f6582c06dd3b6e2",
-          "observed_tree_sha": "575ed476d68b69a79e8d4576ed9febd0e11a1183",
-          "output": "current/memory-context-sandbox/huggingface_smolagents/README.md__5791ceb56892__474bb3314bb6.md",
-          "sha": "5791ceb568926613f92891e81fdd3ea1c508e1bd",
-          "tree_sha": "575ed476d68b69a79e8d4576ed9febd0e11a1183"
+          "observed_blob_sha": "7f6b4f3b40ae1a69c113a64897cf2919663300e2",
+          "observed_commit_sha": "628ee5c0cba8f778d2032a16a050d72d174b88ac",
+          "observed_tree_sha": "4a0c28daeb20141e0447adaaf733ca95f1d60c86",
+          "output": "current/memory-context-sandbox/huggingface_smolagents/README.md__7f6b4f3b40ae__628ee5c0cba8.md",
+          "sha": "7f6b4f3b40ae1a69c113a64897cf2919663300e2",
+          "tree_sha": "4a0c28daeb20141e0447adaaf733ca95f1d60c86"
         }
       },
-      "last_checked_at": "2026-11-27T03:51:44.189397+00:00"
+      "last_checked_at": "2026-12-05T03:11:54.717832+00:00"
     },
     "huggingface/transformers": {
       "documents": {
@@ -1094,16 +1094,16 @@
           "tree_sha": "66a2fed90c04fe84391e39e5b379c5fcb47c8d0c"
         },
         "docs/decisions/0036-dotnet-hosting-protocol-helpers.md": {
-          "blob_sha": "7f728eb3f988dc720fa88957ab22636564a381fb",
-          "commit_sha": "7bca1df23ea97b778dd5cd7a50d9db8d1ef832db",
-          "content_hash": "60983715f692f2a2a881820f7d251cd0416c7a72d9cf14fbd869410cac3c8329",
+          "blob_sha": "20bef668a145dd1b52e2b2390226ca7443369262",
+          "commit_sha": "567e4d458b59b83ac9b19088a43a2853094c6df1",
+          "content_hash": "7f6b25ba6614062b4bf0b5a50b261332e7f6418666580b8814d95aad4981cddc",
           "entity_id": "external_doc_microsoft_agent_framework_docs_decisions_0036_dotnet_hosting_protocol_helpers_md",
-          "observed_blob_sha": "7f728eb3f988dc720fa88957ab22636564a381fb",
-          "observed_commit_sha": "7bca1df23ea97b778dd5cd7a50d9db8d1ef832db",
-          "observed_tree_sha": "9a6726ccfaccb5119a0fbac2bcdd762e615013bf",
-          "output": "current/agent-runtime/microsoft_agent_framework/docs__decisions__0036-dotnet-hosting-protocol-helpers.md__7f728eb3f988__7bca1df23ea9.md",
-          "sha": "7f728eb3f988dc720fa88957ab22636564a381fb",
-          "tree_sha": "9a6726ccfaccb5119a0fbac2bcdd762e615013bf"
+          "observed_blob_sha": "20bef668a145dd1b52e2b2390226ca7443369262",
+          "observed_commit_sha": "567e4d458b59b83ac9b19088a43a2853094c6df1",
+          "observed_tree_sha": "608a221ad8cc7dc88ea91c3a90fb99ae3859738f",
+          "output": "current/agent-runtime/microsoft_agent_framework/docs__decisions__0036-dotnet-hosting-protocol-helpers.md__20bef668a145__567e4d458b59.md",
+          "sha": "20bef668a145dd1b52e2b2390226ca7443369262",
+          "tree_sha": "608a221ad8cc7dc88ea91c3a90fb99ae3859738f"
         },
         "docs/decisions/0037-feature-usage-bitmask-user-agent.md": {
           "blob_sha": "9a0b0b14e8bb5a920c65861ada321534c5fdc905",
@@ -1202,16 +1202,16 @@
           "tree_sha": "9a6726ccfaccb5119a0fbac2bcdd762e615013bf"
         },
         "docs/decisions/0045-shared-agent-session-store.md": {
-          "blob_sha": "39d9d3fab725746f3574cde3f6b466f4f6e47a14",
-          "commit_sha": "ceb98a7ac8b24d7a6ea24df255f1cfafbf710317",
-          "content_hash": "5c5f6613927ca9c696db0aeee3ae734577ee4d9c34fef03b07951a35440fc057",
+          "blob_sha": "45b559cee1f068df1a046dee4ef4a22f50ee757b",
+          "commit_sha": "567e4d458b59b83ac9b19088a43a2853094c6df1",
+          "content_hash": "b3b98241d069d5013878590aef7ea8b864f26fd5d17a931fc79557edfe841ef6",
           "entity_id": "external_doc_microsoft_agent_framework_docs_decisions_0045_shared_agent_session_store_md",
-          "observed_blob_sha": "39d9d3fab725746f3574cde3f6b466f4f6e47a14",
-          "observed_commit_sha": "ceb98a7ac8b24d7a6ea24df255f1cfafbf710317",
-          "observed_tree_sha": "a8161eb77eda15f969ef3a7783c73fd058533cb7",
-          "output": "current/agent-runtime/microsoft_agent_framework/docs__decisions__0045-shared-agent-session-store.md__39d9d3fab725__ceb98a7ac8b2.md",
-          "sha": "39d9d3fab725746f3574cde3f6b466f4f6e47a14",
-          "tree_sha": "a8161eb77eda15f969ef3a7783c73fd058533cb7"
+          "observed_blob_sha": "45b559cee1f068df1a046dee4ef4a22f50ee757b",
+          "observed_commit_sha": "567e4d458b59b83ac9b19088a43a2853094c6df1",
+          "observed_tree_sha": "608a221ad8cc7dc88ea91c3a90fb99ae3859738f",
+          "output": "current/agent-runtime/microsoft_agent_framework/docs__decisions__0045-shared-agent-session-store.md__45b559cee1f0__567e4d458b59.md",
+          "sha": "45b559cee1f068df1a046dee4ef4a22f50ee757b",
+          "tree_sha": "608a221ad8cc7dc88ea91c3a90fb99ae3859738f"
         },
         "docs/decisions/0046-handle-provider-invalidated-responses.md": {
           "blob_sha": "fdefd5a6762d4d1f7f8c98997c4108aada25e0ca",
@@ -1357,6 +1357,18 @@
           "sha": "136f5343bd74d2ce7a0231c7835b6a3a16662cc3",
           "tree_sha": "a8161eb77eda15f969ef3a7783c73fd058533cb7"
         },
+        "docs/decisions/0058-dotnet-hosted-agent-builder.md": {
+          "blob_sha": "910f8253e2b18d5f56dcda431bea12312bd934a3",
+          "commit_sha": "567e4d458b59b83ac9b19088a43a2853094c6df1",
+          "content_hash": "1bf2107829b2bc28f3d2bf088e1182e4b0d3cc9069113acab971cbad9524a1f4",
+          "entity_id": "external_doc_microsoft_agent_framework_docs_decisions_0058_dotnet_hosted_agent_builder_md",
+          "observed_blob_sha": "910f8253e2b18d5f56dcda431bea12312bd934a3",
+          "observed_commit_sha": "567e4d458b59b83ac9b19088a43a2853094c6df1",
+          "observed_tree_sha": "608a221ad8cc7dc88ea91c3a90fb99ae3859738f",
+          "output": "current/agent-runtime/microsoft_agent_framework/docs__decisions__0058-dotnet-hosted-agent-builder.md__910f8253e2b1__567e4d458b59.md",
+          "sha": "910f8253e2b18d5f56dcda431bea12312bd934a3",
+          "tree_sha": "608a221ad8cc7dc88ea91c3a90fb99ae3859738f"
+        },
         "docs/decisions/README.md": {
           "blob_sha": "55c48a7089dde103d2ec7bc3c9d16412989fe2e7",
           "commit_sha": "7b6d2579884b0fde7729342f046ea58847ffdf37",
@@ -1406,7 +1418,7 @@
           "tree_sha": "b8c431a5f4f7cf761e996b971d645f5324add9e4"
         }
       },
-      "last_checked_at": "2026-12-03T21:14:44.796515+00:00"
+      "last_checked_at": "2026-12-05T03:11:36.328827+00:00"
     },
     "modelcontextprotocol/modelcontextprotocol": {
       "documents": {
