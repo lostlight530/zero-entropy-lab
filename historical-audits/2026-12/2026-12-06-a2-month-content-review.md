@@ -287,3 +287,14 @@ Calendar closure, documentary review, actual run, stable doctrine and full accep
 - Relation: CHANGED / retrospective PARTIAL or NO_NEW_DURABLE_PROMOTION decision.
 - Original November execution: EXECUTION_NOT_OBSERVED; no backdated credit.
 - Current review: actual Dec06, no runtime/data/source reingestion.
+
+## Later same-revision Pages failure and recovery receipt
+
+- Original post-merge Pages run: [47608089436](https://github.com/lostlight530/zero-entropy-lab/actions/runs/47608089436), source main 25b60c3f63e0dff15896133ee3a8663c00d8d3f6.
+- Attempt 1 failed at deployment processing with deployment_failed after upload and exact-artifact verification succeeded; failed job 145951220925 is retained as the original outcome.
+- Actual later recovery: maintainer explicitly authorized one failed-job rerun; attempt 2 job 145957751203 returned succeed on 2026-12-06 at 04:50:47 UTC / 12:50:47 Asia/Shanghai.
+- Attempt 2 artifact 15970694105, name github-pages-47608089436-2, was verified against the same run and source head before deployment.
+- No source change, permissions change, dependency update or intervening main commit was required for this recovery.
+- Relationship: RECOVERED_ON_SAME_REVISION; a transient deployment-processing failure is a supported inference, not an identified global-platform root cause.
+- Recovery does not erase attempt 1, establish uninterrupted availability, validate research conclusions or backfill any historical execution.
+- This A2 change records the operational evidence only; it does not change deployment code or publish frontend content.
