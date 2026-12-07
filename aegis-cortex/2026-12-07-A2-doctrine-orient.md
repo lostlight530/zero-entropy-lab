@@ -65,3 +65,9 @@ W49 action remains linked to its own merged decision. W50 and December are OPEN;
 
 ## BOUNDARY_CHECK
 Only research records; no host code, runtime, workflow, permissions, data, dependency, sealed history or frontend changes.
+
+## Same-day structural clarification — actual 2026-12-07
+Input: [original same-day A1](2026-12-07-A1-reliability-observe.md).
+Local Applicability: source-level review relevance only; no host adoption or local incident established.
+Remaining Uncertainty: external SDK/provider execution, current deployment exposure, authority/effect receipts and measured performance remain unverified.
+This adds explicit contract routing fields; original merged dependency, source claims and execution limits above are unchanged.
