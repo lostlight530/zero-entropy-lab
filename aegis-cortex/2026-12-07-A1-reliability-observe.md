@@ -35,6 +35,8 @@ Source ID: OA-892D4AE / OA-A63C611 / OA-B5814B4
 URL: fixed commits below
 Evidence Tier: PRIMARY_IMPLEMENTATION_AND_TEST_SOURCE
 Confidence: HIGH for selected patch predicates; UNVERIFIED for installed outcomes
+External Evidence: pinned implementation, test source and documentation only
+Uncertainty: installed SDK behavior, local exposure, effect settlement and release uptake remain unverified
 - [fix: skip empty AnyLLM reasoning blocks (#6482)](https://github.com/openai/openai-agents-python/commit/892d4ae5a57f785f18c8ada1bfd930bdc0387a29), commit 2026-12-06T22:48:46Z; one OpenAI publisher lineage.
 - [Avoid quadratic searches when saving function tool batches to sessions (#6249)](https://github.com/openai/openai-agents-python/commit/a63c6112882b1c6d9bee9a74b057208d6dd10d92), commit 2026-12-06T08:14:35Z; one OpenAI publisher lineage.
 - [docs(mcp): explain when to refresh tools after reconnecting (#6471)](https://github.com/openai/openai-agents-python/commit/b5814b418b6fbd806b68ee9dd1e1c966b949bebf), commit 2026-12-06T06:06:26Z; one OpenAI publisher lineage.
