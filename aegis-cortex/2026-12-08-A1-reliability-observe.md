@@ -76,3 +76,7 @@ W50 and December OPEN; no new H3/A3 or month-close credit.
 
 ## BOUNDARY_CHECK
 Only this research artifact; no host code, archive, frontend, dependency, permissions or workflow changes.
+
+## Repository-local evidence fields
+External Evidence: pinned implementation and regression source at OA-3803B782 / OA-82A58166; upstream tests not run here
+Uncertainty: installed version, external effect receipts, authority freshness and production outcomes remain unverified
