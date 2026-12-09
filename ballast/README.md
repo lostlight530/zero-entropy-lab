@@ -29,8 +29,8 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 ## 当前入口
 
-- 最新 Daily: [2026-12-07｜会话保存失败不能证明效果没有发生](records/2026-12-07.md)
-- 当前月度事实源: [2026-12，12/01–07 已保留，月份 OPEN](records/2026-12.md#2026-12-07-retained-evidence-index)
+- 最新 Daily: [2026-12-09｜取消回执不能代替效果回执](records/2026-12-09.md)
+- 当前月度事实源: [2026-12，12/01–09 日期化记录，月份 OPEN](records/2026-12.md)
 - 上一月事实源: [2026-11](records/2026-11.md)
 - 最新特殊专题: [2026-11-25 Git LFS 对象上传重试与 digest 验证](special/2026-11-25-github-lfs-retry-object.md)
 - 当前 Special inventory: 30 (original 9 + 21 retrospective mappings verified 2026-11-27; no new controlled experiment or independent window)
