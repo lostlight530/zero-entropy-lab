@@ -29,7 +29,7 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 ## 当前入口
 
-- 最新 Daily: [2026-12-09｜取消回执不能代替效果回执](records/2026-12-09.md)
+- 最新 Daily: [2026-12-10｜内部执行标记与效果](records/2026-12-10.md)
 - 当前月度事实源: [2026-12，12/01–09 日期化记录，月份 OPEN](records/2026-12.md)
 - 上一月事实源: [2026-11](records/2026-11.md)
 - 最新特殊专题: [2026-11-25 Git LFS 对象上传重试与 digest 验证](special/2026-11-25-github-lfs-retry-object.md)
@@ -902,3 +902,7 @@ One original bounded local Python/SQLite experiment, 3 scenarios and 11 primitiv
 [Daily](records/2026-11-30.md): five actual local SQLite scenarios, 28 primitive observations, seven rejected retained-output mutations, nested RELEASE is not outer commit and a later deletion invalidates current completion. One original local research window; no external authority or sink, no CASE/METHOD/NOTES/Special/Audit promotion
 
 [October](records/2026-10.md) and [November](records/2026-11.md) carry forward the 2026-11-30 maintenance cut; 61 proposed dated Daily paths, 60 pre-existing originals plus today's new study, no retroactive experiment credit; current November calendar interval is still open, latest six-date audit through November 24 covers the required cutoff
+
+
+## 2026-12-10 current continuation
+[Daily](records/2026-12-10.md) studies scoped ownership and marker/effect separation with actual local SQLite controls. Current December dates: ten. Earlier counts retain their own cuts. No finding or month-final promotion.
