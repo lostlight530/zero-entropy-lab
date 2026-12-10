@@ -27,12 +27,14 @@ Host Repository Change: NO
 Boundary Violation: NO
 
 ## INPUT_RECORD
+Same-day source record: [2026-12-04-A1-reliability-observe.md](2026-12-04-A1-reliability-observe.md)
 Original same-day input: [#997](https://github.com/lostlight530/zero-entropy-lab/pull/997), final head 8679e96fb61b8dcb83e61909ff4e96cfb9d1d96c.
 Actual merge 22861927a4d740279aa6f1f159760328205579d4, 2026-12-04T04:50:17Z.
 Fresh main 7305dee98d024099ebf91b77f51b14bdb5c7a65d retained the complete owning input before this orientation began.
 This is Native orientation, not ten-repository Independent A2.
 
 ## RISK_CLASSIFICATION
+External Risk: a handoff label or a retry receipt can be mistaken for present authority; a timeout alone does not locate the receiver's commit
 [PR6403](https://github.com/openai/openai-agents-python/pull/6403) documents credential handling across handoffs.
 [PR6404](https://github.com/openai/openai-agents-python/pull/6404) documents retries and repeatable effect requirements.
 One upstream publisher, two documentation objects; no runtime, incident or release availability measured.

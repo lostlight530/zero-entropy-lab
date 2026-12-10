@@ -35,6 +35,11 @@ This advances sandbox terminal-status/identity questions to MCP principal/effect
 A handoff can change an agent label without changing the credential seen by the MCP server. A lost reply can trigger a second tool action without proving the first action failed. These are distinct authority and effect-identity obligations.
 
 ## EXTERNAL_SOURCE_RECORDS
+Source ID: OpenAI Agents Python #6403 and #6404, pinned commits below
+Evidence Tier: first-party documentation patches from one publisher
+External Evidence: documented credential and retry behavior; no SDK or receiving service executed
+Confidence: limited to the named documentation objects
+Uncertainty: server-side authorization, receiver deduplication and any real duplicate effect were not observed
 
 - Source: OpenAI Agents Python, first-party documentation, not a newly executed SDK test.
 - [Credential handoff clarification #6403](https://github.com/openai/openai-agents-python/pull/6403), commit ed34a51e2e57b80efa90161a9b7446a7de4919ac, 2026-12-04T04:12:59Z.
@@ -43,7 +48,7 @@ A handoff can change an agent label without changing the credential seen by the 
 - Source dates are Shanghai December4; the documented mechanisms need not have originated today.
 - Evidence class: PRIMARY_DOCUMENTATION_PATCH; implementation and SDK runtime NOT_EXECUTED.
 
-## SOURCE_OBSERVATIONS
+## RAW_RELIABILITY_SIGNAL_LOG
 
 1. A shared MCPServerStreamableHttp object with a fixed Authorization header sends the same credential across a handoff.
 2. Separate instances may use the same URL while supplying separately verifiable credentials.

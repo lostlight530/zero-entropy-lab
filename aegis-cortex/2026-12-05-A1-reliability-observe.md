@@ -32,6 +32,12 @@ Today's risk study asks how lost task context, wrapper/item flag conflation and 
 The sources were committed late Dec04 UTC / early Dec05 Asia/Shanghai; commit time is not a demonstrated deployment transition.
 
 ## EXTERNAL_SOURCE_RECORDS
+Source ID: ADK b207369 and b454d28; OpenAI Agents Python 2f8a270
+URL: pinned source links below
+Evidence Tier: first-party implementation and regression source from two publishers
+External Evidence: resume-node input restoration, per-item rerun policy and response-shape error preservation
+Confidence: limited to the inspected paths and stated regression predicates
+Uncertainty: installed SDK behavior, provider variants and actual incident occurrence were not observed
 - [ADK resume-input restoration](https://github.com/google/adk-python/commit/b207369167d22d59c8c4e4f5b355335959e1fbf6), b207369167d22d59c8c4e4f5b355335959e1fbf6, commit time 2026-12-04T20:46:10Z.
 - [ADK item rerun-policy copy](https://github.com/google/adk-python/commit/b454d287d4695307b3584bbc8361eb686f157241), b454d287d4695307b3584bbc8361eb686f157241, commit time 2026-12-04T21:51:32Z.
 - [OpenAI response-shape failure boundary](https://github.com/openai/openai-agents-python/commit/2f8a270dc9f580098a5eac33d0755655ef2467c4), 2f8a270dc9f580098a5eac33d0755655ef2467c4, commit time 2026-12-04T23:06:51Z.
@@ -39,7 +45,7 @@ First-party source and declared regression cases were read at fixed commits.
 Upstream check-run metadata for the two ADK commits lists successful checks; no exact upstream test total is inherited.
 No external SDK, provider, credentials, production service or paid API was invoked.
 
-## SOURCE_OBSERVATIONS
+## RAW_RELIABILITY_SIGNAL_LOG
 1. ADK restores the transient single-turn node input before its first active event during resume, keeping trailing function responses last.
 2. Resume matching separates node path/descendants, invocation identity, isolation scope and branch rather than using one shared root message.
 3. Already present input and absence of an eligible prior node event are skip conditions; rewound events are filtered by active-event selection.

@@ -28,6 +28,7 @@ Host Repository Change: NO
 Boundary Violation: NO
 
 ## INPUT_RECORD
+Same-day source record: [2026-12-10-A1-reliability-observe.md](2026-12-10-A1-reliability-observe.md)
 Same-day original A1: PR #1036; head `a022f74a545f13cd51a3d46b002eca5fd191005e`; merge `8e1a3e8416fea02267f2c9b62f1dc779364331d5`.
 Exact original upstream artifact was read back from main after merge. This orientation is not Independent A2, Parallax/Ballast production, or independent publisher corroboration.
 
@@ -42,8 +43,10 @@ Confidence: bounded source predicates, no production rate estimate
 Both were read on Dec10 at fixed commit identities. Source/test inspection only; upstream tests and installed SDK NOT_EXECUTED. One publisher lineage, not independent corroboration.
 
 
-## SIGNAL_CLASSIFICATION
-Approval inspection is read-only observation of a pending invocation state. Conflict tracing concerns a turn-span witness. Neither is authorization, receiver adjudication or a completion protocol.
+## RISK_CLASSIFICATION
+- Ownership ambiguity: no recovered pending item is actionable merely because a shared leaf identifier matches
+- Effect uncertainty: distinguish a failure before body entry from a later failure after an earlier effect; do not classify both as safe to repeat
+- Receipt authority: a pending-state marker or turn-span error is not a receiver-side adjudication
 
 ## ORIENTATION_NOTES
 1. Treat executed=true and completed=false as a recovery question, not an instruction to retry. The marker can precede body entry or follow an earlier effect whose output is absent.
@@ -56,6 +59,9 @@ Approval inspection is read-only observation of a pending invocation state. Conf
 ## Bounded counterevidence actually observed
 The dated local authored controls at 2026-12-10T02:33:42.870032+00:00 read separate reopened SQLite connections: hook_failed and effect_committed share marker=true/output=false but have effect counts 0 and 1. Two scoped ownership rows share leaf same and differ in owner/blocked state.
 Both Web records refer to the same authored control family; this source-based orientation adds no independent experiment, publisher or production observation.
+
+## Local Applicability
+The authored countercontrols above isolate the decision error, not the effectiveness of a deployed protection. Agent state can justify withholding a recovery decision; an authoritative receiver result and current authorization must be evaluated separately. No host policy change follows from this source reading
 
 ## NO_DECISION_SECTION
 NO_HOST_PROMOTION. External Evidence: fixed implementation/test source only.
