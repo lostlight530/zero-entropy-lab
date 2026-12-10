@@ -39,16 +39,17 @@ Confidence: bounded source predicates, no production rate estimate
 - [Conflicting invocation trace errors](https://github.com/openai/openai-agents-python/commit/0b61afb89e726bc9d9e45b6a4d6299d4020a9b6e), OpenAI, committed 2026-12-09T22:28:34Z = Dec10 06:28:34 Asia/Shanghai
 Both were read on Dec10 at fixed commit identities. Source/test inspection only; upstream tests and installed SDK NOT_EXECUTED. One publisher lineage, not independent corroboration.
 
-## RAW_SIGNAL_LOG
-1. The approval observer identifies an executed-but-not-completed invocation only within the current pending approval and matching invocation identity.
-2. The executed marker can precede hooks or input guardrails. It does not prove that the body ran, that an external operation succeeded, or that no effect occurred.
-3. Nested ownership returns the enclosing call ID for this state, not a globally unique leaf ID. Ambiguous or stale pending items raise an error rather than returning an ordinary unblocked result.
-4. A returned None is not permission or completion. The observer is read-only; approving, rejecting, resolving or executing requires a separate action.
-5. Conflicting tool IDs can mark a turn span while preserving an existing error. Trace attachment failure must not replace the invocation-validation error.
-6. Source tests distinguish a conflict before any body and reuse after a completed first call; the same later error does not determine prior effects.
+## RAW_RELIABILITY_SIGNAL_LOG
+
+| Pinned source | Reliability signal | Counterexample and what remains unknown |
+| --- | --- | --- |
+| OpenAI 2cfb142f | Pending-owner identity and the execution marker are separate from result custody | The marker can already be set when a hook fails before body entry. Absent output does not distinguish a blocked attempt from an earlier committed effect. A stale or ambiguous owner is an error, not an ordinary unblocked result |
+| OpenAI 0b61afb8 | Error preservation and effect accounting are separate | A same-response conflict before body entry and later ID reuse after a completed call both expose conflict handling. The later error cannot adjudicate the earlier effect. A trace failure does not replace the original validation error |
+
+Aegis records two risk surfaces from one publisher lineage: recovery eligibility for the exact pending owner, and uncertainty about an effect after a failed or incomplete observation. Neither source establishes a local failure or a measured intervention outcome
 
 ## FAILURE_AND_COUNTEREVIDENCE
-External Risk: treating an internal execution marker or trace error as an authoritative receiver receipt.
+External Risk: advancing recovery after an uncertain effect, or clearing an unresolved state because the observer returned no ordinary blocked marker
 External Evidence: the pinned source objects, not a measured vendor runtime.
 Local Incident: NOT_ESTABLISHED.
 Existing Defense: NOT_MEASURED.

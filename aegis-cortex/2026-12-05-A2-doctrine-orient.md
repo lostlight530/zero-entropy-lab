@@ -27,6 +27,7 @@ Host Repository Change: NO
 Boundary Violation: NO
 
 ## INPUT_RECORD
+Same-day source record: [2026-12-05-A1-reliability-observe.md](2026-12-05-A1-reliability-observe.md)
 Original same-day observation: [#1003](https://github.com/lostlight530/zero-entropy-lab/pull/1003).
 Final head: 322b67d7baea4596ed5d935939e8a7a5179d52cc.
 Actual merge: 3542523f60cb2f3970185375cde7484b4827d6da.
@@ -34,6 +35,7 @@ Fresh main read: 3542523f60cb2f3970185375cde7484b4827d6da; owning input retained
 This is Native orientation, not ten-repository Independent A2.
 
 ## RISK_CLASSIFICATION
+External Risk: resume input from the wrong owner or inherited rerun policy can change recovery behavior; a preserved provider error does not determine external effects
 - [ADK resume-input restoration](https://github.com/google/adk-python/commit/b207369167d22d59c8c4e4f5b355335959e1fbf6), b207369167d22d59c8c4e4f5b355335959e1fbf6, commit time 2026-12-04T20:46:10Z.
 - [ADK item rerun-policy copy](https://github.com/google/adk-python/commit/b454d287d4695307b3584bbc8361eb686f157241), b454d287d4695307b3584bbc8361eb686f157241, commit time 2026-12-04T21:51:32Z.
 - [OpenAI response-shape failure boundary](https://github.com/openai/openai-agents-python/commit/2f8a270dc9f580098a5eac33d0755655ef2467c4), 2f8a270dc9f580098a5eac33d0755655ef2467c4, commit time 2026-12-04T23:06:51Z.
