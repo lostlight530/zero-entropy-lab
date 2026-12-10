@@ -160,6 +160,10 @@ Use explicit correction, reconciliation, or a new timepoint record.
 
 Use `OPEN_RESEARCH.md` for method/positioning changes and `RESEARCH_TEMPLATE.md` for new bounded research records. State the owning surface, evidence actually inspected or executed, unresolved boundaries, and historical impact. Do not retrofit historical records merely to match the current template.
 
+For a material review, identify the exact reviewed revision and the evidence class; if a later head changes the evidence-bearing diff, say what must be rechecked rather than transferring the earlier result. Bind reliability evidence to the exact target and effect window. A prior receipt, fresh authorization and current completion are separate observations; an Aegis external-risk comparison does not supply a Ballast local execution or incident receipt.
+
+对重要审阅注明实际审过的修订及证据类别；若后续 head 改动了事关证据的差异，说明需重新核对的范围，不沿用旧结果。把可靠性证据绑定到确切目标和效果窗口。历史回执、当前授权与当前完成是独立观测；Aegis 的外部风险对照不能替代 Ballast 的本地执行或事故回执。
+
 ## Permanent boundary
 
 ```text

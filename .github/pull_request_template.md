@@ -25,6 +25,8 @@ For research/evidence changes, separate external risk, local observation, local 
 
 List exact commands, checks, or source inspections actually performed and their observed results.
 
+For material evidence or implementation review, identify the exact PR head SHA and the revision observed by each check if different. Note whether each result is documentary inspection, a bounded rerun, or separate review, and provide a run or source link when available. For an effect or recovery claim, name the target, effect window and receipt or explicitly state its absence; an external risk report and an authorization check do not prove completion.
+
 ## Known limits / verification not performed
 
 List material checks not run, unavailable environments, unresolved evidence, or assumptions that remain unverified.

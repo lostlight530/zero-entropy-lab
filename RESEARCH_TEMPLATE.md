@@ -199,6 +199,9 @@ Complete when this record produces a reusable artifact or reports a rerun; other
 - Object and resolved revision:
 - Archival anchor, when available: software-family concept DOI and exact version DOI recorded separately
 - Input and environment references:
+- Review basis: name any documentary inspection or bounded rerun; mark planned but unperformed checks `NOT_EXECUTED`. Independently of that evidence class, give the exact reviewed revision, reviewer relationship and result source when applicable. A different reviewer is not necessarily an independent replicator.
+- Reliability and effect scope: Bind reliability evidence to the exact target and effect window. A prior receipt, fresh authorization and current completion are separate observations; an Aegis external-risk comparison does not supply a Ballast local execution or incident receipt.
+- 把可靠性证据绑定到确切目标和效果窗口。历史回执、当前授权与当前完成是独立观测；Aegis 的外部风险对照不能替代 Ballast 的本地执行或事故回执。
 - Procedure or command actually executed:
 - Comparison criterion and expected observable:
 - Produced artifact references and byte hashes, where applicable:
