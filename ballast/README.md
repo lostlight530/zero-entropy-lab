@@ -906,3 +906,7 @@ One original bounded local Python/SQLite experiment, 3 scenarios and 11 primitiv
 
 ## 2026-12-10 current continuation
 [Daily](records/2026-12-10.md) studies scoped ownership and marker/effect separation with actual local SQLite controls. Current December dates: ten. Earlier counts retain their own cuts. No finding or month-final promotion.
+
+
+## Current Daily — 2026-12-11
+[Cancellation terminal versus cleanup completion](records/2026-12-11.md) — one bounded authored control family, no upstream SDK execution or long-term promotion
