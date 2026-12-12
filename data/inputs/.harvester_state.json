@@ -335,16 +335,16 @@
     "agentclientprotocol/agent-client-protocol": {
       "documents": {
         "CHANGELOG.md": {
-          "blob_sha": "8b8c6c77d60106bac91955e12f25ae5e668194dd",
-          "commit_sha": "e77d2c924254338fc80940396a8151d361fba1c1",
-          "content_hash": "eb9b1d521477d66296198b233bd6c1b7ac7a24c467afb1fd330f419b27ad85e0",
+          "blob_sha": "4ff0304822600fe5a09dd63457eef9ee3aaaea22",
+          "commit_sha": "6cfd016aa671d049c7ae35a0354f09b68168050c",
+          "content_hash": "6f38cd8a8cc1a1000d37fd3ecf71ae92f81236d14f806c7217d2e0da55e8f190",
           "entity_id": "external_doc_agentclientprotocol_agent_client_protocol_changelog_md",
-          "observed_blob_sha": "8b8c6c77d60106bac91955e12f25ae5e668194dd",
-          "observed_commit_sha": "e77d2c924254338fc80940396a8151d361fba1c1",
-          "observed_tree_sha": "05c607e473ae1942cfa251942af6b1d7ac2e25ac",
-          "output": "current/protocols/agentclientprotocol_agent_client_protocol/CHANGELOG.md__8b8c6c77d601__e77d2c924254.md",
-          "sha": "8b8c6c77d60106bac91955e12f25ae5e668194dd",
-          "tree_sha": "05c607e473ae1942cfa251942af6b1d7ac2e25ac"
+          "observed_blob_sha": "4ff0304822600fe5a09dd63457eef9ee3aaaea22",
+          "observed_commit_sha": "6cfd016aa671d049c7ae35a0354f09b68168050c",
+          "observed_tree_sha": "fd39a91af031e1b42a3da5e0581adf7982796d56",
+          "output": "current/protocols/agentclientprotocol_agent_client_protocol/CHANGELOG.md__4ff030482260__6cfd016aa671.md",
+          "sha": "4ff0304822600fe5a09dd63457eef9ee3aaaea22",
+          "tree_sha": "fd39a91af031e1b42a3da5e0581adf7982796d56"
         },
         "README.md": {
           "blob_sha": "6627295d870c191f845e426c07930e4f2e1dcd76",
@@ -359,7 +359,7 @@
           "tree_sha": "ed4842bf03c97141f676f67b39c33807b973163e"
         }
       },
-      "last_checked_at": "2026-12-10T10:02:22.531879+00:00"
+      "last_checked_at": "2026-12-12T11:34:13.156931+00:00"
     },
     "agentscope-ai/agentscope": {
       "documents": {
@@ -548,19 +548,19 @@
     "ggml-org/llama.cpp": {
       "documents": {
         "README.md": {
-          "blob_sha": "b34994f0e72758460d90913ff5f76ae42e0ff963",
-          "commit_sha": "afb813765367168bd58e193e25adef67044ba560",
-          "content_hash": "90ff4c97f3ddabc3dcf32c35165c5faf23064fff2ae66156c5eeb738416d8859",
+          "blob_sha": "226854cd2cd0aeed389ad71a0acea5083362e0ab",
+          "commit_sha": "bbad387cf9a58ed19722e3a14ea7bdf35331f067",
+          "content_hash": "5010f47e51693b1b4bb7ca017d2669da9d444c1c3603803888c8ff8ceec7e4bd",
           "entity_id": "external_doc_ggml_org_llama.cpp_readme_md",
-          "observed_blob_sha": "b34994f0e72758460d90913ff5f76ae42e0ff963",
-          "observed_commit_sha": "afb813765367168bd58e193e25adef67044ba560",
-          "observed_tree_sha": "4429b41bb370f03fa6fdde25b85f202a314e1f46",
-          "output": "current/serving-inference/ggml_org_llama.cpp/README.md__b34994f0e727__afb813765367.md",
-          "sha": "b34994f0e72758460d90913ff5f76ae42e0ff963",
-          "tree_sha": "4429b41bb370f03fa6fdde25b85f202a314e1f46"
+          "observed_blob_sha": "226854cd2cd0aeed389ad71a0acea5083362e0ab",
+          "observed_commit_sha": "bbad387cf9a58ed19722e3a14ea7bdf35331f067",
+          "observed_tree_sha": "1778688b1b25402388c98acc6c7d49caf9ee097b",
+          "output": "current/serving-inference/ggml_org_llama.cpp/README.md__226854cd2cd0__bbad387cf9a5.md",
+          "sha": "226854cd2cd0aeed389ad71a0acea5083362e0ab",
+          "tree_sha": "1778688b1b25402388c98acc6c7d49caf9ee097b"
         }
       },
-      "last_checked_at": "2026-12-09T06:15:46.178722+00:00"
+      "last_checked_at": "2026-12-12T11:34:43.967080+00:00"
     },
     "google/adk-python": {
       "documents": {
@@ -1369,6 +1369,18 @@
           "sha": "910f8253e2b18d5f56dcda431bea12312bd934a3",
           "tree_sha": "608a221ad8cc7dc88ea91c3a90fb99ae3859738f"
         },
+        "docs/decisions/0059-python-foundry-hosting-contracts.md": {
+          "blob_sha": "dc3760be822f56b0a5b7bf77953ec4c2648b8521",
+          "commit_sha": "b9385bb774ec1d3a19d736606c38618cc4c75f21",
+          "content_hash": "769cfc4b4e67a27dc5eb27c565848d2edf22d574b0235c0ccc0af15a4a2f5486",
+          "entity_id": "external_doc_microsoft_agent_framework_docs_decisions_0059_python_foundry_hosting_contracts_md",
+          "observed_blob_sha": "dc3760be822f56b0a5b7bf77953ec4c2648b8521",
+          "observed_commit_sha": "b9385bb774ec1d3a19d736606c38618cc4c75f21",
+          "observed_tree_sha": "7ab91319692296b35aff3943a6d48b35f2422759",
+          "output": "current/agent-runtime/microsoft_agent_framework/docs__decisions__0059-python-foundry-hosting-contracts.md__dc3760be822f__b9385bb774ec.md",
+          "sha": "dc3760be822f56b0a5b7bf77953ec4c2648b8521",
+          "tree_sha": "7ab91319692296b35aff3943a6d48b35f2422759"
+        },
         "docs/decisions/README.md": {
           "blob_sha": "55c48a7089dde103d2ec7bc3c9d16412989fe2e7",
           "commit_sha": "7b6d2579884b0fde7729342f046ea58847ffdf37",
@@ -1418,7 +1430,7 @@
           "tree_sha": "75ecd4dc78f6d323c144d6f59e012b129c80a693"
         }
       },
-      "last_checked_at": "2026-12-09T06:15:29.250578+00:00"
+      "last_checked_at": "2026-12-12T11:34:19.200022+00:00"
     },
     "modelcontextprotocol/modelcontextprotocol": {
       "documents": {
