@@ -910,3 +910,8 @@ One original bounded local Python/SQLite experiment, 3 scenarios and 11 primitiv
 
 ## Current Daily — 2026-12-11
 [Cancellation terminal versus cleanup completion](records/2026-12-11.md) — one bounded authored control family, no upstream SDK execution or long-term promotion
+
+
+## 2026-12-12 AS_OF continuation
+- [Precheck versus use-time target identity](records/2026-12-12.md) — one shared six-row dictionary control, not live filesystem or independent reproduction
+- December OPEN; twelve dated Daily paths do not mean twelve independent semantic replications. CASE/NOTES promotion NONE
