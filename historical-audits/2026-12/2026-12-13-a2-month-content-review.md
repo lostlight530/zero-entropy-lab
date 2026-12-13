@@ -10,6 +10,8 @@
 - Applicable source/context entries: 81 (71 inherited exact; 3 changed; 7 added to this register)
 - Canonical December 1–12 dated native/subject files independently matched to the register: 37; Foundation living bilingual theory is inventoried by path, not a synthetic Daily count
 
+**2026-12-13 post-merge correction ([original #1061](https://github.com/lostlight530/zero-entropy-lab/pull/1061)):** The December 1–12 primary dated record count is **36** (24 Aegis Observe/Orient records and 12 Ballast Daily records). The Foundation-specific sentence above does not apply to this repository. The Ballast audit and correction files remain registered context, not primary Daily records. The original mixed counts of 38 (A1) and 37 (A2) are not comparable counts of primary records.
+
 ## Verified dependency
 - Original Dec13 A1: [#1057](https://github.com/lostlight530/zero-entropy-lab/pull/1057)
 - Final A1 head `18b31ff91889fb71071039914fa4ba2b2e1ee259` and GitHub original additions 481
