@@ -10,6 +10,8 @@
 - Applicable source/context entries: 75 (72 inherited exact; 2 changed; 1 added to this register)
 - Canonical December 1–12 dated native/subject files independently matched to the register: 38; Foundation living bilingual theory is inventoried by path, not a synthetic Daily count
 
+**2026-12-13 post-merge correction ([original #1057](https://github.com/lostlight530/zero-entropy-lab/pull/1057)):** The December 1–12 primary dated record count is **36** (24 Aegis Observe/Orient records and 12 Ballast Daily records). The Foundation-specific sentence above does not apply to this repository. The Ballast audit and correction files remain registered context, not primary Daily records. The original mixed counts of 38 (A1) and 37 (A2) are not comparable counts of primary records. The December 13 research output is outside A1. The separate native lifecycle [run 49091995897](https://github.com/lostlight530/zero-entropy-lab/actions/runs/49091995897) had already written its [December 13 artifact](https://github.com/lostlight530/zero-entropy-lab/blob/8505284c13a9f0a910cc5be21a90c6a45871f8c6/data/memories/20261213-cognitive-report.md) at the A1 base; it is not Aegis research or a receipt from the four GPT Web schedulers.
+
 ## Verified dependency
 - Dec12 original A2: [#1054](https://github.com/lostlight530/zero-entropy-lab/pull/1054), merge `ac4186b1c51b3b70708f5033ab2101a3983db925` and report blob `87f034596408ad5610551c2e48ee8c21329d65ab`
 
