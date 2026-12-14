@@ -29,8 +29,8 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 ## 当前入口
 
-- 最新 Daily: [2026-12-13｜提交确认与指定副本读回](records/2026-12-13.md)
-- 当前月度事实源: [2026-12，12/01–13 日期化记录，月份 OPEN](records/2026-12.md)
+- 最新 Daily: [2026-12-14｜后台响应终态与原运行继续](records/2026-12-14.md)
+- 当前月度事实源: [2026-12，12/01–14 日期化记录，月份 OPEN](records/2026-12.md)
 - 上一月事实源: [2026-11](records/2026-11.md)
 - 最新特殊专题: [2026-11-25 Git LFS 对象上传重试与 digest 验证](special/2026-11-25-github-lfs-retry-object.md)
 - 当前 Special inventory: 30 (original 9 + 21 retrospective mappings verified 2026-11-27; no new controlled experiment or independent window)
