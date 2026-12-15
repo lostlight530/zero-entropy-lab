@@ -26,6 +26,14 @@ Current containers may mix old and new dated chunks; their current blob is not a
 No external actor independence, hidden scheduler completion or independent Human Review is inferred
 No new Special/Stage is claimed without its own trigger and execution evidence
 
+## 2026-12-15 maintenance readback: register delta
+
+At maintenance baseline `478de8d0c41c1be21b5a868867851e2825e77123`, joined the numbered A1 and A2 entries on repository-relative path and re-read each linked Git object. A1: 90 paths; A2: 94 paths. Shared: 90, all equal by blob; removed: 0; changed shared blobs: 0. Of 4 A2-only paths, one is the accepted A1 review dependency (PR #1075); 3 are December 15 production records admitted by the wider window.
+
+The 3 non-A1 additions already existed byte-for-byte at the A1 source cut `f02a5c3bc6e4e54009553c4068d2f5f8bb2fae6e`; they entered the A2 register because its window includes December 15, not because they were created between the two cuts. The three added Daily records are two Aegis outputs and one Ballast record. Their archival presence does not establish asynchronous task completion, recovery, or a final state.
+
+This is a later structural readback of the two registers, not a replay of the original review. It does not change the original cutoff, scientific disposition, run status, or corpus denominator.
+
 ## Unified per-file source/evidence/relationship register
 ### 1. README.md
 - Fixed source: https://github.com/lostlight530/zero-entropy-lab/blob/9dfa17447a59723d0be1e1e21df0bddc352009da/README.md
