@@ -43,6 +43,9 @@ Publisher: OpenAI SDK maintainers
 Published or Updated Date: 2026-12-15T18:14:55Z (commit timestamp, not a package release)
 Date Checked: 2026-12-16T02:15:13Z
 Source Type: fixed implementation
+Evidence Tier: PRIMARY_SOURCE_FOR_CODE_CLAIM
+External Evidence: FIXED_IMPLEMENTATION_ONLY
+Uncertainty: runtime installation, deployment and receiver effects NOT_VERIFIED
 URL: https://github.com/openai/openai-agents-python/blob/856612f2e23919237bc4514acbc9f072d5134c07/src/agents/voice/models/openai_tts.py#L92-L140
 Confidence: source behavior only
 Limitations: no upstream execution, independent verification or deployment claim
