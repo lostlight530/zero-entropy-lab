@@ -408,3 +408,18 @@
 
 ## Acceptance boundary
 Measure original A2 additions, merge and retention independently. This structural review is not a replay of source experiments or historical scheduler execution.
+
+## Later same-day Native reconciliation — 2026-12-16
+
+The maintainer identifies this as a temporary cloud-stage AS_OF cut, not an execution failure. This is a subsequent documentary review after original A2 #1080 merged, not evidence that its earlier AS_OF cut already included later Native production. Original A1/A2 additions, delivery and cutoff are unchanged. The inherited register above remains frozen at its stated revision; the following delta extends current coverage without backdating original execution.
+
+Reconciliation base main: `5a01091262094607fc14b443e05706193252ab25`
+
+| Later owner | Original Native PR | Final Git blob at reconciliation base | Disposition |
+| --- | --- | --- | --- |
+| [aegis-cortex/2026-12-16-A2-doctrine-orient.md](https://github.com/lostlight530/zero-entropy-lab/blob/5a01091262094607fc14b443e05706193252ab25/aegis-cortex/2026-12-16-A2-doctrine-orient.md) | #1082 | `f40c6907b2c78ed2f740e02616c9f8945d8ae14e` | LATER_PRODUCTION_ADMITTED |
+| [aegis-cortex/2026-12-16-A1-reliability-observe.md](https://github.com/lostlight530/zero-entropy-lab/blob/5a01091262094607fc14b443e05706193252ab25/aegis-cortex/2026-12-16-A1-reliability-observe.md) | #1081 | `c7c5d08e6001b0c968591637c8f78dcfccf2a7b1` | LATER_PRODUCTION_ADMITTED |
+
+Source-only Realtime TTS review: progress, terminal status and receiver effect remain distinct. Native A2 records original same-day A1 merge and fresh read. No local incident, host adoption or upstream runtime validation was established.
+
+Source bodies, original PR final heads and configured check results were reread separately. Git retention and structural checks do not establish external truth. W50 and D14 remain their prior closed-window reviews; W51 and December remain OPEN. Any punctuation-only successor changes blob identity but not these scientific boundaries.
