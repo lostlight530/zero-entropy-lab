@@ -1,3 +1,9 @@
+# Current retained view — 2026-12-17 AS_OF
+
+- [Latest Daily](records/2026-12-17.md)
+- 17 December dated Daily files; one same-author shared local call today, not independent verification
+- December OPEN; no CASE, NOTES or finding promotion; historical snapshots below retain their cuts
+
 # Ballast
 
 Ballast 是面向长期自主执行系统的 action integrity 研究系统.
