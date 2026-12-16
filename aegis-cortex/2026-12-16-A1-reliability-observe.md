@@ -58,7 +58,7 @@ Limitations: no upstream execution, independent verification or deployment claim
 
 ## FAILURE_AND_COUNTEREVIDENCE
 
-分片已读而终态失败可以同时成立；60 秒限制围绕单次接收，不是整项截止。completed 也不证明逐字准确或设备已播放
+分片已读而终态失败可以同时成立；60 秒限制围绕单次接收，不是整项截止.completed 也不证明逐字准确或设备已播放
 
 ## EVIDENCE_DELTA
 
