@@ -57,7 +57,7 @@ Uncertainty: provider adapters, production replay and external effects not verif
 
 ## RAW_RELIABILITY_SIGNAL_LOG
 
-源码逐字段用 `is not None` 覆盖，区分未设置和显式 0。用 Python 3.12.16 单独执行固定源码中两组函数片段，使用标准库 dataclass 替身；在已构造的 dataclass 上用 identity 替代 backoff coercion。未安装或运行整个 SDK，未发送远端请求
+源码逐字段用 `is not None` 覆盖，区分未设置和显式 0.用 Python 3.12.16 单独执行固定源码中两组函数片段，使用标准库 dataclass 替身；在已构造的 dataclass 上用 identity 替代 backoff coercion.未安装或运行整个 SDK，未发送远端请求
 
 | Fixture | Result |
 | --- | --- |
