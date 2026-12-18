@@ -1,4 +1,10 @@
-# Current retained view — 2026-12-17 AS_OF
+# Current retained view — 2026-12-18 AS_OF
+
+- [Latest Daily](records/2026-12-18.md)
+- 18 December dated records, structurally; the Dec18 bounded run is not independent verification
+- December OPEN; no CASE, NOTES or finding promotion
+
+## Prior retained view — 2026-12-17 AS_OF
 
 - [Latest Daily](records/2026-12-17.md)
 - 17 December dated Daily files; one same-author shared local call today, not independent verification
