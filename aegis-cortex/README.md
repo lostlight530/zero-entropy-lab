@@ -57,6 +57,8 @@ The host's external-ingestion/archive lifecycle is documented separately at [`..
 
 For present interpretation, start with the current evidence policy and current host implementation. For historical execution or research claims, read the dated artifact and any explicit later correction/reconciliation together.
 
+- [Dec19 local-control evidence clarification](../ballast/corrections/2026-12-19-local-control-evidence.md) — Orient clock observation and retained reproduction boundary
+
 Current file presence cannot prove earlier execution. Later success cannot erase an earlier blocked/missing state.
 
 ## Publication identity
