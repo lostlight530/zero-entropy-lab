@@ -1,4 +1,10 @@
-# Current retained view — 2026-12-18 AS_OF
+# Current retained view — 2026-12-19 AS_OF
+
+- [Latest Daily](records/2026-12-19.md)
+- 19 December dated records, structurally; today's WAL control is not independent verification
+- December OPEN; no CASE, NOTES or finding promotion
+
+## Prior retained view — 2026-12-18 AS_OF
 
 - [Latest Daily](records/2026-12-18.md)
 - 18 December dated records, structurally; the Dec18 bounded run is not independent verification
@@ -41,8 +47,8 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 ## 当前入口
 
-- 最新 Daily: [2026-12-18｜空回执何时能证明未发生](records/2026-12-18.md)
-- 当前月度事实源: [2026-12，12/01–18 日期化记录，月份 OPEN](records/2026-12.md)
+- 最新 Daily: [2026-12-19｜不要把旧快照的空回执与新水位拼起来](records/2026-12-19.md)
+- 当前月度事实源: [2026-12，12/01–19 日期化记录，月份 OPEN](records/2026-12.md)
 - 上一月事实源: [2026-11](records/2026-11.md)
 - 最新特殊专题: [2026-11-25 Git LFS 对象上传重试与 digest 验证](special/2026-11-25-github-lfs-retry-object.md)
 - 当前 Special inventory: 30 (original 9 + 21 retrospective mappings verified 2026-11-27; no new controlled experiment or independent window)
