@@ -1,4 +1,10 @@
-# Current retained view — 2026-12-18 AS_OF
+# Current retained view — 2026-12-19 AS_OF
+
+- [Latest Daily](records/2026-12-19.md)
+- 19 December dated records, structurally; today's WAL control is not independent verification
+- December OPEN; no CASE, NOTES or finding promotion
+
+## Prior retained view — 2026-12-18 AS_OF
 
 - [Latest Daily](records/2026-12-18.md)
 - 18 December dated records, structurally; the Dec18 bounded run is not independent verification
@@ -41,13 +47,13 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 ## 当前入口
 
-- 最新 Daily: [2026-12-18｜空回执何时能证明未发生](records/2026-12-18.md)
-- 当前月度事实源: [2026-12，12/01–18 日期化记录，月份 OPEN](records/2026-12.md)
+- 最新 Daily: [2026-12-19｜不要把旧快照的空回执与新水位拼起来](records/2026-12-19.md)
+- 当前月度事实源: [2026-12，12/01–19 日期化记录，月份 OPEN](records/2026-12.md)
 - 上一月事实源: [2026-11](records/2026-11.md)
 - 最新特殊专题: [2026-11-25 Git LFS 对象上传重试与 digest 验证](special/2026-11-25-github-lfs-retry-object.md)
 - 当前 Special inventory: 30 (original 9 + 21 retrospective mappings verified 2026-11-27; no new controlled experiment or independent window)
 - 2026 H2 elapsed event-month Special inventory: July 7 / August 7 / September 7 / October 5 / November 4. December NOT_DUE; no future events populated.
-- 最新派生周期审查: [12/07–12/12](audits/2026-12-07--2026-12-12.md)，不增加执行或研究计数；[W49 基线](audits/2026-11-30--2026-12-06.md)保留
+- 最新派生周期审查: [12/13–12/18](audits/2026-12-13--2026-12-18.md)，[12/07–12/12](audits/2026-12-07--2026-12-12.md)，不增加执行或研究计数；[W49 基线](audits/2026-11-30--2026-12-06.md)保留
 - 最新留存结构修正: [2026-12-09 · 既有记录与 W49 路由](corrections/2026-12-09-structural-contract-round1.md)，不增加实验或执行窗口
 - 前期合并后修正对账: [2026-11-05 handoff query coverage-end](corrections/2026-11-05-handoff-query-coverage-postmerge.md)
 - 前期 handoff 证据绑定修正: [2026-11-05 case-to-trace](corrections/2026-11-05-handoff-case-trace-binding-postmerge.md)
