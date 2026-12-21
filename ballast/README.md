@@ -1,4 +1,9 @@
-# Current retained view — 2026-12-20 AS_OF
+# Current retained view — 2026-12-21 AS_OF
+
+- [Latest Daily](records/2026-12-21.md) — 覆盖水位不能跨空洞证明操作未发生
+- 21 dated December records in this candidate; one bounded SQLite control today, neither independent replication nor natural-month close
+
+# Prior retained view — 2026-12-20 AS_OF
 
 - [Latest Daily](records/2026-12-20.md)
 - 20 dated December records in this tree; local scope control only, not independent validation
