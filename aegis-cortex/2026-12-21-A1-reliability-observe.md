@@ -38,7 +38,7 @@ Uncertainty: 真实宿主、外部接收端与独立复现尚未验证
 
 ## RAW_RELIABILITY_SIGNAL_LOG
 
-[CPython 3.12 Future.result / Future.cancel](https://docs.python.org/3.12/library/concurrent.futures.html#concurrent.futures.Future) 公开定义等待与取消的边界。单 worker 的 ThreadPoolExecutor 以 Event 控制运行中的 Future，再排入一个尚未开始的 Future
+[CPython 3.12 Future.result / Future.cancel](https://docs.python.org/3.12/library/concurrent.futures.html#concurrent.futures.Future) 公开定义等待与取消的边界. 单 worker 的 ThreadPoolExecutor 以 Event 控制运行中的 Future，再排入一个尚未开始的 Future
 
 | 条件 | 观测 |
 | --- | --- |
@@ -47,7 +47,7 @@ Uncertainty: 真实宿主、外部接收端与独立复现尚未验证
 | 请求取消尚未开始的 Future | True |
 | 释放 Event 前、后读取本地合成 sink | 先空，后恰好一次运行任务标记；被取消的排队任务没有执行 |
 
-该反例否定“超时后必可取消并阻止所有后续效果”。它不说明所有超时必有副作用，不构成宿主事故、网络副作用、生产启停、既有授权或自动重试依据
+该反例否定“超时后必可取消并阻止所有后续效果”. 它不说明所有超时必有副作用，不构成宿主事故、网络副作用、生产启停、既有授权或自动重试依据
 
 ## NEXT_HANDOFF
 

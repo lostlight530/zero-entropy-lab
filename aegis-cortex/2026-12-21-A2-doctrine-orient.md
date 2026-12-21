@@ -32,7 +32,7 @@ Remaining Uncertainty: 真实授权、目标接收与生产执行均未验证
 
 ## ORIENTATION_NOTES
 
-[原生 A1](2026-12-21-A1-reliability-observe.md) 的单 worker 实验为同一证据谱系，不是独立 A 系列，也不假定候选已合并。于 2026-12-21T04:01:12.343Z 实跑 JavaScript 三分法合成模型，三组断言均得预期：
+[原生 A1](2026-12-21-A1-reliability-observe.md) 的单 worker 实验为同一证据谱系，不是独立 A 系列，也不假定候选已合并. 于 2026-12-21T04:01:12.343Z 实跑 JavaScript 三分法合成模型，三组断言均得预期：
 
 | 调用方状态 | 工作状态 | 目标回执 |
 | --- | --- | --- |
@@ -40,11 +40,11 @@ Remaining Uncertainty: 真实授权、目标接收与生产执行均未验证
 | TIMEOUT | ENDED | LOCAL_FIXTURE_RECEIPT |
 | RETURNED | ENDED | UNKNOWN |
 
-唯一承认回执的情形是合成接收账本存在精确操作标识。模型不调用网络、不发送重试，也不能证明 CPython 再复现或接收方的可信身份。留存 RETURNED 但无回执的反例，以防把返回和效果相加
+唯一承认回执的情形是合成接收账本存在精确操作标识. 模型不调用网络、不发送重试，也不能证明 CPython 再复现或接收方的可信身份. 留存 RETURNED 但无回执的反例，以防把返回和效果相加
 
 ## NO_DECISION_SECTION
 
-EXTERNAL_RISK_SUPPORTED / LOCAL_INCIDENT_NOT_ESTABLISHED。只建议记录 caller_wait、worker_terminal、target_receipt 三个独立字段，决定真实重试仍需查明目标、操作、授权与接收方回执。没有变更本仓宿主、策略或调度
+EXTERNAL_RISK_SUPPORTED / LOCAL_INCIDENT_NOT_ESTABLISHED. 只建议记录 caller_wait、worker_terminal、target_receipt 三个独立字段，决定真实重试仍需查明目标、操作、授权与接收方回执. 没有变更本仓宿主、策略或调度
 
 ## NEXT_HANDOFF
 
@@ -54,3 +54,9 @@ EXTERNAL_RISK_SUPPORTED / LOCAL_INCIDENT_NOT_ESTABLISHED。只建议记录 calle
 
 Boundary Violation: NO
 不新增宿主动作、调度、权限或生产写入，不声称独立复验
+
+## 2026-12-21 — 后续依赖复核与当前解释
+
+原执行读取的是同一未合并候选分支，未满足“上游先合并再读取”的依赖闸门，记为 ORIGINAL_DEPENDENCY_NOT_MET；本次不回填原执行成功，不把同时合并视为当时依赖已满足
+
+后续文档复核读取 [上游固定正文](https://github.com/lostlight530/zero-entropy-lab/blob/1c860e5e01c205638b7c7a3b99601e88935fe8a2/aegis-cortex/2026-12-21-A1-reliability-observe.md)，blob `bd012574ce2f9bb28c6ea442c04bc9320eeec073`；[原始交付 #1110](https://github.com/lostlight530/zero-entropy-lab/pull/1110) 已合并，仅证明后续可见性，不改变原执行顺序。本节是后续解释校正，不是重跑原实验、原生任务成功或新增独立来源；原有受控模型和未验证边界保持不变
