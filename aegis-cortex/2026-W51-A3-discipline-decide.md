@@ -26,7 +26,7 @@ Local Incident State: NOT_ESTABLISHED
 
 ## WEEKLY_RISK_SYNTHESIS
 
-按 [Aegis 证据政策](EVIDENCE_POLICY.md) 从周一到周日的 7 个闭合日期原样复核 14/14 个固定路径，以下是存档自报原始执行状态；完整路径覆盖不意味着运行复现、外部验证或生产认可。没有把同一日 Observe 与 Orient 计为独立来源，也不把一天内的两条记录写成两个事故
+按 [Aegis 证据政策](EVIDENCE_POLICY.md) 从周一到周日的 7 个闭合日期原样复核 14/14 个固定路径，以下是存档自报原始执行状态；完整路径覆盖不意味着运行复现、外部验证或生产认可. 没有把同一日 Observe 与 Orient 计为独立来源，也不把一天内的两条记录写成两个事故
 
 | 日期、任务与原始结论主题 | Git Blob | 原执行字段（历史自报独立保存） |
 |---|---|---|
@@ -45,13 +45,13 @@ Local Incident State: NOT_ESTABLISHED
 | [A1 — 2026-12-20 / 聚合异常与同组任务的终态分账](https://github.com/lostlight530/zero-entropy-lab/blob/3172490563d713b9db7c72a5bb77d5eec14d14f8/aegis-cortex/2026-12-20-A1-reliability-observe.md) | `d14781a891cb9bf78d0ca61791c1df22be8fe6ac` | SOURCE_AND_LOCAL_CPYTHON_CONTROL_COMPLETE |
 | [A2 — 2026-12-20 / 组内取消不能回滚先前标记](https://github.com/lostlight530/zero-entropy-lab/blob/3172490563d713b9db7c72a5bb77d5eec14d14f8/aegis-cortex/2026-12-20-A2-doctrine-orient.md) | `efd31cdb5ab272ce1d75bce01645eef45ee1b22a` | SOURCE_AND_CPYTHON_COUNTERCONTROL_COMPLETE |
 
-各原执行标签的读取计数：BOUNDED_SOURCE_REVIEW_EXECUTED=7；BOUNDED_ORIENTATION_REVIEW_EXECUTED=1；BOUNDED_SOURCE_REVIEW_AND_LOCAL_PREDICATES_EXECUTED=1；BOUNDED_ORIENTATION_SOURCE_REVIEW_EXECUTED=1；REAL_LOCAL_CPYTHON_CONTROL_COMPLETE=1；SOURCE_AND_CPYTHON_COUNTERCONTROL_COMPLETE=2；SOURCE_AND_LOCAL_CPYTHON_CONTROL_COMPLETE=1。这些只是记录类型分布；不用于推导现实频率、部署覆盖或可信度
+各原执行标签的读取计数：BOUNDED_SOURCE_REVIEW_EXECUTED=7；BOUNDED_ORIENTATION_REVIEW_EXECUTED=1；BOUNDED_SOURCE_REVIEW_AND_LOCAL_PREDICATES_EXECUTED=1；BOUNDED_ORIENTATION_SOURCE_REVIEW_EXECUTED=1；REAL_LOCAL_CPYTHON_CONTROL_COMPLETE=1；SOURCE_AND_CPYTHON_COUNTERCONTROL_COMPLETE=2；SOURCE_AND_LOCAL_CPYTHON_CONTROL_COMPLETE=1. 这些只是记录类型分布；不用于推导现实频率、部署覆盖或可信度
 
 ## 本轮判断与反证
 
-Dec14–17 的后台响应、诊断静默、分片和释放完成都不能替代末端效果；Dec18 重试配置与授权分开；Dec19–20 的本地 CPython 对照为终态与早前已记录效果分离提供实例，而非系统失效率。
+Dec14–17 的后台响应、诊断静默、分片和释放完成都不能替代末端效果；Dec18 重试配置与授权分开；Dec19–20 的本地 CPython 对照为终态与早前已记录效果分离提供实例，而非系统失效率. 
 
-若只有某次回调/回复、释放尝试或临时数据，却无可核验的目标对象历史和精确尝试回执，仍不能断言最终效果。外部系统真实覆盖、故障率、生产部署和独立复现为 UNKNOWN 或 NOT_TESTED。EXTERNAL_RISK_SUPPORTED / LOCAL_INCIDENT_NOT_ESTABLISHED。本轮独立周合成不追写 Daily 状态，December OPEN / month close NOT_DUE。
+若只有某次回调/回复、释放尝试或临时数据，却无可核验的目标对象历史和精确尝试回执，仍不能断言最终效果. 外部系统真实覆盖、故障率、生产部署和独立复现为 UNKNOWN 或 NOT_TESTED. EXTERNAL_RISK_SUPPORTED / LOCAL_INCIDENT_NOT_ESTABLISHED. 本轮独立周合成不追写 Daily 状态，December OPEN / month close NOT_DUE. 
 
 ## DECISION_SET
 
