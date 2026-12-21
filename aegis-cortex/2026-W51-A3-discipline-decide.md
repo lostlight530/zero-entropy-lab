@@ -1,12 +1,30 @@
 # A3 — W51 / 终态、释放和效果三分账
 
+## CORTEX_RUN_HEADER
+Task ID: A3
+Target Week: 2026-W51
+Logical Week Basis: Asia/Shanghai
+Coverage Window: 2026-12-14 to 2026-12-20
+Record Provenance: HUMAN_AUTHORIZED_SUBSTITUTE
+Current Delivery State: REVIEW_CANDIDATE
+Historical Execution State: PRESERVE_DAILY_ORIGINAL_RECEIPTS
+
 Logical Period: 2026-W51 (2026-12-14T00:00+08:00 through 2026-12-21T00:00+08:00, end-exclusive)
 Task: zero/aegis/A3; closed-week prospective synthesis prepared 2026-12-21T04:02:52.792Z
 Producer: Relay, authorized bounded substitute
 Source main: `3172490563d713b9db7c72a5bb77d5eec14d14f8`
 Decision: NO_DECISION / NO_HOST_CHANGE; weekly review executed, remote delivery is separate
 
-## 本周来源覆盖
+## INPUT_RECORD
+
+Daily Coverage Matrix: 14/14 同周存档来源，由本周合成读取，详见周来源矩阵或同周上游的固定路径
+Inherited Evidence: 保留实际源状态与身份，重复材料不是独立验证
+Independent Evidence Added: NONE
+Missing Inputs Preserved: 无缺失日期路径；宿主生产效果与独立再验证仍未知
+External Risk State: BOUNDED_RESEARCH_EVIDENCE_ONLY
+Local Incident State: NOT_ESTABLISHED
+
+## WEEKLY_RISK_SYNTHESIS
 
 按 [Aegis 证据政策](EVIDENCE_POLICY.md) 从周一到周日的 7 个闭合日期原样复核 14/14 个固定路径，以下是存档自报原始执行状态；完整路径覆盖不意味着运行复现、外部验证或生产认可。没有把同一日 Observe 与 Orient 计为独立来源，也不把一天内的两条记录写成两个事故
 
@@ -34,3 +52,22 @@ Decision: NO_DECISION / NO_HOST_CHANGE; weekly review executed, remote delivery 
 Dec14–17 的后台响应、诊断静默、分片和释放完成都不能替代末端效果；Dec18 重试配置与授权分开；Dec19–20 的本地 CPython 对照为终态与早前已记录效果分离提供实例，而非系统失效率。
 
 若只有某次回调/回复、释放尝试或临时数据，却无可核验的目标对象历史和精确尝试回执，仍不能断言最终效果。外部系统真实覆盖、故障率、生产部署和独立复现为 UNKNOWN 或 NOT_TESTED。EXTERNAL_RISK_SUPPORTED / LOCAL_INCIDENT_NOT_ESTABLISHED。本轮独立周合成不追写 Daily 状态，December OPEN / month close NOT_DUE。
+
+## DECISION_SET
+
+Decision ID: DEC-2026W51-AEGIS-01
+Decision Status: NO_HOST_CHANGE
+仅把观察、工作终态、接收证据的区别保留为可复验的研究决策
+
+## DO_NOT_CHANGE
+
+Host Repository Change: NO
+不依据历史记录数量推断独立实验、实际事故或系统采用
+
+## HANDOFF_TO_A4
+
+只交接上述 Decision ID 的后续验证设计，当前未启用宿主变更
+
+## BOUNDARY_CHECK
+
+Boundary Violation: NO
