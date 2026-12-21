@@ -1,4 +1,9 @@
-# Current retained view — 2026-12-20 AS_OF
+# Current retained view — 2026-12-21 AS_OF
+
+- [Latest Daily](records/2026-12-21.md) — 覆盖水位不能跨空洞证明操作未发生
+- 21 dated December records in this candidate; one bounded SQLite control today, neither independent replication nor natural-month close
+
+# Prior retained view — 2026-12-20 AS_OF
 
 - [Latest Daily](records/2026-12-20.md)
 - 20 dated December records in this tree; local scope control only, not independent validation
@@ -53,7 +58,7 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 ## 当前入口
 
-- 最新 Daily: [2026-12-20｜同一快照里的全局水位不能替代目标分区覆盖](records/2026-12-20.md)
+- 最新 Daily: [2026-12-21｜覆盖水位不能跨空洞证明操作未发生](records/2026-12-21.md)
 - 当前月度事实源: [2026-12，12/01–20 日期化记录，月份 OPEN](records/2026-12.md)
 - 上一月事实源: [2026-11](records/2026-11.md)
 - 最新特殊专题: [2026-11-25 Git LFS 对象上传重试与 digest 验证](special/2026-11-25-github-lfs-retry-object.md)
