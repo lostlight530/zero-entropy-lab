@@ -22,7 +22,7 @@ Source main: 7160841c7a2e052e8137512b016bb289da6a3222
 
 ## INPUT_RECORD
 
-实际前置 [PR #1115](https://github.com/lostlight530/zero-entropy-lab/pull/1115) 已合并并从当时最新 main 读回 [源记录](https://github.com/lostlight530/zero-entropy-lab/blob/7160841c7a2e052e8137512b016bb289da6a3222/aegis-cortex/2026-12-22-A1-reliability-observe.md)，精确 blob ca0f011cfc0391d78dbae8d7cbd25b4ac1e78a95。在完成合并回读后开始本轮，非同一未合并候选，前置真实满足。执行 UTC 2026-12-22T04:50:04.096Z–2026-12-22T04:50:04.099Z，v24.24.0
+实际前置 [PR #1115](https://github.com/lostlight530/zero-entropy-lab/pull/1115) 已合并并从当时最新 main 读回 [源记录](https://github.com/lostlight530/zero-entropy-lab/blob/7160841c7a2e052e8137512b016bb289da6a3222/aegis-cortex/2026-12-22-A1-reliability-observe.md)，精确 blob ca0f011cfc0391d78dbae8d7cbd25b4ac1e78a95. 在完成合并回读后开始本轮，非同一未合并候选，前置真实满足. 执行 UTC 2026-12-22T04:50:04.096Z–2026-12-22T04:50:04.099Z，v24.24.0
 
 ## RISK_CLASSIFICATION
 
@@ -33,7 +33,7 @@ Remaining Uncertainty: 真实授权与接收方权威未知
 
 ## ORIENTATION_NOTES
 
-继承 A1 的三种 done=true 终态，另以合成回执 X 代表目标 operation，Y 表示另一对象。下面实际断言四组，不声称 CPython 第二次实验或真实权威验收
+继承 A1 的三种 done=true 终态，另以合成回执 X 代表目标 operation，Y 表示另一对象. 下面实际断言四组，不声称 CPython 第二次实验或真实权威验收
 
 | 合成情形 | done | result | 精确 X 回执 |
 | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Remaining Uncertainty: 真实授权与接收方权威未知
 
 ## NO_DECISION_SECTION
 
-EXTERNAL_RISK_SUPPORTED / LOCAL_INCIDENT_NOT_ESTABLISHED。返回和异常均不能代替外部接收证据；异常但存在合成 X 回执与正常返回但缺失 X 回执是两个阴性反例。实际重试仍需独立授权、目标代际、真实接收端及事件顺序。未运行外部调用和实际权限变更，不升格宿主结论
+EXTERNAL_RISK_SUPPORTED / LOCAL_INCIDENT_NOT_ESTABLISHED. 返回和异常均不能代替外部接收证据；异常但存在合成 X 回执与正常返回但缺失 X 回执是两个阴性反例. 实际重试仍需独立授权、目标代际、真实接收端及事件顺序. 未运行外部调用和实际权限变更，不升格宿主结论
 
 ## NEXT_HANDOFF
 
