@@ -1,4 +1,9 @@
-# Current retained view — 2026-12-21 AS_OF
+# Current retained view — 2026-12-22 AS_OF
+
+- [Latest Daily](records/2026-12-22.md) — 重叠及异代际覆盖不能消解空洞
+- 22 dated December records in candidate; no independent replication or month close
+
+# Prior retained view — 2026-12-21 AS_OF
 
 - [Latest Daily](records/2026-12-21.md) — 覆盖水位不能跨空洞证明操作未发生
 - 21 dated December records in this candidate; one bounded SQLite control today, neither independent replication nor natural-month close
@@ -58,8 +63,8 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 ## 当前入口
 
-- 最新 Daily: [2026-12-21｜覆盖水位不能跨空洞证明操作未发生](records/2026-12-21.md)
-- 当前月度事实源: [2026-12，12/01–20 日期化记录，月份 OPEN](records/2026-12.md)
+- 最新 Daily: [2026-12-22｜覆盖区间归并不等于授权或历史效果证明](records/2026-12-22.md)
+- 当前月度事实源: [2026-12，12/01–22 日期化记录，月份 OPEN](records/2026-12.md)
 - 上一月事实源: [2026-11](records/2026-11.md)
 - 最新特殊专题: [2026-11-25 Git LFS 对象上传重试与 digest 验证](special/2026-11-25-github-lfs-retry-object.md)
 - 当前 Special inventory: 30 (original 9 + 21 retrospective mappings verified 2026-11-27; no new controlled experiment or independent window)
