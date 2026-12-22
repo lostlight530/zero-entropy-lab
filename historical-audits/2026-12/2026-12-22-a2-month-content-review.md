@@ -211,3 +211,9 @@ Each row links actual currently retained dated sources; source count is inventor
 ## Output state
 
 Current A2 prospective candidate; exact-head review and merge separate. No historical source overwritten, no native execution replaced, no new schedule or release. No final month closure, no unsupported inference.
+
+## 2026-12-22 — 后续交付关系补充
+
+原 A2 截点早于本日辅助研究交付，原文 NOT_OBSERVED / candidate 判断保留为当时事实，不回填原覆盖数或实际执行时间。本轮随后读取确认 [原始交付 #1119](https://github.com/lostlight530/zero-entropy-lab/pull/1119) 于 2026-12-22T05:02:03Z 合并，merge `0dc7c8d9b3949099cc6eec617a1ef4e0eff42c04`；[本日记录](https://github.com/lostlight530/zero-entropy-lab/blob/0dc7c8d9b3949099cc6eec617a1ef4e0eff42c04/ballast/records/2026-12-22.md) 的保留 blob 为 `3bfe3bff9ddb8d79ef1588eb063216de9ec77ae5`
+
+当前关系为 LATER_DELIVERED_AND_RETAINED：辅助研究已从候选进入后续主干保留状态，原文中的缺口不再作为当前缺口；原始研究仍保留 PARTIAL 与受控模型范围。本次是文档关系回读，未重跑原实验、不新增独立来源、不提升为生产、科学复现或自然月结，也不改变原始 A2 additions 或当时覆盖身份

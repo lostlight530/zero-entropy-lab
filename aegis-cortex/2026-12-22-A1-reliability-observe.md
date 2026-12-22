@@ -39,7 +39,7 @@ Uncertainty: 生产接收端、实际许可与独立复验未知
 
 ## RAW_RELIABILITY_SIGNAL_LOG
 
-一条单 worker 运行 Future 被 Event 阻塞，成功取消排队的第二项，再排入主动抛 ValueError 的任务释放 Event 后分别取得 result，再读取 done/cancelled
+一条单 worker 运行 Future 被 Event 阻塞，成功取消排队的第二项，再排入主动抛 ValueError 的任务；释放 Event 后分别取得 result，再读取 done/cancelled
 
 | 条件 | done | cancelled | 实际 result |
 | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ Uncertainty: 生产接收端、实际许可与独立复验未知
 | 运行抛异常 | True | False | VALUE_ERROR |
 | 排队时取消 | True | True | CANCELLED |
 
-三项断言通过，同一终态 flag 对三种不同结果都成立，弱法只看 done 会出现两处错误成功判定昨日研究的是等待者超时与取消可否发生，本轮区分工作结束、取消、异常、返回没有真实外部接收方，也没有测试实际重试授权
+三项断言通过，同一终态 flag 对三种不同结果都成立，弱法只看 done 会出现两处错误成功判定. 昨日研究的是等待者超时与取消可否发生；本轮区分工作结束、取消、异常、返回. 没有真实外部接收方，也没有测试实际重试授权
 
 ## NEXT_HANDOFF
 
