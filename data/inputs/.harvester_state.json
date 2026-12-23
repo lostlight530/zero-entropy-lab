@@ -335,16 +335,16 @@
     "agentclientprotocol/agent-client-protocol": {
       "documents": {
         "CHANGELOG.md": {
-          "blob_sha": "c6ee693677a098bc6485ee4ffba6cd0649947439",
-          "commit_sha": "0514d64fa228df0b9def0446829d49046fc2e0f4",
-          "content_hash": "cdbfb1d69adbfc5956bd75efe38e577a8ac9b556d21f01f2d1788e4b72803751",
+          "blob_sha": "ae776dca5d24424484594bbe4d6ec88b8453f5f6",
+          "commit_sha": "5ae7a2a51d74f0856c2d4264db21bd23ef3c93fd",
+          "content_hash": "23c35e79d428e00e5b4df0db8b4d63711334fe0cadae948bf8a3aba3b6dd0ff3",
           "entity_id": "external_doc_agentclientprotocol_agent_client_protocol_changelog_md",
-          "observed_blob_sha": "c6ee693677a098bc6485ee4ffba6cd0649947439",
-          "observed_commit_sha": "0514d64fa228df0b9def0446829d49046fc2e0f4",
-          "observed_tree_sha": "32448f5ba1a87c361819b0966df915b68a2ee1b0",
-          "output": "current/protocols/agentclientprotocol_agent_client_protocol/CHANGELOG.md__c6ee693677a0__0514d64fa228.md",
-          "sha": "c6ee693677a098bc6485ee4ffba6cd0649947439",
-          "tree_sha": "32448f5ba1a87c361819b0966df915b68a2ee1b0"
+          "observed_blob_sha": "ae776dca5d24424484594bbe4d6ec88b8453f5f6",
+          "observed_commit_sha": "5ae7a2a51d74f0856c2d4264db21bd23ef3c93fd",
+          "observed_tree_sha": "deeb9ed5755fa20c790fc75be1d204313798a307",
+          "output": "current/protocols/agentclientprotocol_agent_client_protocol/CHANGELOG.md__ae776dca5d24__5ae7a2a51d74.md",
+          "sha": "ae776dca5d24424484594bbe4d6ec88b8453f5f6",
+          "tree_sha": "deeb9ed5755fa20c790fc75be1d204313798a307"
         },
         "README.md": {
           "blob_sha": "b6ce05c14c52a2eab231ededac517eeda0cfbb2a",
@@ -359,7 +359,7 @@
           "tree_sha": "32448f5ba1a87c361819b0966df915b68a2ee1b0"
         }
       },
-      "last_checked_at": "2026-12-17T01:57:44.671650+00:00"
+      "last_checked_at": "2026-12-23T01:51:11.350978+00:00"
     },
     "agentscope-ai/agentscope": {
       "documents": {
@@ -1459,19 +1459,19 @@
     "modelcontextprotocol/modelcontextprotocol": {
       "documents": {
         "README.md": {
-          "blob_sha": "477b1bdfe6a8b6352a9fa8d307a9873b533b9498",
-          "commit_sha": "94f4ebc8ecb3764584bc30d5139d57c03692b734",
-          "content_hash": "a0d677e6efa88c044d9555c132bb281ab0f348385fb61e609cd3176915dd3817",
+          "blob_sha": "e13559c90622d52a5ac6c8c31a7c781de3323031",
+          "commit_sha": "fb2bcf7ed6be7c262d60b4323690b08d08b8c1ad",
+          "content_hash": "58cc8331a7d62d60888e4d5e4b9e7392fee5114272b5fbe3dd1ce18307080f0e",
           "entity_id": "doc_modelcontextprotocol_modelcontextprotocol_readme_md_4e4811014ee7",
-          "observed_blob_sha": "477b1bdfe6a8b6352a9fa8d307a9873b533b9498",
-          "observed_commit_sha": "94f4ebc8ecb3764584bc30d5139d57c03692b734",
-          "observed_tree_sha": "efe4ae8cea93a57d4bebc5246fe3d663e506b800",
-          "output": "current/protocols/modelcontextprotocol_modelcontextprotocol/README.md__477b1bdfe6a8__94f4ebc8ecb3.md",
-          "sha": "477b1bdfe6a8b6352a9fa8d307a9873b533b9498",
-          "tree_sha": "efe4ae8cea93a57d4bebc5246fe3d663e506b800"
+          "observed_blob_sha": "e13559c90622d52a5ac6c8c31a7c781de3323031",
+          "observed_commit_sha": "fb2bcf7ed6be7c262d60b4323690b08d08b8c1ad",
+          "observed_tree_sha": "357480ca1573fc1458f33852fab4af10bf102d13",
+          "output": "current/protocols/modelcontextprotocol_modelcontextprotocol/README.md__e13559c90622__fb2bcf7ed6be.md",
+          "sha": "e13559c90622d52a5ac6c8c31a7c781de3323031",
+          "tree_sha": "357480ca1573fc1458f33852fab4af10bf102d13"
         }
       },
-      "last_checked_at": "2026-11-08T06:43:28.943656+00:00"
+      "last_checked_at": "2026-12-23T01:51:04.753589+00:00"
     },
     "modelcontextprotocol/python-sdk": {
       "documents": {
@@ -1522,28 +1522,28 @@
           "tree_sha": "6ca20de1a25e367e65c517a917d23f6b902e2f2f"
         },
         "README.md": {
-          "blob_sha": "40f490c110cd584f7034bd221c6da37379fc41ff",
-          "commit_sha": "28e9f4fca26dd1c7e679398b87182868ecfad714",
-          "content_hash": "5ddbb86c44e6146d10e81a283041265d61e2aa031ef976f409a11194abb93f0a",
+          "blob_sha": "0037aed516fe231d6098a1ee1abf454e587431b9",
+          "commit_sha": "f8bbbe995099c9ec0f2238d48a6053f3758345f2",
+          "content_hash": "cc09b2a8ef9723efea51644dccae935ee3f7e05ba17f19a3135132fb2df098b0",
           "entity_id": "external_doc_openai_openai_agents_python_readme_md",
-          "observed_blob_sha": "40f490c110cd584f7034bd221c6da37379fc41ff",
-          "observed_commit_sha": "28e9f4fca26dd1c7e679398b87182868ecfad714",
-          "observed_tree_sha": "89dcb1adc80a2ac389b5215477f124e483a9c711",
-          "output": "current/agent-runtime/openai_openai_agents_python/README.md__40f490c110cd__28e9f4fca26d.md",
-          "sha": "40f490c110cd584f7034bd221c6da37379fc41ff",
-          "tree_sha": "89dcb1adc80a2ac389b5215477f124e483a9c711"
+          "observed_blob_sha": "0037aed516fe231d6098a1ee1abf454e587431b9",
+          "observed_commit_sha": "f8bbbe995099c9ec0f2238d48a6053f3758345f2",
+          "observed_tree_sha": "7a49f5ed0fc7137334387b4604ee8f86e212e1b0",
+          "output": "current/agent-runtime/openai_openai_agents_python/README.md__0037aed516fe__f8bbbe995099.md",
+          "sha": "0037aed516fe231d6098a1ee1abf454e587431b9",
+          "tree_sha": "7a49f5ed0fc7137334387b4604ee8f86e212e1b0"
         },
         "examples/a2a/README.md": {
-          "blob_sha": "9275843871a04d3effe56ed6e82016333a6293ab",
-          "commit_sha": "838fd6d3b7f1c8b0b27c40284f9a816235376d15",
-          "content_hash": "78cf8f14077f7dc4bef245255a53298d72438123d44e89643e26ea989e62e398",
+          "blob_sha": "f5cc40f88ac236ec018c78d3ab6cc232254f8b90",
+          "commit_sha": "f8bbbe995099c9ec0f2238d48a6053f3758345f2",
+          "content_hash": "1aab91590efb5800b1d62e77b99b2fabb43f7c188e198dbfd095c5859399f12f",
           "entity_id": "external_doc_openai_openai_agents_python_examples_a2a_readme_md",
-          "observed_blob_sha": "9275843871a04d3effe56ed6e82016333a6293ab",
-          "observed_commit_sha": "838fd6d3b7f1c8b0b27c40284f9a816235376d15",
-          "observed_tree_sha": "dc60e24735607967c0acf5d7f1518c3cf7ce2229",
-          "output": "current/agent-runtime/openai_openai_agents_python/examples__a2a__README.md__9275843871a0__838fd6d3b7f1.md",
-          "sha": "9275843871a04d3effe56ed6e82016333a6293ab",
-          "tree_sha": "dc60e24735607967c0acf5d7f1518c3cf7ce2229"
+          "observed_blob_sha": "f5cc40f88ac236ec018c78d3ab6cc232254f8b90",
+          "observed_commit_sha": "f8bbbe995099c9ec0f2238d48a6053f3758345f2",
+          "observed_tree_sha": "7a49f5ed0fc7137334387b4604ee8f86e212e1b0",
+          "output": "current/agent-runtime/openai_openai_agents_python/examples__a2a__README.md__f5cc40f88ac2__f8bbbe995099.md",
+          "sha": "f5cc40f88ac236ec018c78d3ab6cc232254f8b90",
+          "tree_sha": "7a49f5ed0fc7137334387b4604ee8f86e212e1b0"
         },
         "examples/a2a/after_approval.py": {
           "blob_sha": "867061217c7ee64f49e9fa886a528aba370f49db",
@@ -1904,6 +1904,18 @@
           "output": "current/agent-runtime/openai_openai_agents_python/examples__a2a__publish_from_tool.py__f27519bb7380__838fd6d3b7f1.md",
           "sha": "f27519bb7380624e6ee6edd37d8378e9bbac3afc",
           "tree_sha": "dc60e24735607967c0acf5d7f1518c3cf7ce2229"
+        },
+        "examples/a2a/recovery.py": {
+          "blob_sha": "722a4d53d5a5a35138d3931b3a17de946348c3c1",
+          "commit_sha": "f8bbbe995099c9ec0f2238d48a6053f3758345f2",
+          "content_hash": "c49f04cc7634432bff2e0f14b4aae0310e801d216b7088830cf34ea77740bae0",
+          "entity_id": "external_doc_openai_openai_agents_python_examples_a2a_recovery_py",
+          "observed_blob_sha": "722a4d53d5a5a35138d3931b3a17de946348c3c1",
+          "observed_commit_sha": "f8bbbe995099c9ec0f2238d48a6053f3758345f2",
+          "observed_tree_sha": "7a49f5ed0fc7137334387b4604ee8f86e212e1b0",
+          "output": "current/agent-runtime/openai_openai_agents_python/examples__a2a__recovery.py__722a4d53d5a5__f8bbbe995099.md",
+          "sha": "722a4d53d5a5a35138d3931b3a17de946348c3c1",
+          "tree_sha": "7a49f5ed0fc7137334387b4604ee8f86e212e1b0"
         },
         "examples/a2a/retryable_resume.py": {
           "blob_sha": "be47c9f57cef2eb368c4720ca4655fb78dd0f46f",
@@ -2842,7 +2854,7 @@
           "tree_sha": "6619014cb5e3c71b86bae8fa1b2514c9d73d8f76"
         }
       },
-      "last_checked_at": "2026-12-22T02:56:21.781269+00:00"
+      "last_checked_at": "2026-12-23T01:51:14.381526+00:00"
     },
     "pydantic/pydantic-ai": {
       "documents": {
@@ -3016,16 +3028,16 @@
           "tree_sha": "2dfbd0359b3322b83aea3f6eb4b17a859d64f8d1"
         },
         "docs/design/cuda_graphs_multimodal.md": {
-          "blob_sha": "a8f287a5386aabc6cf9e941a9b3f6e82e4a7dc4b",
-          "commit_sha": "fe734e6578b0245c61a08aec7e87f821b9949f3e",
-          "content_hash": "075270c2b54be763195d26ef60550a1d6c16fef954de1d9605a14cc498363006",
+          "blob_sha": "8e3a23292891caee3fe1dea476e4cc42615b416f",
+          "commit_sha": "f84f11ae3dedb74b612164d9e80f2d8f25e67b83",
+          "content_hash": "f1d76701737e08ec182e6173e9f420daac6b7f8c9dda137562a2c4f7441a8f7d",
           "entity_id": "external_doc_vllm_project_vllm_docs_design_cuda_graphs_multimodal_md",
-          "observed_blob_sha": "a8f287a5386aabc6cf9e941a9b3f6e82e4a7dc4b",
-          "observed_commit_sha": "fe734e6578b0245c61a08aec7e87f821b9949f3e",
-          "observed_tree_sha": "5474e6d2830a5a178fd8ab73eaccfaa971510af4",
-          "output": "current/serving-inference/vllm_project_vllm/docs__design__cuda_graphs_multimodal.md__a8f287a5386a__fe734e6578b0.md",
-          "sha": "a8f287a5386aabc6cf9e941a9b3f6e82e4a7dc4b",
-          "tree_sha": "5474e6d2830a5a178fd8ab73eaccfaa971510af4"
+          "observed_blob_sha": "8e3a23292891caee3fe1dea476e4cc42615b416f",
+          "observed_commit_sha": "f84f11ae3dedb74b612164d9e80f2d8f25e67b83",
+          "observed_tree_sha": "a427e4aedceab6fbc203f4fbe9e4d7c7e0986482",
+          "output": "current/serving-inference/vllm_project_vllm/docs__design__cuda_graphs_multimodal.md__8e3a23292891__f84f11ae3ded.md",
+          "sha": "8e3a23292891caee3fe1dea476e4cc42615b416f",
+          "tree_sha": "a427e4aedceab6fbc203f4fbe9e4d7c7e0986482"
         },
         "docs/design/custom_op.md": {
           "blob_sha": "9bfd0f3db98b017cc9453c7f560e983681290f84",
@@ -3184,16 +3196,16 @@
           "tree_sha": "0c3f96c9f829a04e2a866436a2bbe65bb5808481"
         },
         "docs/design/mm_processing.md": {
-          "blob_sha": "a5a99e2dde6e9121f295d2265ba9968ff1b32f26",
-          "commit_sha": "81668ca6e597e03ca6c495f215aabd0dbdcc3017",
-          "content_hash": "7b092160b96828a71bc2972de48a1c11407a07e750d1e2de17acfed904d09126",
+          "blob_sha": "1e0cc43f1e2b6360172741433fd854141a3e718b",
+          "commit_sha": "f84f11ae3dedb74b612164d9e80f2d8f25e67b83",
+          "content_hash": "b45626c76794cfbeb85aea95316fb5d10a1b920fc1f1161656ebdc1c01b1b311",
           "entity_id": "doc_vllm_project_vllm_docs_design_mm_processing_md_18d6c947e649",
-          "observed_blob_sha": "a5a99e2dde6e9121f295d2265ba9968ff1b32f26",
-          "observed_commit_sha": "81668ca6e597e03ca6c495f215aabd0dbdcc3017",
-          "observed_tree_sha": "0c161dbdf4a530add1273f9b8e9368e8219efe65",
-          "output": "current/serving-inference/vllm_project_vllm/docs__design__mm_processing.md__a5a99e2dde6e__81668ca6e597.md",
-          "sha": "a5a99e2dde6e9121f295d2265ba9968ff1b32f26",
-          "tree_sha": "0c161dbdf4a530add1273f9b8e9368e8219efe65"
+          "observed_blob_sha": "1e0cc43f1e2b6360172741433fd854141a3e718b",
+          "observed_commit_sha": "f84f11ae3dedb74b612164d9e80f2d8f25e67b83",
+          "observed_tree_sha": "a427e4aedceab6fbc203f4fbe9e4d7c7e0986482",
+          "output": "current/serving-inference/vllm_project_vllm/docs__design__mm_processing.md__1e0cc43f1e2b__f84f11ae3ded.md",
+          "sha": "1e0cc43f1e2b6360172741433fd854141a3e718b",
+          "tree_sha": "a427e4aedceab6fbc203f4fbe9e4d7c7e0986482"
         },
         "docs/design/model_runner_v2.md": {
           "blob_sha": "953491a535348304352d169eae1dcd362745cbad",
@@ -3484,24 +3496,24 @@
           "tree_sha": "cfeb3173928b2b51eb943c8f1dacbc9c3ebf57b4"
         }
       },
-      "last_checked_at": "2026-12-22T02:56:44.816971+00:00"
+      "last_checked_at": "2026-12-23T01:51:35.914483+00:00"
     },
     "volcengine/verl": {
       "documents": {
         "README.md": {
-          "blob_sha": "d43355d88d7b46f48d5eb92fe8c3541fb00c5035",
-          "commit_sha": "c32d2e927982eca01b98de06f6b892ceb2ba0644",
-          "content_hash": "481ba4eeb1e2a7dbb1bb72b8bcc2b4b6ef5ff774cf54133973e220c436afa32b",
+          "blob_sha": "b393b5feccf385c104b26e2803d84b8c1ed1bf3b",
+          "commit_sha": "4323e8ec7a9c02b8bdf7a0d9e52aa475219272f6",
+          "content_hash": "eb2e7fb072338833c5abffaa6fc720fadd524f42d0403614e2d414ab95e7dcd1",
           "entity_id": "external_doc_volcengine_verl_readme_md",
-          "observed_blob_sha": "d43355d88d7b46f48d5eb92fe8c3541fb00c5035",
-          "observed_commit_sha": "c32d2e927982eca01b98de06f6b892ceb2ba0644",
-          "observed_tree_sha": "6924d57a1cfed726b193a003c3710240a4ec6bb5",
-          "output": "current/memory-context-sandbox/volcengine_verl/README.md__d43355d88d7b__c32d2e927982.md",
-          "sha": "d43355d88d7b46f48d5eb92fe8c3541fb00c5035",
-          "tree_sha": "6924d57a1cfed726b193a003c3710240a4ec6bb5"
+          "observed_blob_sha": "b393b5feccf385c104b26e2803d84b8c1ed1bf3b",
+          "observed_commit_sha": "4323e8ec7a9c02b8bdf7a0d9e52aa475219272f6",
+          "observed_tree_sha": "a03d5a6d8f149d97cab6336f0d1cb02729557d86",
+          "output": "current/memory-context-sandbox/volcengine_verl/README.md__b393b5feccf3__4323e8ec7a9c.md",
+          "sha": "b393b5feccf385c104b26e2803d84b8c1ed1bf3b",
+          "tree_sha": "a03d5a6d8f149d97cab6336f0d1cb02729557d86"
         }
       },
-      "last_checked_at": "2026-12-04T10:52:01.293643+00:00"
+      "last_checked_at": "2026-12-23T01:52:05.868348+00:00"
     },
     "zai-org/Open-AutoGLM": {
       "documents": {
