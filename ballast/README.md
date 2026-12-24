@@ -1,4 +1,9 @@
-# Current structural view — 2026-12-23 AS_OF
+# Current structural view — 2026-12-24 AS_OF
+
+- [Latest Daily](records/2026-12-24.md) — 正向回执与保留失效不能静默择一
+- 24 dated records; five local SQLite controls, December OPEN; independent replication NOT_EXECUTED
+
+# Prior structural view — 2026-12-23 AS_OF
 
 - [Latest Daily](records/2026-12-23.md) — 明确保留失效不能被覆盖水位消解
 - 23 dated records; one bounded SQLite control and JS comparison, December OPEN; independent scientific replication NOT_EXECUTED
@@ -68,8 +73,8 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 ## 当前入口
 
-- 最新 Daily: [2026-12-23｜压缩后未保留的回执不能从覆盖水位推断未发生](records/2026-12-23.md)
-- 当前月度事实源: [2026-12，12/01–23 日期化记录，月份 OPEN](records/2026-12.md)
+- 最新 Daily: [2026-12-24｜正向回执与保留失效不能静默择一](records/2026-12-24.md)
+- 当前月度事实源: [2026-12，12/01–24 日期化记录，月份 OPEN](records/2026-12.md)
 - 上一月事实源: [2026-11](records/2026-11.md)
 - 最新特殊专题: [2026-11-25 Git LFS 对象上传重试与 digest 验证](special/2026-11-25-github-lfs-retry-object.md)
 - 当前 Special inventory: 30 (original 9 + 21 retrospective mappings verified 2026-11-27; no new controlled experiment or independent window)
