@@ -44,7 +44,7 @@ A1 证实 gather 正常返回可包含异常；A2 固定两个结果位置，弱
 | stale | ok,ok | a,b | 7/8 | true | false |
 | missing | ok,ok | a | 8/8 | true | false |
 
-actual Python Counter 判定，5 项断言通过，weak 5/5、guarded 1/5。全成功的判断仅限构造的二成员全成功任务，若实际合同允许部分结果，另行定义验收而不机械拒绝
+actual Python Counter 判定，5 项断言通过，weak 5/5、guarded 1/5；全成功的判断仅限构造的二成员全成功任务，若实际合同允许部分结果，另行定义验收而不机械拒绝
 
 ## NO_DECISION_SECTION
 
