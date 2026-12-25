@@ -67,7 +67,7 @@ asyncio.run(main())
 | fail | 1/1 | false | ValueError,str |
 | ok | 2/0 | false | str,str |
 
-两项实际断言退出0；返回时仍有待定成员，不主动清理会继续执行。此处 gate 控制无外部效果；后续收尾已实际完成
+两项实际断言退出0；返回时仍有待定成员，不主动清理会继续执行；此处 gate 控制无外部效果；后续收尾已实际完成
 
 ## NEXT_HANDOFF
 
