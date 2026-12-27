@@ -334,16 +334,23 @@ class ReasoningEngine:
 
             self.cortex.conn.commit()
 
-            top_names = []
-            for w, node_id in top_nodes:
-                name_row = self._query(f"SELECT name FROM entities WHERE id = '{node_id}'")
-                name = name_row[0][0] if name_row else node_id
-                top_names.append(f"{name}_{w:.2f}")
+            top_names = self._format_pagerank_top_nodes(top_nodes)
 
             return [f"PAGERANK_EMERGENCE: TOP_CONCEPTS_DISCOVERED_{'_'.join(top_names)}"]
         except Exception as e:
             logger.error(f"Error during PageRank calculation: {e}", exc_info=True)
             return [f"PAGERANK_EMERGENCE: ERROR_CALCULATING_PAGERANK"]
+
+    def _format_pagerank_top_nodes(self, top_nodes):
+        """Keep graph identity visible when display names are identical."""
+        labels = []
+        for weight, node_id in top_nodes:
+            row = self.cortex.conn.execute(
+                "SELECT name FROM entities WHERE id = ?", (node_id,)
+            ).fetchone()
+            name = row[0] if row else node_id
+            labels.append(f"{name} (id={node_id})_{weight:.2f}")
+        return labels
 
     def _query(self, sql):
         try:
