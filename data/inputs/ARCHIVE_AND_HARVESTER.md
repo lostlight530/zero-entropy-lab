@@ -33,6 +33,8 @@
 
 外部原文保持来源原貌，不修改其语言、标点和内容.
 
+旧快照中的可信度 1.0 为早期固定摄取标记，不是独立科研评价；新生成快照明确标示科研内容核验 NOT_ASSESSED，旧快照和原文不回写
+
 ## 失败协议
 
 Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败、JSONL 非法或报告格式违规时，Action 必须失败.
@@ -135,4 +137,4 @@ Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败�
 - `memories/` 相同内容的历史日期文件不具备自动去重删除资格, `nexus.py clean` 生成的 Graph Validation 不能被误写成定时生命周期已执行了 `clean`.
 - 当前来源不可访问属于外部观察失败, 不得偷偷使用另一个来源改写原身份. GitHub PR 的只读 CI 不验证未来的 scheduled apply.
 
-现行认知报告的 MEAN_NODE_WEIGHT 为非代码实体的平均权重，不是图密度；TOPOLOGY 的孤立实体计数不再使用前三条样本代替总数，查询缺失显示 NOT_MEASURED，旧报告保留原字段与原始状态
+现行认知报告的 MEAN_NODE_WEIGHT 为非代码实体的平均权重，不是图密度；TOPOLOGY 的孤立实体计数不再使用前三条样本代替总数，查询缺失显示 NOT_MEASURED，旧报告保留原字段与原始状态；PageRank 展示保留稳定实体 ID，同名不视为同一实体

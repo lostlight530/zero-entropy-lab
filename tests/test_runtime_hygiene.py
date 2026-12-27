@@ -122,6 +122,23 @@ class TestCognitiveMetricContract(unittest.TestCase):
                 self.assertIn("TOPOLOGY: FRAGMENTED_5_ORPHANS", result["baseline"])
                 self.assertFalse(any(x.startswith("GRAPH_DENSITY") for x in result["telemetry"]))
 
+    def test_pagerank_display_disambiguates_duplicate_names(self):
+        import tempfile
+        from cortex import Cortex
+        from reason import ReasoningEngine
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            with Cortex(db_path=root / "test.db", project_root=root) as cortex:
+                cortex.add_entity("repo_a_readme", "concept", "README.md", "", save_to_disk=False)
+                cortex.add_entity("repo_b_readme", "concept", "README.md", "", save_to_disk=False)
+                engine = ReasoningEngine.__new__(ReasoningEngine)
+                engine.cortex = cortex
+                formatter = getattr(engine, "_format_pagerank_top_nodes", None)
+                self.assertTrue(callable(formatter))
+                labels = formatter([(0.5, "repo_a_readme"), (0.4, "repo_b_readme")])
+                self.assertEqual(labels, ["README.md (id=repo_a_readme)_0.50", "README.md (id=repo_b_readme)_0.40"])
+
 class TestRebuildContract(unittest.TestCase):
     def setUp(self):
         import tempfile
