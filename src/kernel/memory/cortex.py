@@ -413,7 +413,7 @@ class Cortex:
         cursor.execute(sql, (limit,))
         return [dict(row) for row in cursor.fetchall()]
 
-    def get_stats(self):
+    def get_stats(self, *, strict=False):
         cursor = self.conn.cursor()
         try:
             e_count = cursor.execute("SELECT count(*) FROM entities WHERE type NOT IN ('code_file', 'code_class', 'code_function')").fetchone()[0]
@@ -424,11 +424,13 @@ class Cortex:
                 WHERE e1.type NOT IN ('code_file', 'code_class', 'code_function')
                   AND e2.type NOT IN ('code_file', 'code_class', 'code_function')
             ''').fetchone()[0]
-            avg_weight = cursor.execute("SELECT avg(weight) FROM entities WHERE type NOT IN ('code_file', 'code_class', 'code_function')").fetchone()[0] or 0
+            avg_weight = cursor.execute("SELECT avg(weight) FROM entities WHERE type NOT IN ('code_file', 'code_class', 'code_function')").fetchone()[0]
         except Exception as e:
+            if strict:
+                raise
             logger.error(f"Failed to fetch stats: {e}", exc_info=True)
             return {'entities': 0, 'relations': 0, 'density': 0}
-        return {'entities': e_count, 'relations': r_count, 'density': avg_weight}
+        return {'entities': e_count, 'relations': r_count, 'density': avg_weight if strict else (avg_weight or 0)}
 
     def log_event(self, event, details=""):
         cursor = self.conn.cursor()
