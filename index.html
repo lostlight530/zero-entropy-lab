@@ -34,6 +34,39 @@
       scroll-behavior: smooth;
     }
 
+    :focus-visible {
+      outline: 2px solid var(--zero);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: 8px;
+      left: 16px;
+      z-index: 100;
+      padding: 0.65rem 0.9rem;
+      border-radius: 10px;
+      background: var(--bg2);
+      color: var(--white);
+      transform: translateY(-200%);
+    }
+
+    .skip-link:focus {
+      transform: none;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
+    }
+
     body {
       min-height: 100vh;
       background:
@@ -493,26 +526,32 @@
     }
 
     .matrix {
-      overflow: hidden;
+      min-inline-size: 0;
+      max-width: 100%;
+      overflow-x: auto;
     }
 
-    .matrix-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
+    .matrix-table {
+      width: 100%;
+      min-width: 720px;
+      table-layout: fixed;
+      border-collapse: collapse;
+    }
+
+    .matrix-table tbody .matrix-row {
       border-top: 1px solid var(--line);
-      min-height: 58px;
-    }
-
-    .matrix-row:first-child {
-      border-top: 0;
     }
 
     .matrix-cell {
       padding: 0.9rem;
       border-left: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      font-weight: inherit;
     }
 
     .matrix-cell:first-child {
+      width: 24%;
       border-left: 0;
     }
 
@@ -734,19 +773,6 @@
         grid-template-columns: 1fr;
       }
 
-      .matrix-row {
-        grid-template-columns: 1fr;
-      }
-
-      .matrix-cell {
-        border-left: 0;
-        border-top: 1px solid var(--line);
-      }
-
-      .matrix-cell:first-child {
-        border-top: 0;
-      }
-
       .bar-row {
         grid-template-columns: 1fr;
       }
@@ -761,7 +787,8 @@
 .wf-primary {padding:70px 0 24px}
 .wf-kicker {font:700 .73rem var(--mono);letter-spacing:.13em;color:#7de9ff;text-transform:uppercase;margin-bottom:12px}
 .wf-hero-grid {display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.65fr);align-items:center;gap:40px}
-.wf-primary h1{font-size:clamp(2.45rem,5.2vw,5rem);line-height:1.08;letter-spacing:-.045em;color:#f4fbff;max-width:850px}
+.wf-primary h1{font-size:clamp(2.45rem,5.2vw,5rem);line-height:1.08;letter-spacing:-.045em;color:#f4fbff;max-width:850px;text-wrap:balance}
+.wf-primary h1 .zh em{word-break:keep-all}
 .wf-primary h1 em {font-style:normal;background:linear-gradient(100deg,#69ebff,#f5faff,#ff80b7);-webkit-background-clip:text;background-clip:text;color:transparent}
 .wf-lead {font-size:1.02rem;color:#aec7db;line-height:1.9;margin:20px 0;max-width:740px}
 .wf-actions,.wf-links {display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
@@ -874,8 +901,8 @@
 .wf-history-data .step-sub{font-size:.79rem;line-height:1.65;overflow-wrap:anywhere}
 .wf-history-data .step>.tag {color:#a8bfd1;border-color:rgba(156,182,202,.18)}
 .wf-history-data .matrix {padding:0;overflow-x:auto;overscroll-behavior-x:contain;border-radius:17px}
-.wf-history-data .matrix-row {min-width:720px;grid-template-columns:minmax(160px,.85fr) repeat(2,minmax(258px,1.25fr));min-height:53px;border-color:rgba(146,174,196,.14)}
-.wf-history-data .matrix-row:nth-child(2n+1):not(.matrix-head){background:rgba(89,128,165,.035)}
+.wf-history-data .matrix-table tbody .matrix-row {height:53px;border-color:rgba(146,174,196,.14)}
+.wf-history-data .matrix-table tbody .matrix-row:nth-child(even){background:rgba(89,128,165,.035)}
 .wf-history-data .matrix-head {background:rgba(33,51,76,.78);font-size:.79rem;color:#f2f8ff}
 .wf-history-data .matrix-cell {padding:13px 15px;font-size:.82rem;line-height:1.65;border-color:rgba(156,182,203,.13);overflow-wrap:anywhere}
 .wf-history-data .matrix-cell:first-child {color:#d6e5f0;font-weight:700}
@@ -893,12 +920,20 @@
 .wf-history-data .explain-card h3 {font-size:1.02rem;color:#f0f8ff}
 .wf-history-data .explain-card p{font-size:.86rem;line-height:1.78;color:#a8bfd0}
 .wf-history-data .explain-card a{color:#9be8ff;text-decoration:underline;text-underline-offset:4px}
-@media(max-width:900px){.wf-history-data .grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}.wf-history-data .grid-2{grid-template-columns:1fr}.wf-history-data .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}.wf-history-data .matrix-row{grid-template-columns:minmax(160px,.85fr) repeat(2,minmax(258px,1.25fr))}.wf-exhibit-nav .wrap{gap:2px}}
+@media(max-width:900px){.wf-history-data .grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}.wf-history-data .grid-2{grid-template-columns:1fr}.wf-history-data .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}.wf-exhibit-nav .wrap{gap:2px}}
 @media(max-width:600px){.wf-history-data .hero .wrap {padding:24px 18px}.wf-history-data .grid-4{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.wf-history-data .metric{min-height:136px;padding:16px}.wf-history-data .metric-value{font-size:clamp(1.6rem,7vw,2.15rem)}.wf-history-data .metric-label{font-size:.64rem}.wf-history-data .grid-3{grid-template-columns:1fr}.wf-history-data .mini-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.wf-history-data .mini{padding:9px}.wf-history-data .mini b{font-size:1.05rem}.wf-history-data .mini span{font-size:.58rem}.wf-history-data .lane-head{padding:15px;align-items:flex-start}.wf-history-data .lane-head .repo-name{font-size:1rem;overflow-wrap:anywhere}.wf-history-data .lane-body{padding:14px}.wf-history-data .step{grid-template-columns:30px minmax(0,1fr);gap:8px}.wf-history-data .step>.tag{grid-column:2;width:max-content;max-width:100%}.wf-history-data .bar-row{grid-template-columns:minmax(85px,100px) minmax(0,1fr) 48px;gap:8px}.wf-history-data .bar-value{font-size:.72rem}.wf-exhibit-nav .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;white-space:nowrap}.wf-exhibit-nav a{flex:none}.wf-exhibit-nav .wf-exhibit-label{flex:none}.wf-history-data .terminal-body{padding:10px 12px}.wf-history-data .log-line{font-size:.72rem}}
+
+@media (prefers-reduced-motion: reduce) {
+  html {scroll-behavior:auto}
+  .pulse {animation:none}
+  .nav-links a, .lang-btn, .btn {transition:none}
+  .lang-btn:hover, .btn:hover {transform:none}
+}
 
   </style>
 </head>
 <body class="lang-zh">
+  <a class="skip-link" href="#top"><span class="zh">跳到主要内容</span><span class="en">Skip to main content</span></a>
   <div class="page-progress" id="pageProgress" aria-hidden="true"></div>
   <nav class="nav">
     <div class="wrap nav-inner">
@@ -920,7 +955,7 @@
     </div>
   </nav>
 
-  <main id="top">
+  <main id="top" tabindex="-1">
 
     <!-- Stable core flow precedes the original 2026-08-07 historical exhibit. -->
     <section class="wf-primary" aria-labelledby="core-title">
@@ -1253,7 +1288,7 @@
         <div class="section-head">
           <div>
             <div class="section-kicker">Step Comparison Matrix</div>
-            <h2><span class="zh">步骤对比矩阵</span><span class="en">Step comparison matrix</span></h2>
+            <h2 id="matrix-title"><span class="zh">步骤对比矩阵</span><span class="en">Step comparison matrix</span></h2>
             <p class="section-desc zh">
               两边共同拥有相同的 NEXUS 生命周期阶段, 但实施方式不同 — 比较同一阶段在不同仓库如何执行
             </p>
@@ -1263,72 +1298,79 @@
           </div>
         </div>
 
-        <div class="card matrix">
-          <div class="matrix-row matrix-head">
-            <div class="matrix-cell">Stage</div>
-            <div class="matrix-cell">1 · zero</div>
-            <div class="matrix-cell">2 · welcome</div>
-          </div>
-          <div class="matrix-row">
-            <div class="matrix-cell">Compile & Verify</div>
-            <div class="matrix-cell yes">30 backend files compiled · 7 test modules all OK</div>
-            <div class="matrix-cell yes">15 lifecycle files compiled · 34 tests OK</div>
-          </div>
-          <div class="matrix-row">
-            <div class="matrix-cell">Document hygiene</div>
-            <div class="matrix-cell yes">1,687 records · 11 files · 0 duplicates</div>
-            <div class="matrix-cell yes">1,350 records · 10 files · 0 duplicates</div>
-          </div>
-          <div class="matrix-row">
-            <div class="matrix-cell">Harvest</div>
-            <div class="matrix-cell yes">0 failed · 4 updated</div>
-            <div class="matrix-cell yes">0 failed · 0 updated (all current)</div>
-          </div>
-          <div class="matrix-row">
-            <div class="matrix-cell">Project</div>
-            <div class="matrix-cell yes">211 docs · 39 repos · 211 relations</div>
-            <div class="matrix-cell yes">20 docs · 15 repos · 20 relations</div>
-          </div>
-          <div class="matrix-row">
-            <div class="matrix-cell">Canonicalize</div>
-            <div class="matrix-cell yes">888 entities · 799 relations · hash chain verified</div>
-            <div class="matrix-cell yes">692 entities · 658 relations · 0 dangling</div>
-          </div>
-          <div class="matrix-row">
-            <div class="matrix-cell">Prune protected</div>
-            <div class="matrix-cell yes">aegis-cortex, ballast, index.html, assets/**</div>
-            <div class="matrix-cell yes">horizon-cortex, parallax</div>
-          </div>
-          <div class="matrix-row">
-            <div class="matrix-cell">Rebuild</div>
-            <div class="matrix-cell yes">1,687 memories restored from knowledge fragments</div>
-            <div class="matrix-cell yes">from schemas + JSONL fragments</div>
-          </div>
-          <div class="matrix-row">
-            <div class="matrix-cell">Ingest</div>
-            <div class="matrix-cell yes">35 files mapped into Cortex</div>
-            <div class="matrix-cell yes">16 files mapped into Cortex</div>
-          </div>
-          <div class="matrix-row">
-            <div class="matrix-cell">Ponder</div>
-            <div class="matrix-cell yes">382 nodes · 211 edges · density 1.15 · FRAGMENTED</div>
-            <div class="matrix-cell yes">PageRank centrality · isolation risk · self-driven goal</div>
-          </div>
-          <div class="matrix-row">
-            <div class="matrix-cell">Evolve</div>
-            <div class="matrix-cell yes">purification · daily cycle · cognitive report</div>
-            <div class="matrix-cell yes">AST sandbox passed · Trust Gateway · quantitative dashboard</div>
-          </div>
-          <div class="matrix-row">
-            <div class="matrix-cell">Re-verify</div>
-            <div class="matrix-cell yes">7 modules all OK · foundation verification passed</div>
-            <div class="matrix-cell yes">34 tests re-verified · canonicalize + rebuild OK</div>
-          </div>
-          <div class="matrix-row">
-            <div class="matrix-cell">Commit</div>
-            <div class="matrix-cell yes">11 files · +1,477 −268 · cognitive update</div>
-            <div class="matrix-cell yes">4 files · +90 −15 · archive + ledger</div>
-          </div>
+        <div class="card matrix" role="region" aria-labelledby="matrix-title" tabindex="0">
+          <table class="matrix-table">
+            <caption class="sr-only"><span class="zh">步骤对比矩阵 · 2026-08-07 历史观察</span><span class="en">Step comparison matrix · 2026-08-07 historical observation</span></caption>
+            <thead>
+              <tr class="matrix-row matrix-head">
+                <th class="matrix-cell" scope="col">Stage</th>
+                <th class="matrix-cell" scope="col">1 · zero</th>
+                <th class="matrix-cell" scope="col">2 · welcome</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="matrix-row">
+                <th class="matrix-cell" scope="row">Compile & Verify</th>
+                <td class="matrix-cell yes">30 backend files compiled · 7 test modules all OK</td>
+                <td class="matrix-cell yes">15 lifecycle files compiled · 34 tests OK</td>
+              </tr>
+              <tr class="matrix-row">
+                <th class="matrix-cell" scope="row">Document hygiene</th>
+                <td class="matrix-cell yes">1,687 records · 11 files · 0 duplicates</td>
+                <td class="matrix-cell yes">1,350 records · 10 files · 0 duplicates</td>
+              </tr>
+              <tr class="matrix-row">
+                <th class="matrix-cell" scope="row">Harvest</th>
+                <td class="matrix-cell yes">0 failed · 4 updated</td>
+                <td class="matrix-cell yes">0 failed · 0 updated (all current)</td>
+              </tr>
+              <tr class="matrix-row">
+                <th class="matrix-cell" scope="row">Project</th>
+                <td class="matrix-cell yes">211 docs · 39 repos · 211 relations</td>
+                <td class="matrix-cell yes">20 docs · 15 repos · 20 relations</td>
+              </tr>
+              <tr class="matrix-row">
+                <th class="matrix-cell" scope="row">Canonicalize</th>
+                <td class="matrix-cell yes">888 entities · 799 relations · hash chain verified</td>
+                <td class="matrix-cell yes">692 entities · 658 relations · 0 dangling</td>
+              </tr>
+              <tr class="matrix-row">
+                <th class="matrix-cell" scope="row">Prune protected</th>
+                <td class="matrix-cell yes">aegis-cortex, ballast, index.html, assets/**</td>
+                <td class="matrix-cell yes">horizon-cortex, parallax</td>
+              </tr>
+              <tr class="matrix-row">
+                <th class="matrix-cell" scope="row">Rebuild</th>
+                <td class="matrix-cell yes">1,687 memories restored from knowledge fragments</td>
+                <td class="matrix-cell yes">from schemas + JSONL fragments</td>
+              </tr>
+              <tr class="matrix-row">
+                <th class="matrix-cell" scope="row">Ingest</th>
+                <td class="matrix-cell yes">35 files mapped into Cortex</td>
+                <td class="matrix-cell yes">16 files mapped into Cortex</td>
+              </tr>
+              <tr class="matrix-row">
+                <th class="matrix-cell" scope="row">Ponder</th>
+                <td class="matrix-cell yes">382 nodes · 211 edges · density 1.15 · FRAGMENTED</td>
+                <td class="matrix-cell yes">PageRank centrality · isolation risk · self-driven goal</td>
+              </tr>
+              <tr class="matrix-row">
+                <th class="matrix-cell" scope="row">Evolve</th>
+                <td class="matrix-cell yes">purification · daily cycle · cognitive report</td>
+                <td class="matrix-cell yes">AST sandbox passed · Trust Gateway · quantitative dashboard</td>
+              </tr>
+              <tr class="matrix-row">
+                <th class="matrix-cell" scope="row">Re-verify</th>
+                <td class="matrix-cell yes">7 modules all OK · foundation verification passed</td>
+                <td class="matrix-cell yes">34 tests re-verified · canonicalize + rebuild OK</td>
+              </tr>
+              <tr class="matrix-row">
+                <th class="matrix-cell" scope="row">Commit</th>
+                <td class="matrix-cell yes">11 files · +1,477 −268 · cognitive update</td>
+                <td class="matrix-cell yes">4 files · +90 −15 · archive + ledger</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
@@ -1499,7 +1541,7 @@
 
 
 
-    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    const prefersReducedMotion = typeof window.matchMedia === "function" && window.matchMedia("(prefers-reduced-motion: reduce)").matches
     const pageProgress = document.getElementById("pageProgress")
 
     function updateReadingProgress() {
@@ -1510,15 +1552,15 @@
     }
 
     const revealTargets = [...document.querySelectorAll(".section-head, .card, .bar-row, .archive-terminal")]
-    revealTargets.forEach((node, index) => {
-      node.dataset.reveal = ""
-      node.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 45}ms`)
-    })
-
-    if (prefersReducedMotion) {
+    if (prefersReducedMotion || typeof window.IntersectionObserver !== "function") {
+      // Content remains visible without optional animation support.
       revealTargets.forEach(node => node.classList.add("is-visible"))
     } else {
-      const revealObserver = new IntersectionObserver((entries, observer) => {
+      revealTargets.forEach((node, index) => {
+        node.dataset.reveal = ""
+        node.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 45}ms`)
+      })
+      const revealObserver = new window.IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
           if (!entry.isIntersecting) return
           entry.target.classList.add("is-visible")
