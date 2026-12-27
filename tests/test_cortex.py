@@ -67,6 +67,13 @@ class TestCortex(unittest.TestCase):
         self.assertEqual(len(entity_lines), 1)
         self.assertEqual(len(relation_lines), 1)
 
+    def test_search_treats_fts_operator_words_as_literal_prefixes(self):
+        self.cortex.add_entity("operators", "concept", "AND OR NOT selection", "NEAR example")
+        for query in ("AND", "OR", "NOT", "AND selection", "NEAR", "select", "and"):
+            with self.subTest(query=query):
+                self.assertIn("operators", [item["id"] for item in self.cortex.search(query)])
+        self.assertEqual([], self.cortex.search("!!!"))
+
 if __name__ == "__main__":
     print("⚔️ NEXUS PROVING GROUND: Cortex Unit Tests")
 

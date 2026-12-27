@@ -98,5 +98,121 @@ class TestRuntimeHygiene(unittest.TestCase):
 
             self.assertEqual(selected, [active_entity, active_relation])
 
+class TestRebuildContract(unittest.TestCase):
+    def setUp(self):
+        import tempfile
+        from cortex import Cortex
+
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        root = Path(self.temp.name)
+        self.cortex = Cortex(db_path=root / "test.db", project_root=root)
+        self.addCleanup(self.cortex.close)
+        self.entity_path = self.cortex.knowledge_path / "entities" / "concept.jsonl"
+        self.relation_path = self.cortex.knowledge_path / "relations" / "canonical.jsonl"
+
+    @staticmethod
+    def entity(identity):
+        return {"id": identity, "type": "concept", "name": identity, "desc": ""}
+
+    def write_records(self, path, records):
+        import json
+        data = "".join(json.dumps(record) + "\n" for record in records).encode("utf-8")
+        path.write_bytes(data)
+        return data
+
+    def counts(self):
+        return tuple(self.cortex.conn.execute(f"SELECT count(*) FROM {table}").fetchone()[0]
+                     for table in ("entities", "relations"))
+
+    def rebuild(self):
+        import nexus
+        with mock.patch.object(nexus, "Cortex", return_value=self.cortex), \
+             mock.patch.object(sys, "argv", ["nexus.py", "rebuild"]), \
+             mock.patch.object(nexus.logger, "info") as log:
+            nexus.main()
+        return "\n".join(str(call.args[0]) for call in log.call_args_list)
+
+    def test_bad_json_after_batch_threshold_fails_before_restore(self):
+        original = self.write_records(self.entity_path, [self.entity(str(i)) for i in range(1001)])
+        corrupted = original + b"{truncated\n"
+        self.entity_path.write_bytes(corrupted)
+        with self.assertRaisesRegex(ValueError, r"entities/concept.jsonl:1002"):
+            self.rebuild()
+        self.assertEqual((0, 0), self.counts())
+        self.assertEqual(corrupted, self.entity_path.read_bytes())
+
+    def test_invalid_record_shapes_fail_before_restore(self):
+        for invalid in ({}, [], {"id": "bad", "type": "concept", "name": 42},
+                        {"src": "one", "relation": "links", "dst": "one"}):
+            with self.subTest(invalid=invalid):
+                original = self.write_records(self.entity_path, [self.entity("one"), invalid])
+                with self.assertRaisesRegex(ValueError, r"entities/concept.jsonl:2"):
+                    self.rebuild()
+                self.assertEqual((0, 0), self.counts())
+                self.assertEqual(original, self.entity_path.read_bytes())
+
+    def test_invalid_relation_fails_before_restore(self):
+        self.write_records(self.entity_path, [self.entity("one")])
+        original = self.write_records(self.relation_path, [{"src": "one", "relation": "links"}])
+        with self.assertRaisesRegex(ValueError, r"relations/canonical.jsonl:1"):
+            self.rebuild()
+        self.assertEqual((0, 0), self.counts())
+        self.assertEqual(original, self.relation_path.read_bytes())
+
+    def test_dangling_relation_rejected_even_with_database_only_endpoint(self):
+        self.cortex.add_entity("database-only", "concept", "database-only", "", save_to_disk=False)
+        original_entities = self.write_records(self.entity_path, [self.entity("one")])
+        for invalid in ({"src": "one", "relation": "links", "dst": "absent"},
+                        {"src": "database-only", "relation": "links", "dst": "one"}):
+            with self.subTest(invalid=invalid):
+                original_relations = self.write_records(self.relation_path, [invalid])
+                with self.assertRaisesRegex(ValueError, r"relations/canonical.jsonl:1.*endpoint"):
+                    self.rebuild()
+                self.assertEqual((1, 0), self.counts())
+                self.assertEqual(original_entities, self.entity_path.read_bytes())
+                self.assertEqual(original_relations, self.relation_path.read_bytes())
+
+    def test_valid_batches_and_native_optional_defaults(self):
+        entities = [self.entity(str(i)) for i in range(1001)]
+        entities[-1].pop("type")
+        relations = [{"src": str(i), "dst": "1000"} for i in range(1001)]
+        before_entities = self.write_records(self.entity_path, entities)
+        before_relations = self.write_records(self.relation_path, relations)
+        with mock.patch.object(self.cortex, "add_entities_batch", wraps=self.cortex.add_entities_batch) as e_batch, \
+             mock.patch.object(self.cortex, "connect_entities_batch", wraps=self.cortex.connect_entities_batch) as r_batch:
+            result = self.rebuild()
+        self.assertIn("parsed=2002", result)
+        self.assertIn("inserted_entities=1001", result)
+        self.assertIn("inserted_relations=1001", result)
+        self.assertIn("existing_or_duplicate=0", result)
+        self.assertEqual((1001, 1001), self.counts())
+        for calls in (e_batch.call_args_list, r_batch.call_args_list):
+            self.assertEqual([1000, 1], [len(call.args[0]) for call in calls])
+            self.assertTrue(all(call.kwargs == {"save_to_disk": False} for call in calls))
+        self.assertEqual("concept", self.cortex.conn.execute("SELECT type FROM entities WHERE id='1000'").fetchone()[0])
+        self.assertEqual("connected", self.cortex.conn.execute("SELECT relation FROM relations LIMIT 1").fetchone()[0])
+        self.assertEqual(before_entities, self.entity_path.read_bytes())
+        self.assertEqual(before_relations, self.relation_path.read_bytes())
+
+    def test_duplicate_records_count_actual_insertions_separately(self):
+        original_entities = self.write_records(self.entity_path, [self.entity("one"), self.entity("one")])
+        original_relations = self.write_records(self.relation_path, [{"src": "one", "relation": "links", "dst": "one"}])
+        first = self.rebuild()
+        self.assertIn("parsed=3", first)
+        self.assertIn("inserted_entities=1", first)
+        self.assertIn("inserted_relations=1", first)
+        self.assertIn("existing_or_duplicate=1", first)
+        self.assertEqual((1, 1), self.counts())
+        second = self.rebuild()
+        self.assertIn("parsed=3", second)
+        self.assertIn("inserted_entities=0", second)
+        self.assertIn("inserted_relations=0", second)
+        self.assertIn("existing_or_duplicate=3", second)
+        self.assertEqual((1, 1), self.counts())
+        self.assertEqual(original_entities, self.entity_path.read_bytes())
+        self.assertEqual(original_relations, self.relation_path.read_bytes())
+
+
 if __name__ == "__main__":
     unittest.main()

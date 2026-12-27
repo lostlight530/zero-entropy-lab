@@ -176,7 +176,9 @@ class Cortex:
         cursor = self.conn.cursor()
         safe_query = "".join(c for c in query if c.isalnum() or c.isspace())
         if not safe_query.strip(): return []
-        fts_query = " ".join([f"{token}*" for token in safe_query.split()])
+        # FTS5 operator words (AND, OR, NOT) are ordinary query tokens here.
+        # Quote each term, leaving the prefix wildcard outside the literal.
+        fts_query = " ".join(f'"{token}"*' for token in safe_query.split())
 
         # STEP 1: Coarse-Grained Retrieval via FTS5 BM25
         # Fetch a wider candidate pool (e.g., 50) for the reranker.
