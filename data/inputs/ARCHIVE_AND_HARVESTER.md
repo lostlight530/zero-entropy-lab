@@ -82,6 +82,8 @@ Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败�
 - Repeating the same lifecycle does not append an equivalent entity or relation.
 - Cache cleanup is limited to unreferenced raw-cache files and empty cache directories.
 - The active database is a rebuildable index and is never the sole source of truth.
+- The current `rebuild` validates active JSONL and relation endpoints before restoring batches; it reports parsed rows, actual entity and relation insertions, and existing or duplicate rows separately. The active source ledger is not rewritten by reconstruction.
+- 当前 `rebuild` 在批量恢复前核验活动账本格式与关系端点，区分解析量、实际写入量及已有或重复记录，原始账本不被重写
 - aegis-cortex and ballast remain outside this lifecycle.
 
 ## NEXUS GitHub Actions 产物目录与清理边界 (2026-11-21 correction)
@@ -114,10 +116,17 @@ Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败�
 | 过时合同副本 | [2026/07 旧版 Archive 文档](archive/2026/07/ARCHIVE_AND_HARVESTER.md) | 归档于 2026/07 的历史文本, 不能替代此文件的当前合同 | 不升级、不原地覆盖, 出现不一致时以明确的时间点作 reconciliation |
 | Canonical Knowledge | [knowledge/entities/](../knowledge/entities/), [knowledge/relations/](../knowledge/relations/) | 活动 JSONL 和 hash-chain 派生状态 | 只从活动账本重建, 不把哈希派生变化计为来源增量 |
 | Sealed Knowledge | [pre-canonical manifest](../knowledge/archive/pre-canonical-2026-07-13/manifest.json) | 旧 JSONL 原始文件与完整性校验清单 | Manifest 与封存字节不可静默覆写 |
+| 旧知识快照 | [snapshot-202606.json](../knowledge/snapshot-202606.json) | 早期 `ENTITIES` / `RELATIONS` JSON 表示，保留其历史数据身份，不是当前活动账本 | 不按现行图谱规则重写旧快照，不将其中的历史重复或端点差异误计为当前图谱问题 |
 | Memory 运行投影 | [memories/](../memories/) | `*-cognitive-report.md`, `*-graph-validation.md`, `*-daily-audit.md`, 历史 Weekly/Monthly 及 `MISSION_ACTIVE.md` | 不同产物可能来自不同命令/历史生产者; 文件日期不证明相应 Actions 步骤实际执行 |
 | 可重建数据库与临时缓存 | `data/cortex.db`, `inputs/.raw_cache/`, Kernel Python caches | SQLite 可重建但可能被进程持有, raw cache 有状态引用 | 不凭扩展名自动删数据库/sidecar; Kernel 清理器只进入 `src/kernel/` 和 `tests/` |
 | Workflow 运行证据 | [NEXUS workflow](../../.github/workflows/nexus-life-cycle.yml), [lifecycle guard](../../src/kernel/orchestration/lifecycle_guard.py), [archive custody tests](../../tests/test_nexus_archive_custody.py) | Job Summary、Run Logs、Runner 临时文件和上传 Artifact 不在同一物理平面 | `PASS` 只绑定该 revision 和测试范围, production apply 需独立收据 |
 | 有日期的核验 / 纠错 | [2026-11-21 reconciliation](../../historical-audits/2026-11/2026-11-21-nexus-brain-data-archive-reconciliation.md), [kernel cleanup tests](../../tests/test_kernel_cache_cleanup.py) | 当前治理差异、证据缺口和代码约束的前向记录 | 不计为新 Native、A1/A2 或 Periodic, 不修改独立 Aegis/Ballast |
+
+### 早期数据结构与现行账本
+
+- 早期已封存 JSONL 与旧知识快照记录当时的数据结构，允许保留历史重复、旧字段及不可对齐的关系；其内容不纳入当前活动图谱的实体或关系分母，完整性由对应固定对象及 manifest 核验
+- 日期文件仅说明该路径及历史记录存在；同一内容的不同日期文件不自动视为重复运行，缺失某日期文件也不自动视为原生 Workflow 未执行
+- 当前活动实体、关系与哈希链由现行规范账本独立核验；旧版字段、历史来源包装与本地派生状态的差异，不应以删除、覆盖或者重新摄取替代有日期的说明
 
 ### 文件名与分类的优先级
 
