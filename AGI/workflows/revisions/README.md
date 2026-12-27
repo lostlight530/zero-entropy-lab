@@ -49,3 +49,17 @@ The selected generation records provide architecture descriptions; this inventor
 
 These backups do not change the current workflow, Jules tasks, Codex maintenance or archived task records
 Treat any experiment or replay as a separate candidate and validate its write boundary before execution
+
+## Forward revision custody — 2026-12-27
+
+The August 2026 inventory and original source objects above remain frozen. The [forward machine-readable inventory](FORWARD_INDEX.json) continues the same named lifecycle path after that cutoff, including the already archived November candidate without duplicating its backup. Routine changes and the Python 3.13 runtime update are revisions, not additional architecture generations.
+
+| # | UTC date | Source commit | Change | Exact backup | Exact source validation |
+| ---: | :--- | :--- | :--- | :--- | :--- |
+| 22 | 2026-11-06 | [`5b360ed53181`](https://github.com/lostlight530/zero-entropy-lab/commit/5b360ed531812107cdd8fc1d26c808dcb393a4b8) | actions: gate apply on bounded active source evidence | [YAML](../backups/nexus-life-cycle/candidate-2026-11-06-bounded-evidence/nexus-life-cycle.yml) | [validation](https://github.com/lostlight530/zero-entropy-lab/actions/runs/42246449325) |
+| 23 | 2026-11-14 | [`2b4edeb42ecb`](https://github.com/lostlight530/zero-entropy-lab/commit/2b4edeb42ecb754e7daedd90893fc67657f6f71d) | ci(nexus): establish fail-closed raw-blob checkout baseline before lifecycle gates | [YAML](./snapshots/nexus-life-cycle/2026-11-14-2b4edeb42ecb/nexus-life-cycle.yml) | [validation](https://github.com/lostlight530/zero-entropy-lab/actions/runs/43544305807) |
+| 24 | 2026-11-21 | [`8151b2c31613`](https://github.com/lostlight530/zero-entropy-lab/commit/8151b2c31613d20cb155e56fb008d259e7a568d4) | fix(actions): expose harvest failure in lifecycle evidence gate | [YAML](./snapshots/nexus-life-cycle/2026-11-21-8151b2c31613/nexus-life-cycle.yml) | [validation](https://github.com/lostlight530/zero-entropy-lab/actions/runs/44860376706) |
+| 25 | 2026-11-21 | [`edac5a334305`](https://github.com/lostlight530/zero-entropy-lab/commit/edac5a3343056d07315b46357db9342c0183e2e1) | chore(actions): pin upload-artifact v6 Node 24 | [YAML](./snapshots/nexus-life-cycle/2026-11-21-edac5a334305/nexus-life-cycle.yml) | [validation](https://github.com/lostlight530/zero-entropy-lab/actions/runs/44861013281) |
+| 26 | 2026-12-27 | [`d50d88973406`](https://github.com/lostlight530/zero-entropy-lab/commit/d50d889734061ee7a9983e076174a04a44ba7bc1) | fix(runtime): validate ledger reconstruction and literal searches; use Python 3.13 | [YAML](./snapshots/nexus-life-cycle/2026-12-27-d50d88973406/nexus-life-cycle.yml) | [validation](https://github.com/lostlight530/zero-entropy-lab/actions/runs/52072331857) |
+
+The latest revision was accepted on main through [PR #1145](https://github.com/lostlight530/zero-entropy-lab/pull/1145) at `d88c51ebc96e3db52fdbb59a7ec45e2cf36cc5cb`. The [actual main validation](https://github.com/lostlight530/zero-entropy-lab/actions/runs/52074511656) completed successfully; its Apply job was skipped. This archive does not claim a new production execution, change existing workflow scheduling, or register a new WorkflowHub version.
