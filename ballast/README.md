@@ -1,58 +1,3 @@
-# Current structural view — 2026-12-27 historical reconciliation AS_OF
-
-- [Latest Dated Artifact](records/2026-12-26.md) — 12/26 RECONSTRUCTION, actual bounded local review 12/27, original execution UNKNOWN
-- 26 dated December artifacts: 25 original Daily deliveries and one reconstruction; 0 additional original execution windows, independent replication NOT_EXECUTED, month OPEN
-- Latest original Daily remains [2026-12-25](records/2026-12-25.md); actual 12/27 Daily remains separate and not due at this cutoff
-
-# Current structural view — 2026-12-25 AS_OF
-
-- [Latest Daily](records/2026-12-25.md) — 去重抑制与回执正文冲突
-- 25 dated records; four local SQLite controls, two payload conflicts; December OPEN; independent replication NOT_EXECUTED
-
-# Prior structural view — 2026-12-24 AS_OF
-
-- [Latest Daily](records/2026-12-24.md) — 正向回执与保留失效不能静默择一
-- 24 dated records; five local SQLite controls, December OPEN; independent replication NOT_EXECUTED
-
-# Prior structural view — 2026-12-23 AS_OF
-
-- [Latest Daily](records/2026-12-23.md) — 明确保留失效不能被覆盖水位消解
-- 23 dated records; one bounded SQLite control and JS comparison, December OPEN; independent scientific replication NOT_EXECUTED
-
-# Prior retained view — 2026-12-22 AS_OF
-
-- [Latest Daily](records/2026-12-22.md) — 重叠及异代际覆盖不能消解空洞
-- 22 dated December records in candidate; no independent replication or month close
-
-# Prior retained view — 2026-12-21 AS_OF
-
-- [Latest Daily](records/2026-12-21.md) — 覆盖水位不能跨空洞证明操作未发生
-- 21 dated December records in this candidate; one bounded SQLite control today, neither independent replication nor natural-month close
-
-# Prior retained view — 2026-12-20 AS_OF
-
-- [Latest Daily](records/2026-12-20.md)
-- 20 dated December records in this tree; local scope control only, not independent validation
-- December OPEN; no CASE, NOTES or finding promotion
-
-## Prior retained view — 2026-12-19 AS_OF
-
-- [Latest Daily](records/2026-12-19.md)
-- 19 December dated records, structurally; today's WAL control is not independent verification
-- December OPEN; no CASE, NOTES or finding promotion
-
-## Prior retained view — 2026-12-18 AS_OF
-
-- [Latest Daily](records/2026-12-18.md)
-- 18 December dated records, structurally; the Dec18 bounded run is not independent verification
-- December OPEN; no CASE, NOTES or finding promotion
-
-## Prior retained view — 2026-12-17 AS_OF
-
-- [Latest Daily](records/2026-12-17.md)
-- 17 December dated Daily files; one same-author shared local call today, not independent verification
-- December OPEN; no CASE, NOTES or finding promotion; historical snapshots below retain their cuts
-
 # Ballast
 
 Ballast 是面向长期自主执行系统的 action integrity 研究系统.
@@ -69,6 +14,44 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 `AGI-scale action integrity` 是下一阶段研究尺度, 不是 AGI capability claim. 它表示未来长期自主 Agent 会跨越更长时间, 更多工具, 更多 authority domain 与更多 delegated action, 因而需要比普通 retry 更严格的 execution proof.
 
+## Current structural view — 2026-12-27 historical reconciliation AS_OF
+
+- [Latest Dated Artifact](records/2026-12-26.md) — 12/26 RECONSTRUCTION, actual bounded local review 12/27, original execution UNKNOWN
+- 26 dated December artifacts: 25 original Daily deliveries and one reconstruction; 0 additional original execution windows, independent replication NOT_EXECUTED, month OPEN
+- Latest original Daily remains [2026-12-25](records/2026-12-25.md); actual 12/27 Daily remains separate and not due at this cutoff
+
+## 当前入口
+
+### 日报与月度 / Daily and monthly
+
+- 最新 Daily: [2026-12-25｜去重抑制与回执正文冲突](records/2026-12-25.md)
+- 当前月度事实源: [2026-12｜月度索引](records/2026-12.md)
+- 上一月事实源: [2026-11](records/2026-11.md)
+
+### 周期审查与专题 / Cycle reviews and special topics
+
+- 最新派生周期审查: [12/19–12/24](audits/2026-12-19--2026-12-24.md)，[12/13–12/18](audits/2026-12-13--2026-12-18.md)，[12/07–12/12](audits/2026-12-07--2026-12-12.md)，不增加执行或研究计数；[W49 基线](audits/2026-11-30--2026-12-06.md)保留
+- 最新特殊专题: [2026-11-25 Git LFS 对象上传重试与 digest 验证](special/2026-11-25-github-lfs-retry-object.md)
+- 当前 Special inventory: 30 (original 9 + 21 retrospective mappings verified 2026-11-27; no new controlled experiment or independent window)
+- 2026 H2 elapsed event-month Special inventory: July 7 / August 7 / September 7 / October 5 / November 4. December NOT_DUE; no future events populated.
+
+### 方法与研究资料 / Research references
+
+- 当前方法: [METHOD.md](METHOD.md)
+- 控制案例: [CASES.md](CASES.md)
+- 长期发现: [NOTES.md](NOTES.md)
+- Daily template: [templates/daily.md](templates/daily.md)
+- Monthly template: [templates/monthly.md](templates/monthly.md)
+
+### 修正与维护 / Corrections and maintenance
+
+- [Dec19 local-control evidence clarification](corrections/2026-12-19-local-control-evidence.md) — stable sequential read versus atomic capture; no new Daily or experiment
+- 最新留存结构修正: [2026-12-09 · 既有记录与 W49 路由](corrections/2026-12-09-structural-contract-round1.md)，不增加实验或执行窗口
+- 前期合并后修正对账: [2026-11-05 handoff query coverage-end](corrections/2026-11-05-handoff-query-coverage-postmerge.md)
+- 前期 handoff 证据绑定修正: [2026-11-05 case-to-trace](corrections/2026-11-05-handoff-case-trace-binding-postmerge.md)
+- 前期合并后修正对账: [2026-10-30 PR #754 post-merge reconciliation](corrections/2026-10-30-pubsub-merge-reconciliation.md)
+- 2026-09-26 至 2026-10-01 已形成新的 6 日 derived audit, 其中 2026-09-26 为 RECONSTRUCTION / NOT_RUN / UNVERIFIED. 该 audit 仅做派生审计, 新增实验数量 0, 新增长期结论数量 0, 不重复创建重叠 audit
+
 ## 每日研究生产
 
 每个 Asia/Shanghai 逻辑日期必须形成一个 Ballast Daily research artifact.
@@ -81,33 +64,6 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 - 研究完成但 delivery 失败时, research state 与 delivery state 分开
 
 2026-09-08 的 `RECONSTRUCTION / NOT_RUN / UNVERIFIED` 是历史 point-in-time truth, 新的每日强制生产合同不追溯把它改写成原生实验.
-
-## 当前入口
-
-- 最新 Daily: [2026-12-25｜去重抑制与回执正文冲突](records/2026-12-25.md)
-- 当前月度事实源: [2026-12，12/01–24 日期化记录，月份 OPEN](records/2026-12.md)
-- 上一月事实源: [2026-11](records/2026-11.md)
-- 最新特殊专题: [2026-11-25 Git LFS 对象上传重试与 digest 验证](special/2026-11-25-github-lfs-retry-object.md)
-- 当前 Special inventory: 30 (original 9 + 21 retrospective mappings verified 2026-11-27; no new controlled experiment or independent window)
-- 2026 H2 elapsed event-month Special inventory: July 7 / August 7 / September 7 / October 5 / November 4. December NOT_DUE; no future events populated.
-- 最新派生周期审查: [12/19–12/24](audits/2026-12-19--2026-12-24.md)，[12/13–12/18](audits/2026-12-13--2026-12-18.md)，[12/07–12/12](audits/2026-12-07--2026-12-12.md)，不增加执行或研究计数；[W49 基线](audits/2026-11-30--2026-12-06.md)保留
-- [Dec19 local-control evidence clarification](corrections/2026-12-19-local-control-evidence.md) — stable sequential read versus atomic capture; no new Daily or experiment
-- 最新留存结构修正: [2026-12-09 · 既有记录与 W49 路由](corrections/2026-12-09-structural-contract-round1.md)，不增加实验或执行窗口
-- 前期合并后修正对账: [2026-11-05 handoff query coverage-end](corrections/2026-11-05-handoff-query-coverage-postmerge.md)
-- 前期 handoff 证据绑定修正: [2026-11-05 case-to-trace](corrections/2026-11-05-handoff-case-trace-binding-postmerge.md)
-- 前期合并后修正对账: [2026-10-30 PR #754 post-merge reconciliation](corrections/2026-10-30-pubsub-merge-reconciliation.md)
-- 2026-09-26 至 2026-10-01 已形成新的 6 日 derived audit, 其中 2026-09-26 为 RECONSTRUCTION / NOT_RUN / UNVERIFIED. 该 audit 仅做派生审计, 新增实验数量 0, 新增长期结论数量 0, 不重复创建重叠 audit
-- 当前方法: [METHOD.md](METHOD.md)
-- 控制案例: [CASES.md](CASES.md)
-- 长期发现: [NOTES.md](NOTES.md)
-- Daily template: [templates/daily.md](templates/daily.md)
-- Monthly template: [templates/monthly.md](templates/monthly.md)
-
-截至 2026-09-30, 9 月共有 30 个 Daily files, 其中 27 个 NATIVE research units, 3 个透明 RECONSTRUCTION gaps, 分别为 2026-09-08, 2026-09-23 与 2026-09-26. 另有 3 个 September reality-mapping Special, 均于 2026-09-20 实际核验, 不计 controlled experiment 或 independent execution window. 9 月 8 日继续不计独立实验或 execution window.
-
-> Maintenance annotation — 2026-09-19
->
-> 当前入口已推进到 2026-09-22 Daily. 2026-09-01 至 2026-09-18 的 retrospective maintenance second pass 继续完整保留在月度事实源: 历史 Daily 保留各自 point-in-time provenance 与当时 schema, 不按后续模板追溯补栏. 下方 `2026-09-17 action-integrity surfaces` 继续作为当时阶段快照; 2026-09-19 至 2026-09-22 属于之后自然产生的 current state. 2026-09-08 的 `RECONSTRUCTION / NOT_RUN / UNVERIFIED` 保持不变.
 
 ## 2026-09-17 action-integrity surfaces
 
@@ -247,6 +203,82 @@ Daily records 是 point-in-time primary evidence. Later understanding 不倒写 
 
 Audit, correction 与 maintenance 是独立治理 surface, 不决定 Daily 是否必须产出. `CASES.md` 与 `NOTES.md` 只有真实门槛满足时才更新, 不为了未来 AGI framing 虚增研究支持.
 
+
+## 历史状态截面与维护记录 / Historical views
+
+下列保留各次交付时的原文与截止点，不作为当前状态重复展示
+
+<details>
+<summary>2026-12-17 至 12-25 · 历史截面 / December snapshots</summary>
+
+### Current structural view — 2026-12-25 AS_OF
+
+- [Latest Daily](records/2026-12-25.md) — 去重抑制与回执正文冲突
+- 25 dated records; four local SQLite controls, two payload conflicts; December OPEN; independent replication NOT_EXECUTED
+
+### Prior structural view — 2026-12-24 AS_OF
+
+- [Latest Daily](records/2026-12-24.md) — 正向回执与保留失效不能静默择一
+- 24 dated records; five local SQLite controls, December OPEN; independent replication NOT_EXECUTED
+
+### Prior structural view — 2026-12-23 AS_OF
+
+- [Latest Daily](records/2026-12-23.md) — 明确保留失效不能被覆盖水位消解
+- 23 dated records; one bounded SQLite control and JS comparison, December OPEN; independent scientific replication NOT_EXECUTED
+
+### Prior retained view — 2026-12-22 AS_OF
+
+- [Latest Daily](records/2026-12-22.md) — 重叠及异代际覆盖不能消解空洞
+- 22 dated December records in candidate; no independent replication or month close
+
+### Prior retained view — 2026-12-21 AS_OF
+
+- [Latest Daily](records/2026-12-21.md) — 覆盖水位不能跨空洞证明操作未发生
+- 21 dated December records in this candidate; one bounded SQLite control today, neither independent replication nor natural-month close
+
+### Prior retained view — 2026-12-20 AS_OF
+
+- [Latest Daily](records/2026-12-20.md)
+- 20 dated December records in this tree; local scope control only, not independent validation
+- December OPEN; no CASE, NOTES or finding promotion
+
+### Prior retained view — 2026-12-19 AS_OF
+
+- [Latest Daily](records/2026-12-19.md)
+- 19 December dated records, structurally; today's WAL control is not independent verification
+- December OPEN; no CASE, NOTES or finding promotion
+
+### Prior retained view — 2026-12-18 AS_OF
+
+- [Latest Daily](records/2026-12-18.md)
+- 18 December dated records, structurally; the Dec18 bounded run is not independent verification
+- December OPEN; no CASE, NOTES or finding promotion
+
+### Prior retained view — 2026-12-17 AS_OF
+
+- [Latest Daily](records/2026-12-17.md)
+- 17 December dated Daily files; one same-author shared local call today, not independent verification
+- December OPEN; no CASE, NOTES or finding promotion; historical snapshots below retain their cuts
+
+
+</details>
+
+<details>
+<summary>旧入口与9月截面 / Earlier historical entry</summary>
+
+- 当前月度事实源: [2026-12，12/01–24 日期化记录，月份 OPEN](records/2026-12.md)
+
+截至 2026-09-30, 9 月共有 30 个 Daily files, 其中 27 个 NATIVE research units, 3 个透明 RECONSTRUCTION gaps, 分别为 2026-09-08, 2026-09-23 与 2026-09-26. 另有 3 个 September reality-mapping Special, 均于 2026-09-20 实际核验, 不计 controlled experiment 或 independent execution window. 9 月 8 日继续不计独立实验或 execution window.
+
+> Maintenance annotation — 2026-09-19
+>
+> 当前入口已推进到 2026-09-22 Daily. 2026-09-01 至 2026-09-18 的 retrospective maintenance second pass 继续完整保留在月度事实源: 历史 Daily 保留各自 point-in-time provenance 与当时 schema, 不按后续模板追溯补栏. 下方 `2026-09-17 action-integrity surfaces` 继续作为当时阶段快照; 2026-09-19 至 2026-09-22 属于之后自然产生的 current state. 2026-09-08 的 `RECONSTRUCTION / NOT_RUN / UNVERIFIED` 保持不变.
+
+
+</details>
+
+<details>
+<summary>2026-09 至 12 · 历史研究演进与纠正 / Earlier research and corrections</summary>
 
 ## A2 current-state reconciliation — 2026-09-23
 
@@ -971,3 +1003,5 @@ One original bounded local Python/SQLite experiment, 3 scenarios and 11 primitiv
 ## 2026-12-12 AS_OF continuation
 - [Precheck versus use-time target identity](records/2026-12-12.md) — one shared six-row dictionary control, not live filesystem or independent reproduction
 - December OPEN; twelve dated Daily paths do not mean twelve independent semantic replications. CASE/NOTES promotion NONE
+
+</details>
