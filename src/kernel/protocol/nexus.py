@@ -9,6 +9,7 @@ import socketserver
 import threading
 import queue
 import time
+import tempfile
 from pathlib import Path
 from urllib.parse import urlparse, parse_qs
 
@@ -107,6 +108,75 @@ def active_ledger_files(knowledge_dir: Path) -> list[Path]:
         *sorted((root / "entities").glob("*.jsonl")),
         *sorted((root / "relations").glob("*.jsonl")),
     ]
+
+
+def rebuild_active_ledger(cortex: Cortex) -> dict:
+    """Preflight the active ledger, then restore a bounded batch from its validated copy."""
+    batch_threshold = 1000
+    parsed = inserted_entities = inserted_relations = 0
+    active_ids = set()
+    # Stage only the parsed records, retaining just entity identities in memory.
+    # Malformed input must fail before a single database row is restored.
+    with tempfile.TemporaryFile(mode="w+t", encoding="utf-8") as staged:
+        for ledger_path in active_ledger_files(cortex.knowledge_path):
+            category = ledger_path.parent.name
+            relative = ledger_path.relative_to(cortex.knowledge_path).as_posix()
+            with ledger_path.open(encoding="utf-8") as stream:
+                for number, line in enumerate(stream, 1):
+                    if not line.strip():
+                        continue
+                    try:
+                        record = json.loads(line)
+                    except json.JSONDecodeError as exc:
+                        raise ValueError(f"{relative}:{number}: invalid JSONL") from exc
+                    if not isinstance(record, dict):
+                        raise ValueError(f"{relative}:{number}: expected a JSON object")
+                    required = ("id", "name") if category == "entities" else ("src", "dst")
+                    optional = ("type",) if category == "entities" else ("relation",)
+                    for field in required + tuple(key for key in optional if key in record):
+                        value = record.get(field)
+                        if not isinstance(value, str) or not value.strip():
+                            raise ValueError(f"{relative}:{number}: invalid {field}")
+                    if "desc" in record and not isinstance(record["desc"], str):
+                        raise ValueError(f"{relative}:{number}: invalid desc")
+                    # active_ledger_files yields all entity ledgers before relation ledgers.
+                    # Existing database rows cannot satisfy the active source contract.
+                    if category == "entities":
+                        active_ids.add(record["id"])
+                    elif record["src"] not in active_ids or record["dst"] not in active_ids:
+                        raise ValueError(f"{relative}:{number}: relation endpoint absent from active entities")
+                    staged.write(json.dumps([category, record], ensure_ascii=True) + "\n")
+                    parsed += 1
+
+        staged.seek(0)
+        entities, relations = [], []
+        for line in staged:
+            category, record = json.loads(line)
+            if category == "entities":
+                entities.append(record)
+                if len(entities) >= batch_threshold:
+                    inserted_entities += cortex.add_entities_batch(entities, save_to_disk=False)
+                    entities = []
+            else:
+                # Complete the entity batches before restoring relation rows.
+                if entities:
+                    inserted_entities += cortex.add_entities_batch(entities, save_to_disk=False)
+                    entities = []
+                relations.append(record)
+                if len(relations) >= batch_threshold:
+                    inserted_relations += cortex.connect_entities_batch(relations, save_to_disk=False)
+                    relations = []
+        if entities:
+            inserted_entities += cortex.add_entities_batch(entities, save_to_disk=False)
+        if relations:
+            inserted_relations += cortex.connect_entities_batch(relations, save_to_disk=False)
+
+    return {
+        "parsed": parsed,
+        "inserted_entities": inserted_entities,
+        "inserted_relations": inserted_relations,
+        "existing_or_duplicate": parsed - inserted_entities - inserted_relations,
+    }
 
 @dataclass
 class APIResponse:
@@ -743,43 +813,8 @@ def main():
     elif args.command == 'rebuild':
         logger.info("🧠 Initiating Cortex Reconstruction Protocol...")
         c = Cortex()
-        knowledge_dir = c.knowledge_path
-        entities_to_add = []
-        relations_to_add = []
-        BATCH_THRESHOLD = 1000
-        count = 0
-
-        if knowledge_dir.exists():
-            for ledger_path in active_ledger_files(knowledge_dir):
-                with open(ledger_path, "r", encoding="utf-8") as f:
-                    for line in f:
-                        if not line.strip():
-                            continue
-                        try:
-                            data = json.loads(line)
-                            if "src" in data:
-                                relations_to_add.append(data)
-                            else:
-                                entities_to_add.append(data)
-                            count += 1
-                        except json.JSONDecodeError:
-                            continue
-
-                        # Flush batches to prevent OOM
-                        if len(entities_to_add) >= BATCH_THRESHOLD:
-                            c.add_entities_batch(entities_to_add, save_to_disk=False)
-                            entities_to_add = []
-                        if len(relations_to_add) >= BATCH_THRESHOLD:
-                            c.connect_entities_batch(relations_to_add, save_to_disk=False)
-                            relations_to_add = []
-
-        # Final flush
-        if entities_to_add:
-            c.add_entities_batch(entities_to_add, save_to_disk=False)
-        if relations_to_add:
-            c.connect_entities_batch(relations_to_add, save_to_disk=False)
-
-        logger.info(f"✨ Reconstruction Complete.{count} memories restored.")
+        result = rebuild_active_ledger(c)
+        logger.info("Reconstruction Complete: " + " ".join(f"{name}={value}" for name, value in result.items()))
 
     elif args.command == 'evolve':
         # Auto-clean before evolution
