@@ -98,6 +98,30 @@ class TestRuntimeHygiene(unittest.TestCase):
 
             self.assertEqual(selected, [active_entity, active_relation])
 
+class TestCognitiveMetricContract(unittest.TestCase):
+    def test_weight_orphan_count_and_journal_observation(self):
+        import tempfile
+        from cortex import Cortex
+        from reason import ReasoningEngine
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            db = root / "test.db"
+            with Cortex(db_path=db, project_root=root) as cortex:
+                for i in range(5):
+                    cortex.add_entity(str(i), "concept", str(i), "", save_to_disk=False)
+                cortex.conn.execute("UPDATE entities SET weight = 3.5")
+                cortex.conn.execute("DROP TABLE journal")
+                engine = ReasoningEngine.__new__(ReasoningEngine)
+                engine.cortex = cortex
+                engine.db_path = db
+                engine._awaken_pagerank = lambda: []
+                result = engine.ponder()
+                self.assertIn("MEAN_NODE_WEIGHT: 3.50", result["telemetry"])
+                self.assertIn("JOURNAL_ROWS: NOT_MEASURED", result["telemetry"])
+                self.assertIn("TOPOLOGY: FRAGMENTED_5_ORPHANS", result["baseline"])
+                self.assertFalse(any(x.startswith("GRAPH_DENSITY") for x in result["telemetry"]))
+
 class TestRebuildContract(unittest.TestCase):
     def setUp(self):
         import tempfile

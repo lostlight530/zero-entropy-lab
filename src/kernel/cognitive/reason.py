@@ -62,7 +62,7 @@ class ReasoningEngine:
 
         # 获取真实的数据库物理信息 (Get real physical database info)
         db_size_mb = 0
-        journal_entries = 0
+        journal_entries = "NOT_MEASURED"
         if self.db_path.exists():
             db_size_mb = self.db_path.stat().st_size / (1024 * 1024)
             try:
@@ -83,10 +83,10 @@ class ReasoningEngine:
 
         try:
             # 0. 获取状态 (Retrieve stats)
-            stats = self.cortex.get_stats()
+            stats = self.cortex.get_stats(strict=True)
             nodes = stats.get('entities', 0)
             edges = stats.get('relations', 0)
-            density = stats.get('density', 0.0)
+            mean_weight = stats.get('density')
 
             # 1. 状态基线 (Baseline Formulation)
             # Use upper-cased machine/human-readable Key-Value formats
@@ -100,23 +100,20 @@ class ReasoningEngine:
             # "The output content of these reports must strictly use upper-cased machine/human-readable Key-Value formats (e.g., STORAGE_MB: 0.22, STATUS: ONLINE)"
             cognitive_package["telemetry"].append(f"STORAGE_MB: {db_size_mb:.2f}")
             cognitive_package["telemetry"].append(f"JOURNAL_ROWS: {journal_entries}")
-            if density > 1.5:
-                 cognitive_package["telemetry"].append(f"GRAPH_DENSITY: {density:.2f}_HIGH_COHESIVENESS")
-            else:
-                 cognitive_package["telemetry"].append(f"GRAPH_DENSITY: {density:.2f}_SPARSE")
+            weight_value = f"{mean_weight:.2f}" if mean_weight is not None else "NOT_MEASURED"
+            cognitive_package["telemetry"].append(f"MEAN_NODE_WEIGHT: {weight_value}")
 
             orphans = self._query('''
-                SELECT e.name FROM entities e
-                LEFT JOIN relations r1 ON e.id = r1.source
-                LEFT JOIN relations r2 ON e.id = r2.target
-                WHERE r1.source IS NULL AND r2.target IS NULL
+                SELECT COUNT(*) FROM entities e
+                WHERE NOT EXISTS (SELECT 1 FROM relations r WHERE r.source = e.id OR r.target = e.id)
                 AND e.type NOT IN ('code_file', 'code_class', 'code_function')
-                LIMIT 3
             ''')
 
-            orphan_count = len(orphans)
-            if orphan_count == 0:
-                cognitive_package["baseline"].append(f"TOPOLOGY: HIGHLY_STRUCTURED_ZERO_ORPHANS")
+            orphan_count = orphans[0][0] if orphans else None
+            if orphan_count is None:
+                cognitive_package["baseline"].append("TOPOLOGY: NOT_MEASURED")
+            elif orphan_count == 0:
+                cognitive_package["baseline"].append("TOPOLOGY: ZERO_NON_CODE_ORPHANS")
                 cognitive_package["baseline"].append("TASK_SUGGESTION: SHIFT_FOCUS_TO_EXTERNAL_HARVESTER")
             else:
                 cognitive_package["baseline"].append(f"TOPOLOGY: FRAGMENTED_{orphan_count}_ORPHANS")
@@ -155,11 +152,11 @@ class ReasoningEngine:
                  cognitive_package["scan"].append("STRUCTURAL_BRIDGES: NONE_DETECTED")
 
             # 进化演推 (Evolution Hypotheses based on real state)
-            if orphan_count > 0:
+            if orphan_count is not None and orphan_count > 0:
                 cognitive_package["evolution"].append("STRATEGY: INTEGRATE_ISOLATED_ENTITIES")
             if db_size_mb > 50:
                 cognitive_package["evolution"].append("STRATEGY: AGGRESSIVE_MEMORY_DECAY_REQUIRED")
-            if not cognitive_package["evolution"]:
+            if orphan_count is not None and not cognitive_package["evolution"]:
                  cognitive_package["evolution"].append("STRATEGY: PROCEED_NORMAL_INGESTION")
 
             # 3. 拓扑认知觉醒 (PageRank Telemetry Update)
@@ -188,16 +185,9 @@ class ReasoningEngine:
         """生成系统度量报告 (Generates a system metrics report based on graph stats)"""
         nodes = stats.get('entities', 0)
         edges = stats.get('relations', 0)
-        density = stats.get('density', 0)
-
-        summary = f"SYSTEM_STATUS: ONLINE\nNODES: {nodes}\nEDGES: {edges}\n"
-        if density < 1.0:
-            summary += f"DENSITY: {density:.2f}_FRAGMENTED"
-        elif density < 1.5:
-            summary += f"DENSITY: {density:.2f}_MODERATE_CONNECTIONS"
-        else:
-            summary += f"DENSITY: {density:.2f}_HIGH_COHESIVENESS"
-        return summary
+        mean_weight = stats.get('density')
+        weight_value = f"{mean_weight:.2f}" if mean_weight is not None else "NOT_MEASURED"
+        return f"SYSTEM_STATUS: ONLINE\nNODES: {nodes}\nEDGES: {edges}\nMEAN_NODE_WEIGHT: {weight_value}"
 
     def _find_sparse_nodes(self):
         """低频节点检索 (Find nodes with exactly 1 connection)

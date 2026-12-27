@@ -104,7 +104,7 @@ def render_zero(memories):
 | --- | --- |
 | 存储 MB | `{data.get('STORAGE_MB', '未知')}` |
 | Journal 行数 | `{data.get('JOURNAL_ROWS', '未知')}` |
-| 图密度 | `{data.get('GRAPH_DENSITY', '未知')}` |
+| 平均非代码节点权重 | `{data.get('MEAN_NODE_WEIGHT', 'NOT_MEASURED')}` |
 
 ## 风险与动作
 

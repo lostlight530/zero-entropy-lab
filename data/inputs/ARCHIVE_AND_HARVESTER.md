@@ -134,3 +134,5 @@ Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败�
 - `inputs/archive/` 中可观察到的大文件和多版本 CHANGELOG 属于保留的来源链. 它们不是 `.github/workflows/` 下的 Runner 日志, 也不是需要重命名的本仓说明文档.
 - `memories/` 相同内容的历史日期文件不具备自动去重删除资格, `nexus.py clean` 生成的 Graph Validation 不能被误写成定时生命周期已执行了 `clean`.
 - 当前来源不可访问属于外部观察失败, 不得偷偷使用另一个来源改写原身份. GitHub PR 的只读 CI 不验证未来的 scheduled apply.
+
+现行认知报告的 MEAN_NODE_WEIGHT 为非代码实体的平均权重，不是图密度；TOPOLOGY 的孤立实体计数不再使用前三条样本代替总数，查询缺失显示 NOT_MEASURED，旧报告保留原字段与原始状态
