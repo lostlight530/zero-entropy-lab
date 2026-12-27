@@ -10,6 +10,8 @@ The source of truth for the deployed homepage is the repository-root `index.html
 
 The old file is an intentional archive, **not a second deployed entrypoint or deletion candidate**. The newer frontend does not turn frozen records or `AGI/workflows` history into a live control-plane display
 
+The current workflow-first page presents both independently operated native lifecycles, including the accepted 2026-12-27 Python 3.13 workflow maintenance revision and forward AGI indexes. Source-code maintenance does not create a synthetic workflow version. The original August exhibit remains untouched.
+
 ## Maintenance contract
 
 - Source and stage logic are independently scoped to each repository's actual lifecycle YAML, without claiming a shared agent state
