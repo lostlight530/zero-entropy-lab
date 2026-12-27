@@ -1,3 +1,9 @@
+# Current structural view — 2026-12-27 historical reconciliation AS_OF
+
+- [Latest Dated Artifact](records/2026-12-26.md) — 12/26 RECONSTRUCTION, actual bounded local review 12/27, original execution UNKNOWN
+- 26 dated December artifacts: 25 original Daily deliveries and one reconstruction; 0 additional original execution windows, independent replication NOT_EXECUTED, month OPEN
+- Latest original Daily remains [2026-12-25](records/2026-12-25.md); actual 12/27 Daily remains separate and not due at this cutoff
+
 # Current structural view — 2026-12-25 AS_OF
 
 - [Latest Daily](records/2026-12-25.md) — 去重抑制与回执正文冲突
