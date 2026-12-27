@@ -14,17 +14,19 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 `AGI-scale action integrity` 是下一阶段研究尺度, 不是 AGI capability claim. 它表示未来长期自主 Agent 会跨越更长时间, 更多工具, 更多 authority domain 与更多 delegated action, 因而需要比普通 retry 更严格的 execution proof.
 
-## Current structural view — 2026-12-27 historical reconciliation AS_OF
+## Current structural view — 2026-12-28 AS_OF
 
-- [Latest Dated Artifact](records/2026-12-26.md) — 12/26 RECONSTRUCTION, actual bounded local review 12/27, original execution UNKNOWN
-- 26 dated December artifacts: 25 original Daily deliveries and one reconstruction; 0 additional original execution windows, independent replication NOT_EXECUTED, month OPEN
-- Latest original Daily remains [2026-12-25](records/2026-12-25.md); actual 12/27 Daily remains separate and not due at this cutoff
+- [Latest Daily](records/2026-12-28.md) — 拒绝旧世代更新不等于同世代正文匹配
+- 28 dated December artifacts: 25 original Dec01–25 Daily deliveries, two Dec26/27 reconstructions, one actual Dec28 SUBSTITUTE; original Dec26 and Dec27 execution UNKNOWN
+- Four bounded SQLite controls; independent replication NOT_EXECUTED, month OPEN
+
+- [12/27 历史重建](records/2026-12-27.md) — 原执行 UNKNOWN，实际 12/28 有界复核，不新增原始执行窗口
 
 ## 当前入口
 
 ### 日报与月度 / Daily and monthly
 
-- 最新 Daily: [2026-12-25｜去重抑制与回执正文冲突](records/2026-12-25.md)
+- 最新 Daily: [2026-12-28｜世代守卫与正文匹配](records/2026-12-28.md)
 - 当前月度事实源: [2026-12｜月度索引](records/2026-12.md)
 - 上一月事实源: [2026-11](records/2026-11.md)
 
@@ -202,6 +204,13 @@ Ballast 下一阶段不研究 `Agent 有没有成功跑完` 这一种状态.
 Daily records 是 point-in-time primary evidence. Later understanding 不倒写 historical experiment.
 
 Audit, correction 与 maintenance 是独立治理 surface, 不决定 Daily 是否必须产出. `CASES.md` 与 `NOTES.md` 只有真实门槛满足时才更新, 不为了未来 AGI framing 虚增研究支持.
+
+
+## Prior structural view — 2026-12-27 historical reconciliation AS_OF
+
+- [Latest Dated Artifact](records/2026-12-26.md) — 12/26 RECONSTRUCTION, actual bounded local review 12/27, original execution UNKNOWN
+- 26 dated December artifacts: 25 original Daily deliveries and one reconstruction; 0 additional original execution windows, independent replication NOT_EXECUTED, month OPEN
+- Latest original Daily remains [2026-12-25](records/2026-12-25.md); actual 12/27 Daily remains separate and not due at this cutoff
 
 
 ## 历史状态截面与维护记录 / Historical views
