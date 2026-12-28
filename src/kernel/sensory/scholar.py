@@ -18,7 +18,7 @@ except ImportError:
 class Scholar:
     PROTECTED_ROOTS = (
         "aegis-cortex",
-        "agi/workflows",
+        "agi/workflows", "agi/observation-history",
         "ballast",
         "index.html",
         "src/assets",
