@@ -226,3 +226,9 @@ The current review rechecks the accepted A1 and the relevant source relationship
 ## Acceptance boundary
 
 The numeric additions gate measures the original PR, not research quality. Delivery, service checks, execution validation and scientific acceptance remain separate. Missing evidence remains unknown; unchanged sources are inherited relationships, not repeated experiments.
+
+## Later evidence — 2026-12-28 Asia/Shanghai
+
+Aegis distinguishes a terminal guard on one Future from deduplication across objects. Ballast separates rejecting stale generations from matching the payload within one generation. A stable effect identity is still needed across attempts. The Dec 27 Ballast file is a Dec 28 RECONSTRUCTION; original execution remains UNKNOWN.
+
+Readback at `7a6a1d1f90cb6e6b3f140d67fde0eba8e66370b8`: [#1161](https://github.com/lostlight530/zero-entropy-lab/pull/1161), [#1162](https://github.com/lostlight530/zero-entropy-lab/pull/1162), [#1163](https://github.com/lostlight530/zero-entropy-lab/pull/1163), [#1164](https://github.com/lostlight530/zero-entropy-lab/pull/1164), [#1165](https://github.com/lostlight530/zero-entropy-lab/pull/1165). These later deliveries extend the evidence available after the cutoff, not the original register or execution credit. The original ordering remains PARTIAL; no independent rerun is claimed.
