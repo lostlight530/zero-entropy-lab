@@ -144,3 +144,17 @@ Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败�
 - 当前来源不可访问属于外部观察失败, 不得偷偷使用另一个来源改写原身份. GitHub PR 的只读 CI 不验证未来的 scheduled apply.
 
 现行认知报告的 MEAN_NODE_WEIGHT 为非代码实体的平均权重，不是图密度；TOPOLOGY 的孤立实体计数不再使用前三条样本代替总数，查询缺失显示 NOT_MEASURED，旧报告保留原字段与原始状态；PageRank 展示保留稳定实体 ID，同名不视为同一实体
+
+
+## 第一代观测阶段封存 / Phase 01 observation seal
+
+2026 年 2 月至 12 月 28 日的现有观测资产以固定 Git 基线封存，保留截至 12 月 28 日实际接受的生产结果
+
+- [封存清单 / Manifest](archive/phase-01-through-2026-12-28/MANIFEST.json)
+- [活动来源的封存副本 / Source snapshots](archive/phase-01-through-2026-12-28/current/)
+- [账本封存 / Knowledge ledger](../knowledge/archive/phase-01-through-2026-12-28/)
+- [记忆封存 / Memory projections](../memories/archive/phase-01-through-2026-12-28/)
+
+旧 Archive 原位保留，依据固定 Commit、Tree、Blob 和摘要核验；现行活动目录、Profile、运行器和调度不因封存自动退役，后续阶段切换须独立验证
+
+The manifest binds the complete scoped tree at the accepted 2026-12-28 observation cutoff. Existing archives remain in place; mutable sources, ledger and memory projections have exact-byte sealed copies. Active paths remain unchanged pending a separately validated transition.
