@@ -121,3 +121,13 @@
 D28 documentary reconciliation: COMPLETED_WITH_GAPS — delivery and numeric gates verified for 56 original PRs; current canonical path/blob custody 56/56; original December records and predecessor observations retained; Dec28 latest 198 A1 and 199 A2 source/relationship register check scoped to this repository as stated above. Actual source execution, host applicability, independent scientific replication, individual historical semantic checks, original missing execution windows, and final monthly settlement remain separate and not globally verified here. No new local runtime, CI dispatch, external acquisition, deployment, publication or scientific acceptance was performed. D30 remains its own due-date check.
 
 中文：本次只做 12/01–28 手动 D28 截点复核；原始 A1/A2 交付与数字门槛明确，前序证据按固定身份继承，后续纠正不回填原始观察或执行；周、月、宿主生命周期与科研独立验收各自保持明确边界；月仍 OPEN，D30 NOT_DUE
+
+## Subsequent byte comparison — 2026-12-28 Asia/Shanghai
+
+This is a later verification of [phase-01 MANIFEST.json](https://github.com/lostlight530/zero-entropy-lab/blob/4667291f971012e6b6a74b1122befe92a3fe2f14/AGI/observation-history/phase-01/MANIFEST.json), not an operation performed at the original D28 cutoff.
+
+- Baseline `d309b30ac1b825c4235f87bc1caba87bc2fd99a4`: enumerate the scoped Git tree under `data/`. All 1750 paths have distinct manifest entries, with no omissions. Original Git blob IDs, lengths and SHA-256 digests matched (49,774,731 source bytes).
+- At `4667291f971012e6b6a74b1122befe92a3fe2f14`, compare archived blobs directly to original bytes. For compiled records, extract the byte range starting at byte_offset for byte_length bytes before comparing. All 1,750 archive destinations or slices matched, including 465 compiled records.
+- The comparison covers archived content only. Matching bytes do not establish active chain continuity, exclusion from live graph traversal or successful ingestion.
+
+No archive edits, runtime replay or change to the original execution status.
