@@ -1,8 +1,82 @@
 {
   "archive_cutoff": "2026-07-11T13:40:00+08:00",
-  "collection_status": "AWAITING_APPROVED_SOURCES",
+  "collection_status": "ACTIVE",
   "observation_phase": "phase-02",
   "owner": "zero",
   "schema_version": 2,
-  "sources": []
+  "sources": [
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "CHANGELOG.md",
+        "docs/checkpoints.md",
+        "gemma/gm/nn/gemma4/README.md",
+        "gemma/gm/nn/gemma4/_transformer.py",
+        "gemma/gm/nn/gemma4/_transformer_test.py",
+        "gemma/gm/nn/gemma4/_modules.py",
+        "gemma/gm/nn/gemma4/_config.py",
+        "gemma/gm/nn/gemma4/audio/_model.py",
+        "gemma/gm/nn/gemma4/audio/_model_test.py",
+        "gemma/gm/nn/gemma4/vision/_modules.py",
+        "gemma/gm/nn/gemma4/vision/_vision_transformer_test.py"
+      ],
+      "ignore_patterns": [],
+      "layer": "model-execution",
+      "primary_owner": "zero",
+      "promotion_approved": true,
+      "region": "global",
+      "repo": "google-deepmind/gemma",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "docs/usage/tokenizers.md",
+        "docs/usage/chat_templates.md",
+        "docs/usage/requests.md",
+        "docs/usage/tools.md",
+        "docs/usage/images.md",
+        "docs/usage/experimental.md",
+        "docs/examples/inference.md",
+        "src/mistral_common/protocol/instruct/chunk.py",
+        "tests/unit/protocol/instruct/test_chunk.py"
+      ],
+      "ignore_patterns": [],
+      "layer": "model-interface",
+      "primary_owner": "zero",
+      "promotion_approved": true,
+      "region": "global",
+      "repo": "mistralai/mistral-common",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "doc/inference_deployment_qa.md",
+        "examples/README.md",
+        "eval/README.md",
+        "deepinfer/engine/llm_engine.py",
+        "deepinfer/model_executor/layers/sampler.py",
+        "deepinfer/model_executor/layers/sampler_utils.py",
+        "deepinfer/model_executor/layers/target_sampling.py",
+        "deepinfer/model_executor/models/deepseek.py",
+        "deepinfer/model_executor/models/mtp/dflash.py",
+        "deepinfer/structure_output/mask.py",
+        "tests/unit/test_model_path.py"
+      ],
+      "ignore_patterns": [],
+      "layer": "model-execution",
+      "primary_owner": "zero",
+      "promotion_approved": true,
+      "region": "china",
+      "repo": "deepseek-ai/DeepInfer",
+      "status": "core",
+      "trust_level": "reviewed"
+    }
+  ]
 }
