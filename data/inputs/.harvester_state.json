@@ -1,6 +1,767 @@
 {
   "baseline": "2026-12-28T09:48:07+08:00",
   "legacy_state": {},
-  "repositories": {},
+  "repositories": {
+    "LibreYOLO/libreyolo": {
+      "documents": {
+        "README.md": {
+          "blob_sha": "a4c10f83ccaaddee4b635035c527481c5067d89f",
+          "commit_sha": "a25f88c84310e003c2478aee2ce642e952b5ed2c",
+          "content_hash": "c7d82e0a952a004ad05af3b5f045b88a79d96e06f1d41af5c240b4f0934a0db6",
+          "entity_id": "external_doc_libreyolo_libreyolo_readme_md",
+          "observed_blob_sha": "a4c10f83ccaaddee4b635035c527481c5067d89f",
+          "observed_commit_sha": "a25f88c84310e003c2478aee2ce642e952b5ed2c",
+          "observed_tree_sha": "3fb280954ea99b268493351f54fbe738bd7386bd",
+          "output": "current/object-detection/libreyolo_libreyolo/README.md__a4c10f83ccaa__a25f88c84310.md",
+          "sha": "a4c10f83ccaaddee4b635035c527481c5067d89f",
+          "tree_sha": "3fb280954ea99b268493351f54fbe738bd7386bd"
+        },
+        "libreyolo/models/yolo9/loss.py": {
+          "blob_sha": "f4d49e30289028fda254e8afb98cc691ab990944",
+          "commit_sha": "a25f88c84310e003c2478aee2ce642e952b5ed2c",
+          "content_hash": "df8d71bc87d18cb7bfaaf3c49e973cf4fc3a5db22532c80e716d5c63b367ad52",
+          "entity_id": "external_doc_libreyolo_libreyolo_libreyolo_models_yolo9_loss_py",
+          "observed_blob_sha": "f4d49e30289028fda254e8afb98cc691ab990944",
+          "observed_commit_sha": "a25f88c84310e003c2478aee2ce642e952b5ed2c",
+          "observed_tree_sha": "3fb280954ea99b268493351f54fbe738bd7386bd",
+          "output": "current/object-detection/libreyolo_libreyolo/libreyolo__models__yolo9__loss.py__f4d49e302890__a25f88c84310.md",
+          "sha": "f4d49e30289028fda254e8afb98cc691ab990944",
+          "tree_sha": "3fb280954ea99b268493351f54fbe738bd7386bd"
+        },
+        "libreyolo/models/yolo9/model.py": {
+          "blob_sha": "ea5ff7c458b0c34a6ada4657a7641d3d69906701",
+          "commit_sha": "a25f88c84310e003c2478aee2ce642e952b5ed2c",
+          "content_hash": "45c31ecc90d0cff1a140aee3fccff7d120e2e3fd24ff54bf6f2d62b47857c424",
+          "entity_id": "external_doc_libreyolo_libreyolo_libreyolo_models_yolo9_model_py",
+          "observed_blob_sha": "ea5ff7c458b0c34a6ada4657a7641d3d69906701",
+          "observed_commit_sha": "a25f88c84310e003c2478aee2ce642e952b5ed2c",
+          "observed_tree_sha": "3fb280954ea99b268493351f54fbe738bd7386bd",
+          "output": "current/object-detection/libreyolo_libreyolo/libreyolo__models__yolo9__model.py__ea5ff7c458b0__a25f88c84310.md",
+          "sha": "ea5ff7c458b0c34a6ada4657a7641d3d69906701",
+          "tree_sha": "3fb280954ea99b268493351f54fbe738bd7386bd"
+        },
+        "libreyolo/models/yolo9/nn.py": {
+          "blob_sha": "a4a532b4aacc0e47026bc671494d5bfa1bf0b063",
+          "commit_sha": "a25f88c84310e003c2478aee2ce642e952b5ed2c",
+          "content_hash": "2753a41eb452b286efa639e10f9a8757726d7a5f0bc9cd4a98dfa24b20b39565",
+          "entity_id": "external_doc_libreyolo_libreyolo_libreyolo_models_yolo9_nn_py",
+          "observed_blob_sha": "a4a532b4aacc0e47026bc671494d5bfa1bf0b063",
+          "observed_commit_sha": "a25f88c84310e003c2478aee2ce642e952b5ed2c",
+          "observed_tree_sha": "3fb280954ea99b268493351f54fbe738bd7386bd",
+          "output": "current/object-detection/libreyolo_libreyolo/libreyolo__models__yolo9__nn.py__a4a532b4aacc__a25f88c84310.md",
+          "sha": "a4a532b4aacc0e47026bc671494d5bfa1bf0b063",
+          "tree_sha": "3fb280954ea99b268493351f54fbe738bd7386bd"
+        },
+        "libreyolo/models/yolo9/trainer.py": {
+          "blob_sha": "43a121f9cc228fb92072550a312728317e1c26d0",
+          "commit_sha": "a25f88c84310e003c2478aee2ce642e952b5ed2c",
+          "content_hash": "03d0584791c08094f0699852bb2201750dd2637aeb4d13aa836ca3734904df0e",
+          "entity_id": "external_doc_libreyolo_libreyolo_libreyolo_models_yolo9_trainer_py",
+          "observed_blob_sha": "43a121f9cc228fb92072550a312728317e1c26d0",
+          "observed_commit_sha": "a25f88c84310e003c2478aee2ce642e952b5ed2c",
+          "observed_tree_sha": "3fb280954ea99b268493351f54fbe738bd7386bd",
+          "output": "current/object-detection/libreyolo_libreyolo/libreyolo__models__yolo9__trainer.py__43a121f9cc22__a25f88c84310.md",
+          "sha": "43a121f9cc228fb92072550a312728317e1c26d0",
+          "tree_sha": "3fb280954ea99b268493351f54fbe738bd7386bd"
+        },
+        "tests/unit/test_yolo9_training_stability.py": {
+          "blob_sha": "7bd44d08fdfbd2872453f33d00a80d11ef65c9cf",
+          "commit_sha": "a25f88c84310e003c2478aee2ce642e952b5ed2c",
+          "content_hash": "5dfa13b0bf640b2645b7064148d12319c6f3bf9a84d596884b702446f6b26b09",
+          "entity_id": "external_doc_libreyolo_libreyolo_tests_unit_test_yolo9_training_stability_py",
+          "observed_blob_sha": "7bd44d08fdfbd2872453f33d00a80d11ef65c9cf",
+          "observed_commit_sha": "a25f88c84310e003c2478aee2ce642e952b5ed2c",
+          "observed_tree_sha": "3fb280954ea99b268493351f54fbe738bd7386bd",
+          "output": "current/object-detection/libreyolo_libreyolo/tests__unit__test_yolo9_training_stability.py__7bd44d08fdfb__a25f88c84310.md",
+          "sha": "7bd44d08fdfbd2872453f33d00a80d11ef65c9cf",
+          "tree_sha": "3fb280954ea99b268493351f54fbe738bd7386bd"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:56:09.292442+00:00"
+    },
+    "deepseek-ai/DeepInfer": {
+      "documents": {
+        "README.md": {
+          "blob_sha": "db90b8a532f8d87b7dd356f772e35d42cd2745fa",
+          "commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "content_hash": "a053d965256e707160b6f39ebeaa4d84f041794f44e27d57fbbb8515f7c4f8dc",
+          "entity_id": "external_doc_deepseek_ai_deepinfer_readme_md",
+          "observed_blob_sha": "db90b8a532f8d87b7dd356f772e35d42cd2745fa",
+          "observed_commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "observed_tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d",
+          "output": "current/model-execution/deepseek_ai_deepinfer/README.md__db90b8a532f8__cdd32f0ce582.md",
+          "sha": "db90b8a532f8d87b7dd356f772e35d42cd2745fa",
+          "tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d"
+        },
+        "deepinfer/engine/llm_engine.py": {
+          "blob_sha": "bc4cab6d7d84316ef6784b4ada887dd253851452",
+          "commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "content_hash": "2b2ad32bd74f832a0e8d19f3ee0f5ba250a997b623e2b046e8a978b752866cf0",
+          "entity_id": "external_doc_deepseek_ai_deepinfer_deepinfer_engine_llm_engine_py",
+          "observed_blob_sha": "bc4cab6d7d84316ef6784b4ada887dd253851452",
+          "observed_commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "observed_tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d",
+          "output": "current/model-execution/deepseek_ai_deepinfer/deepinfer__engine__llm_engine.py__bc4cab6d7d84__cdd32f0ce582.md",
+          "sha": "bc4cab6d7d84316ef6784b4ada887dd253851452",
+          "tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d"
+        },
+        "deepinfer/model_executor/layers/sampler.py": {
+          "blob_sha": "eaf369aa4b7aaae005bf66d2aeed52793846aef6",
+          "commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "content_hash": "cdaba13ce0099e5f9604a2b5b9cbf4be09b56af1cdf86766140d22502873e773",
+          "entity_id": "external_doc_deepseek_ai_deepinfer_deepinfer_model_executor_layers_sampler_py",
+          "observed_blob_sha": "eaf369aa4b7aaae005bf66d2aeed52793846aef6",
+          "observed_commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "observed_tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d",
+          "output": "current/model-execution/deepseek_ai_deepinfer/deepinfer__model_executor__layers__sampler.py__eaf369aa4b7a__cdd32f0ce582.md",
+          "sha": "eaf369aa4b7aaae005bf66d2aeed52793846aef6",
+          "tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d"
+        },
+        "deepinfer/model_executor/layers/sampler_utils.py": {
+          "blob_sha": "4dd4bc0ab47b8a610a1cc6c7e11982cecc29a9fc",
+          "commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "content_hash": "2e0c90a80f8591f2fe8595b3a6a10d186750bd2e5cdb223b1a29a50b2dc96ec3",
+          "entity_id": "external_doc_deepseek_ai_deepinfer_deepinfer_model_executor_layers_sampler_utils_py",
+          "observed_blob_sha": "4dd4bc0ab47b8a610a1cc6c7e11982cecc29a9fc",
+          "observed_commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "observed_tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d",
+          "output": "current/model-execution/deepseek_ai_deepinfer/deepinfer__model_executor__layers__sampler_utils.py__4dd4bc0ab47b__cdd32f0ce582.md",
+          "sha": "4dd4bc0ab47b8a610a1cc6c7e11982cecc29a9fc",
+          "tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d"
+        },
+        "deepinfer/model_executor/layers/target_sampling.py": {
+          "blob_sha": "4de81b65e6e1f1501d928f19f221c8b65820db03",
+          "commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "content_hash": "474f6651f9fc4b1fa7b5a7e7fa42b34e9254f3c4afcc9f08d8e224ab6fc6e9ad",
+          "entity_id": "external_doc_deepseek_ai_deepinfer_deepinfer_model_executor_layers_target_sampling_py",
+          "observed_blob_sha": "4de81b65e6e1f1501d928f19f221c8b65820db03",
+          "observed_commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "observed_tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d",
+          "output": "current/model-execution/deepseek_ai_deepinfer/deepinfer__model_executor__layers__target_sampling.py__4de81b65e6e1__cdd32f0ce582.md",
+          "sha": "4de81b65e6e1f1501d928f19f221c8b65820db03",
+          "tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d"
+        },
+        "deepinfer/model_executor/models/deepseek.py": {
+          "blob_sha": "3935beea615d3754b96f89be541e27ac8c51ecd4",
+          "commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "content_hash": "11970c2e43ba5ed8b47b6121ae4578913c45d5fce7a80892b2a39c9978a1707f",
+          "entity_id": "external_doc_deepseek_ai_deepinfer_deepinfer_model_executor_models_deepseek_py",
+          "observed_blob_sha": "3935beea615d3754b96f89be541e27ac8c51ecd4",
+          "observed_commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "observed_tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d",
+          "output": "current/model-execution/deepseek_ai_deepinfer/deepinfer__model_executor__models__deepseek.py__3935beea615d__cdd32f0ce582.md",
+          "sha": "3935beea615d3754b96f89be541e27ac8c51ecd4",
+          "tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d"
+        },
+        "deepinfer/model_executor/models/mtp/dflash.py": {
+          "blob_sha": "3bb1896a96a29364cd3c2e1537e2eff5932b6af0",
+          "commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "content_hash": "7069a5369c2141748970f2846baed9fcefad082fcdc03d085e36ed2cbc9c64bf",
+          "entity_id": "external_doc_deepseek_ai_deepinfer_deepinfer_model_executor_models_mtp_dflash_py",
+          "observed_blob_sha": "3bb1896a96a29364cd3c2e1537e2eff5932b6af0",
+          "observed_commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "observed_tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d",
+          "output": "current/model-execution/deepseek_ai_deepinfer/deepinfer__model_executor__models__mtp__dflash.py__3bb1896a96a2__cdd32f0ce582.md",
+          "sha": "3bb1896a96a29364cd3c2e1537e2eff5932b6af0",
+          "tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d"
+        },
+        "deepinfer/structure_output/mask.py": {
+          "blob_sha": "fdcb39c83084b3dc9097ab20b7f711e1dbef76bb",
+          "commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "content_hash": "bc59fb8c97454f86c3336dc450cb645c341b4bca27b3fbe588b8d56da5ab0200",
+          "entity_id": "external_doc_deepseek_ai_deepinfer_deepinfer_structure_output_mask_py",
+          "observed_blob_sha": "fdcb39c83084b3dc9097ab20b7f711e1dbef76bb",
+          "observed_commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "observed_tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d",
+          "output": "current/model-execution/deepseek_ai_deepinfer/deepinfer__structure_output__mask.py__fdcb39c83084__cdd32f0ce582.md",
+          "sha": "fdcb39c83084b3dc9097ab20b7f711e1dbef76bb",
+          "tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d"
+        },
+        "doc/inference_deployment_qa.md": {
+          "blob_sha": "31645dd2e529a8d5a59d92c918e330b76852e122",
+          "commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "content_hash": "5ff5c0fa56f1ad0c60123e01a674ff4b285ce09377f61ddc0ddcb4dc43c6c2a8",
+          "entity_id": "external_doc_deepseek_ai_deepinfer_doc_inference_deployment_qa_md",
+          "observed_blob_sha": "31645dd2e529a8d5a59d92c918e330b76852e122",
+          "observed_commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "observed_tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d",
+          "output": "current/model-execution/deepseek_ai_deepinfer/doc__inference_deployment_qa.md__31645dd2e529__cdd32f0ce582.md",
+          "sha": "31645dd2e529a8d5a59d92c918e330b76852e122",
+          "tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d"
+        },
+        "eval/README.md": {
+          "blob_sha": "2475dd5a63c950319b29ba1522a8a6d880f7bfd4",
+          "commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "content_hash": "ee0c0041a6e3d0420e524e38318d1cf1836c206f6705c23e47097f24dc410fc4",
+          "entity_id": "external_doc_deepseek_ai_deepinfer_eval_readme_md",
+          "observed_blob_sha": "2475dd5a63c950319b29ba1522a8a6d880f7bfd4",
+          "observed_commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "observed_tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d",
+          "output": "current/model-execution/deepseek_ai_deepinfer/eval__README.md__2475dd5a63c9__cdd32f0ce582.md",
+          "sha": "2475dd5a63c950319b29ba1522a8a6d880f7bfd4",
+          "tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d"
+        },
+        "examples/README.md": {
+          "blob_sha": "5d622bf6bfe366cabcfb3242f50b9e4b52de27d5",
+          "commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "content_hash": "54bb1ad43f3e04fc491466680cfdaa17dceb7feef2a9f8b5df02711dc3d566f7",
+          "entity_id": "external_doc_deepseek_ai_deepinfer_examples_readme_md",
+          "observed_blob_sha": "5d622bf6bfe366cabcfb3242f50b9e4b52de27d5",
+          "observed_commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "observed_tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d",
+          "output": "current/model-execution/deepseek_ai_deepinfer/examples__README.md__5d622bf6bfe3__cdd32f0ce582.md",
+          "sha": "5d622bf6bfe366cabcfb3242f50b9e4b52de27d5",
+          "tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d"
+        },
+        "tests/unit/test_model_path.py": {
+          "blob_sha": "9f9f43a2ec172de9ceb76dc1628cdfea2a9d7b0f",
+          "commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "content_hash": "8ed3eb99ff31e23f7ddc88c7f00b74e71e63b76e6092e2190c4d2ceb45ae0b83",
+          "entity_id": "external_doc_deepseek_ai_deepinfer_tests_unit_test_model_path_py",
+          "observed_blob_sha": "9f9f43a2ec172de9ceb76dc1628cdfea2a9d7b0f",
+          "observed_commit_sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+          "observed_tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d",
+          "output": "current/model-execution/deepseek_ai_deepinfer/tests__unit__test_model_path.py__9f9f43a2ec17__cdd32f0ce582.md",
+          "sha": "9f9f43a2ec172de9ceb76dc1628cdfea2a9d7b0f",
+          "tree_sha": "3dfd6052c08a98f39b0202e1422e52e1019e563d"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:56:05.758590+00:00"
+    },
+    "google-deepmind/gemma": {
+      "documents": {
+        "CHANGELOG.md": {
+          "blob_sha": "3397538fde353aab51a1d66c445c035647ae52ca",
+          "commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "content_hash": "4779a282af3c16031d14fc9dfd6a285b6bba0adcacdeae94dbb98429c21f5898",
+          "entity_id": "external_doc_google_deepmind_gemma_changelog_md",
+          "observed_blob_sha": "3397538fde353aab51a1d66c445c035647ae52ca",
+          "observed_commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "observed_tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d",
+          "output": "current/model-execution/google_deepmind_gemma/CHANGELOG.md__3397538fde35__5249d3f75a80.md",
+          "sha": "3397538fde353aab51a1d66c445c035647ae52ca",
+          "tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d"
+        },
+        "README.md": {
+          "blob_sha": "21415fad49cd6af0db5e52261ed95caf102d7f7b",
+          "commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "content_hash": "9d3e9db31e718f89e87c1115af04d12e49a7837935d9c5d8c99422c1acbdfd68",
+          "entity_id": "external_doc_google_deepmind_gemma_readme_md",
+          "observed_blob_sha": "21415fad49cd6af0db5e52261ed95caf102d7f7b",
+          "observed_commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "observed_tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d",
+          "output": "current/model-execution/google_deepmind_gemma/README.md__21415fad49cd__5249d3f75a80.md",
+          "sha": "21415fad49cd6af0db5e52261ed95caf102d7f7b",
+          "tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d"
+        },
+        "docs/checkpoints.md": {
+          "blob_sha": "dd8a10a310cac5df2f3883d90ddd1dcabbc2ebd3",
+          "commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "content_hash": "c7ce2781b99393411aa48415eff8a35587bf11f2a41d0c420be2c7d17cd4f6a3",
+          "entity_id": "external_doc_google_deepmind_gemma_docs_checkpoints_md",
+          "observed_blob_sha": "dd8a10a310cac5df2f3883d90ddd1dcabbc2ebd3",
+          "observed_commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "observed_tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d",
+          "output": "current/model-execution/google_deepmind_gemma/docs__checkpoints.md__dd8a10a310ca__5249d3f75a80.md",
+          "sha": "dd8a10a310cac5df2f3883d90ddd1dcabbc2ebd3",
+          "tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d"
+        },
+        "gemma/gm/nn/gemma4/README.md": {
+          "blob_sha": "a7f8b6e632f99f01f0fe3291520283df182eb184",
+          "commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "content_hash": "e8a3b9aa9504cc43d6d24d18be9fb80f9c3f8761942d1560507fec42d5be3954",
+          "entity_id": "external_doc_google_deepmind_gemma_gemma_gm_nn_gemma4_readme_md",
+          "observed_blob_sha": "a7f8b6e632f99f01f0fe3291520283df182eb184",
+          "observed_commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "observed_tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d",
+          "output": "current/model-execution/google_deepmind_gemma/gemma__gm__nn__gemma4__README.md__a7f8b6e632f9__5249d3f75a80.md",
+          "sha": "a7f8b6e632f99f01f0fe3291520283df182eb184",
+          "tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d"
+        },
+        "gemma/gm/nn/gemma4/_config.py": {
+          "blob_sha": "fdc56d9df967de658332f1046c5740ff151fc818",
+          "commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "content_hash": "2f09235814fb24f3477d5d181697b435b0ad6716f6dc41a81392c48c0e2c5ec6",
+          "entity_id": "external_doc_google_deepmind_gemma_gemma_gm_nn_gemma4_config_py",
+          "observed_blob_sha": "fdc56d9df967de658332f1046c5740ff151fc818",
+          "observed_commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "observed_tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d",
+          "output": "current/model-execution/google_deepmind_gemma/gemma__gm__nn__gemma4___config.py__fdc56d9df967__5249d3f75a80.md",
+          "sha": "fdc56d9df967de658332f1046c5740ff151fc818",
+          "tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d"
+        },
+        "gemma/gm/nn/gemma4/_modules.py": {
+          "blob_sha": "e4cbbab97542cb5d859578cf7ebcc09966374509",
+          "commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "content_hash": "eca9a2856beb74c0b493f955b48fa3e829cfdfa729badff89c05d80d65a0c63f",
+          "entity_id": "external_doc_google_deepmind_gemma_gemma_gm_nn_gemma4_modules_py",
+          "observed_blob_sha": "e4cbbab97542cb5d859578cf7ebcc09966374509",
+          "observed_commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "observed_tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d",
+          "output": "current/model-execution/google_deepmind_gemma/gemma__gm__nn__gemma4___modules.py__e4cbbab97542__5249d3f75a80.md",
+          "sha": "e4cbbab97542cb5d859578cf7ebcc09966374509",
+          "tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d"
+        },
+        "gemma/gm/nn/gemma4/_transformer.py": {
+          "blob_sha": "d968da223bfde935040ab65b2e5971c821ae9971",
+          "commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "content_hash": "32c2e5b784873379d110045f79f7df0cdd47598e99f1495ba5b96b26b29d2eb7",
+          "entity_id": "external_doc_google_deepmind_gemma_gemma_gm_nn_gemma4_transformer_py",
+          "observed_blob_sha": "d968da223bfde935040ab65b2e5971c821ae9971",
+          "observed_commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "observed_tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d",
+          "output": "current/model-execution/google_deepmind_gemma/gemma__gm__nn__gemma4___transformer.py__d968da223bfd__5249d3f75a80.md",
+          "sha": "d968da223bfde935040ab65b2e5971c821ae9971",
+          "tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d"
+        },
+        "gemma/gm/nn/gemma4/_transformer_test.py": {
+          "blob_sha": "c50700bcbb27c8521aa16171d462f3a8db581d3c",
+          "commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "content_hash": "b504f8989e96be6dbf493d28c72eef024bb2a1bf31582c969e1ad76dc91ddab4",
+          "entity_id": "external_doc_google_deepmind_gemma_gemma_gm_nn_gemma4_transformer_test_py",
+          "observed_blob_sha": "c50700bcbb27c8521aa16171d462f3a8db581d3c",
+          "observed_commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "observed_tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d",
+          "output": "current/model-execution/google_deepmind_gemma/gemma__gm__nn__gemma4___transformer_test.py__c50700bcbb27__5249d3f75a80.md",
+          "sha": "c50700bcbb27c8521aa16171d462f3a8db581d3c",
+          "tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d"
+        },
+        "gemma/gm/nn/gemma4/audio/_model.py": {
+          "blob_sha": "76a6fbdb5315f4d5f870bc86a6d3284d48130872",
+          "commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "content_hash": "ad9f29b8d5b7c98747c8f67655b984d198d64e6342204ac6e130cbb1017c323d",
+          "entity_id": "external_doc_google_deepmind_gemma_gemma_gm_nn_gemma4_audio_model_py",
+          "observed_blob_sha": "76a6fbdb5315f4d5f870bc86a6d3284d48130872",
+          "observed_commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "observed_tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d",
+          "output": "current/model-execution/google_deepmind_gemma/gemma__gm__nn__gemma4__audio___model.py__76a6fbdb5315__5249d3f75a80.md",
+          "sha": "76a6fbdb5315f4d5f870bc86a6d3284d48130872",
+          "tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d"
+        },
+        "gemma/gm/nn/gemma4/audio/_model_test.py": {
+          "blob_sha": "1088e8f61cbb87872ec6e5bf1997c1d0a9491325",
+          "commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "content_hash": "1beb13a78266f6927120c7426e4007798c850f7b056c181c96ea097b21cc43ee",
+          "entity_id": "external_doc_google_deepmind_gemma_gemma_gm_nn_gemma4_audio_model_test_py",
+          "observed_blob_sha": "1088e8f61cbb87872ec6e5bf1997c1d0a9491325",
+          "observed_commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "observed_tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d",
+          "output": "current/model-execution/google_deepmind_gemma/gemma__gm__nn__gemma4__audio___model_test.py__1088e8f61cbb__5249d3f75a80.md",
+          "sha": "1088e8f61cbb87872ec6e5bf1997c1d0a9491325",
+          "tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d"
+        },
+        "gemma/gm/nn/gemma4/vision/_modules.py": {
+          "blob_sha": "94f4f05704f89c550a2ecb6e16c5bbd899f6019e",
+          "commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "content_hash": "1c90ccbc7f6ef63cf121608e025262203d0c822427f453eb82e7115174dba496",
+          "entity_id": "external_doc_google_deepmind_gemma_gemma_gm_nn_gemma4_vision_modules_py",
+          "observed_blob_sha": "94f4f05704f89c550a2ecb6e16c5bbd899f6019e",
+          "observed_commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "observed_tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d",
+          "output": "current/model-execution/google_deepmind_gemma/gemma__gm__nn__gemma4__vision___modules.py__94f4f05704f8__5249d3f75a80.md",
+          "sha": "94f4f05704f89c550a2ecb6e16c5bbd899f6019e",
+          "tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d"
+        },
+        "gemma/gm/nn/gemma4/vision/_vision_transformer_test.py": {
+          "blob_sha": "c0c126454cf8d70b690889f5dc022e283e4e1e67",
+          "commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "content_hash": "e4528c36de570b5f4deabb410d2c3afc395471865f9c6d13166d42be67739219",
+          "entity_id": "external_doc_google_deepmind_gemma_gemma_gm_nn_gemma4_vision_vision_transformer_test_py",
+          "observed_blob_sha": "c0c126454cf8d70b690889f5dc022e283e4e1e67",
+          "observed_commit_sha": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+          "observed_tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d",
+          "output": "current/model-execution/google_deepmind_gemma/gemma__gm__nn__gemma4__vision___vision_transformer_test.py__c0c126454cf8__5249d3f75a80.md",
+          "sha": "c0c126454cf8d70b690889f5dc022e283e4e1e67",
+          "tree_sha": "d8125761e8882e5c7732e327367c7eabb72b149d"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:55:55.389099+00:00"
+    },
+    "huggingface/pytorch-image-models": {
+      "documents": {
+        "README.md": {
+          "blob_sha": "6166f0118579471f938db931eccbb009323d70ba",
+          "commit_sha": "3832dfe21084ead36484f368c172be48c8987038",
+          "content_hash": "96db05fc6f3d52dc675eea255b4cb868826c7ea9c416644fd1024c80a057fc2f",
+          "entity_id": "external_doc_huggingface_pytorch_image_models_readme_md",
+          "observed_blob_sha": "6166f0118579471f938db931eccbb009323d70ba",
+          "observed_commit_sha": "3832dfe21084ead36484f368c172be48c8987038",
+          "observed_tree_sha": "e556787f8ef4e0a5841562b4c2506d9624a7943f",
+          "output": "current/vision-architectures/huggingface_pytorch_image_models/README.md__6166f0118579__3832dfe21084.md",
+          "sha": "6166f0118579471f938db931eccbb009323d70ba",
+          "tree_sha": "e556787f8ef4e0a5841562b4c2506d9624a7943f"
+        },
+        "timm/models/resnet.py": {
+          "blob_sha": "bc679baf48751cb330444563fc26020b066e8e70",
+          "commit_sha": "3832dfe21084ead36484f368c172be48c8987038",
+          "content_hash": "662284a697bc3e697bafea76cdfcb370547b9f3ce6aa461bac0925eebc8c6c87",
+          "entity_id": "external_doc_huggingface_pytorch_image_models_timm_models_resnet_py",
+          "observed_blob_sha": "bc679baf48751cb330444563fc26020b066e8e70",
+          "observed_commit_sha": "3832dfe21084ead36484f368c172be48c8987038",
+          "observed_tree_sha": "e556787f8ef4e0a5841562b4c2506d9624a7943f",
+          "output": "current/vision-architectures/huggingface_pytorch_image_models/timm__models__resnet.py__bc679baf4875__3832dfe21084.md",
+          "sha": "bc679baf48751cb330444563fc26020b066e8e70",
+          "tree_sha": "e556787f8ef4e0a5841562b4c2506d9624a7943f"
+        },
+        "timm/models/vision_transformer.py": {
+          "blob_sha": "7efa46524fe69b5b95182266bd4be7a388c97bbe",
+          "commit_sha": "3832dfe21084ead36484f368c172be48c8987038",
+          "content_hash": "b9fc5129fbff9fbb81c50a1a35e0a786807c6d4310d4fd9d1e8d8f7c58ca87d7",
+          "entity_id": "external_doc_huggingface_pytorch_image_models_timm_models_vision_transformer_py",
+          "observed_blob_sha": "7efa46524fe69b5b95182266bd4be7a388c97bbe",
+          "observed_commit_sha": "3832dfe21084ead36484f368c172be48c8987038",
+          "observed_tree_sha": "e556787f8ef4e0a5841562b4c2506d9624a7943f",
+          "output": "current/vision-architectures/huggingface_pytorch_image_models/timm__models__vision_transformer.py__7efa46524fe6__3832dfe21084.md",
+          "sha": "7efa46524fe69b5b95182266bd4be7a388c97bbe",
+          "tree_sha": "e556787f8ef4e0a5841562b4c2506d9624a7943f"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:56:11.929262+00:00"
+    },
+    "keras-team/keras": {
+      "documents": {
+        "README.md": {
+          "blob_sha": "da60850f49d6bac37ecf108b10c827894e95f49f",
+          "commit_sha": "95fa416b7f1ec67a3aa6127185be7148325c1351",
+          "content_hash": "214b961fd40a9edfb1df2e356069b8f7cffeba5e4451e28552dd828f1f9d62f3",
+          "entity_id": "external_doc_keras_team_keras_readme_md",
+          "observed_blob_sha": "da60850f49d6bac37ecf108b10c827894e95f49f",
+          "observed_commit_sha": "95fa416b7f1ec67a3aa6127185be7148325c1351",
+          "observed_tree_sha": "835319d9b643acb33d31e3064d5064c6d4e1f884",
+          "output": "current/sequence-networks/keras_team_keras/README.md__da60850f49d6__95fa416b7f1e.md",
+          "sha": "da60850f49d6bac37ecf108b10c827894e95f49f",
+          "tree_sha": "835319d9b643acb33d31e3064d5064c6d4e1f884"
+        },
+        "keras/src/layers/rnn/gru.py": {
+          "blob_sha": "c6392456b81de7d21f8a4c776e39dce7d361e9ab",
+          "commit_sha": "95fa416b7f1ec67a3aa6127185be7148325c1351",
+          "content_hash": "8bde25f5e9cbad9d03e143c332194631001bca11b8203057d73265ab8eaff115",
+          "entity_id": "external_doc_keras_team_keras_keras_src_layers_rnn_gru_py",
+          "observed_blob_sha": "c6392456b81de7d21f8a4c776e39dce7d361e9ab",
+          "observed_commit_sha": "95fa416b7f1ec67a3aa6127185be7148325c1351",
+          "observed_tree_sha": "835319d9b643acb33d31e3064d5064c6d4e1f884",
+          "output": "current/sequence-networks/keras_team_keras/keras__src__layers__rnn__gru.py__c6392456b81d__95fa416b7f1e.md",
+          "sha": "c6392456b81de7d21f8a4c776e39dce7d361e9ab",
+          "tree_sha": "835319d9b643acb33d31e3064d5064c6d4e1f884"
+        },
+        "keras/src/layers/rnn/gru_test.py": {
+          "blob_sha": "0441d30c924434c5553622269392e6874b615e6a",
+          "commit_sha": "95fa416b7f1ec67a3aa6127185be7148325c1351",
+          "content_hash": "55a760a8af7d6b1e87aeb21b00853399bb8156ffc38bdc5b3bbaa9ede7ffb574",
+          "entity_id": "external_doc_keras_team_keras_keras_src_layers_rnn_gru_test_py",
+          "observed_blob_sha": "0441d30c924434c5553622269392e6874b615e6a",
+          "observed_commit_sha": "95fa416b7f1ec67a3aa6127185be7148325c1351",
+          "observed_tree_sha": "835319d9b643acb33d31e3064d5064c6d4e1f884",
+          "output": "current/sequence-networks/keras_team_keras/keras__src__layers__rnn__gru_test.py__0441d30c9244__95fa416b7f1e.md",
+          "sha": "0441d30c924434c5553622269392e6874b615e6a",
+          "tree_sha": "835319d9b643acb33d31e3064d5064c6d4e1f884"
+        },
+        "keras/src/layers/rnn/lstm.py": {
+          "blob_sha": "7edcbd4c489d00ec03c8b9af3a71393b936f54e1",
+          "commit_sha": "95fa416b7f1ec67a3aa6127185be7148325c1351",
+          "content_hash": "bc53b01b9a6262832881c06077a516b5ec0d1357b59ea3b80955318853e72ae3",
+          "entity_id": "external_doc_keras_team_keras_keras_src_layers_rnn_lstm_py",
+          "observed_blob_sha": "7edcbd4c489d00ec03c8b9af3a71393b936f54e1",
+          "observed_commit_sha": "95fa416b7f1ec67a3aa6127185be7148325c1351",
+          "observed_tree_sha": "835319d9b643acb33d31e3064d5064c6d4e1f884",
+          "output": "current/sequence-networks/keras_team_keras/keras__src__layers__rnn__lstm.py__7edcbd4c489d__95fa416b7f1e.md",
+          "sha": "7edcbd4c489d00ec03c8b9af3a71393b936f54e1",
+          "tree_sha": "835319d9b643acb33d31e3064d5064c6d4e1f884"
+        },
+        "keras/src/layers/rnn/lstm_test.py": {
+          "blob_sha": "685607146d885ecd8519f38edace89729afaa914",
+          "commit_sha": "95fa416b7f1ec67a3aa6127185be7148325c1351",
+          "content_hash": "a649d56e933cd39d29ada99382294f03b6cf720ca60ce700ec308220a322f9c5",
+          "entity_id": "external_doc_keras_team_keras_keras_src_layers_rnn_lstm_test_py",
+          "observed_blob_sha": "685607146d885ecd8519f38edace89729afaa914",
+          "observed_commit_sha": "95fa416b7f1ec67a3aa6127185be7148325c1351",
+          "observed_tree_sha": "835319d9b643acb33d31e3064d5064c6d4e1f884",
+          "output": "current/sequence-networks/keras_team_keras/keras__src__layers__rnn__lstm_test.py__685607146d88__95fa416b7f1e.md",
+          "sha": "685607146d885ecd8519f38edace89729afaa914",
+          "tree_sha": "835319d9b643acb33d31e3064d5064c6d4e1f884"
+        },
+        "keras/src/layers/rnn/rnn.py": {
+          "blob_sha": "72463ae3c9b289086b5b426dfbbcd8c80fe891a5",
+          "commit_sha": "95fa416b7f1ec67a3aa6127185be7148325c1351",
+          "content_hash": "89f316f0789f7b9858bc2ea5a31dea5c3c0fd2c691d5c5b58c5ef00c51fc349b",
+          "entity_id": "external_doc_keras_team_keras_keras_src_layers_rnn_rnn_py",
+          "observed_blob_sha": "72463ae3c9b289086b5b426dfbbcd8c80fe891a5",
+          "observed_commit_sha": "95fa416b7f1ec67a3aa6127185be7148325c1351",
+          "observed_tree_sha": "835319d9b643acb33d31e3064d5064c6d4e1f884",
+          "output": "current/sequence-networks/keras_team_keras/keras__src__layers__rnn__rnn.py__72463ae3c9b2__95fa416b7f1e.md",
+          "sha": "72463ae3c9b289086b5b426dfbbcd8c80fe891a5",
+          "tree_sha": "835319d9b643acb33d31e3064d5064c6d4e1f884"
+        },
+        "keras/src/layers/rnn/rnn_test.py": {
+          "blob_sha": "35fa91c28322e26021a4f59379540330c4b283d0",
+          "commit_sha": "95fa416b7f1ec67a3aa6127185be7148325c1351",
+          "content_hash": "1d4a4ec364f957dece755b9103176c4dcd8a7991d937ba7e27e4f4869495f127",
+          "entity_id": "external_doc_keras_team_keras_keras_src_layers_rnn_rnn_test_py",
+          "observed_blob_sha": "35fa91c28322e26021a4f59379540330c4b283d0",
+          "observed_commit_sha": "95fa416b7f1ec67a3aa6127185be7148325c1351",
+          "observed_tree_sha": "835319d9b643acb33d31e3064d5064c6d4e1f884",
+          "output": "current/sequence-networks/keras_team_keras/keras__src__layers__rnn__rnn_test.py__35fa91c28322__95fa416b7f1e.md",
+          "sha": "35fa91c28322e26021a4f59379540330c4b283d0",
+          "tree_sha": "835319d9b643acb33d31e3064d5064c6d4e1f884"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:56:19.474984+00:00"
+    },
+    "mistralai/mistral-common": {
+      "documents": {
+        "README.md": {
+          "blob_sha": "7543af57ad57a25595f6f054f2b6b6620ec952bb",
+          "commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "content_hash": "6c981b1c3de984bcd7bfc1b91cb71b3f311f494735c1efa527924d950290c5e3",
+          "entity_id": "external_doc_mistralai_mistral_common_readme_md",
+          "observed_blob_sha": "7543af57ad57a25595f6f054f2b6b6620ec952bb",
+          "observed_commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "observed_tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778",
+          "output": "current/model-interface/mistralai_mistral_common/README.md__7543af57ad57__9db9a26128ca.md",
+          "sha": "7543af57ad57a25595f6f054f2b6b6620ec952bb",
+          "tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778"
+        },
+        "docs/examples/inference.md": {
+          "blob_sha": "fef25d14da5d3a71acfec42ac9e77681ad618f6d",
+          "commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "content_hash": "4949cba5b86afa270ac805be1d5528996e470db2255ff57fb1cca2d228678669",
+          "entity_id": "external_doc_mistralai_mistral_common_docs_examples_inference_md",
+          "observed_blob_sha": "fef25d14da5d3a71acfec42ac9e77681ad618f6d",
+          "observed_commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "observed_tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778",
+          "output": "current/model-interface/mistralai_mistral_common/docs__examples__inference.md__fef25d14da5d__9db9a26128ca.md",
+          "sha": "fef25d14da5d3a71acfec42ac9e77681ad618f6d",
+          "tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778"
+        },
+        "docs/usage/chat_templates.md": {
+          "blob_sha": "8fdb5c960c2f3e205bb09cdb3206f0a0b9cf351d",
+          "commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "content_hash": "43b8c8cbef68c1eb1655cf4096a6b6cca8dd9b18ffe75bb4fb874904ef9e75e0",
+          "entity_id": "external_doc_mistralai_mistral_common_docs_usage_chat_templates_md",
+          "observed_blob_sha": "8fdb5c960c2f3e205bb09cdb3206f0a0b9cf351d",
+          "observed_commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "observed_tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778",
+          "output": "current/model-interface/mistralai_mistral_common/docs__usage__chat_templates.md__8fdb5c960c2f__9db9a26128ca.md",
+          "sha": "8fdb5c960c2f3e205bb09cdb3206f0a0b9cf351d",
+          "tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778"
+        },
+        "docs/usage/experimental.md": {
+          "blob_sha": "d1581aae7f1d44345cab6332c8d207c4768e4018",
+          "commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "content_hash": "6cf08ae3011956fe45299d5b5acbabd4531644fde402f3b6060ad0ace08f7eba",
+          "entity_id": "external_doc_mistralai_mistral_common_docs_usage_experimental_md",
+          "observed_blob_sha": "d1581aae7f1d44345cab6332c8d207c4768e4018",
+          "observed_commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "observed_tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778",
+          "output": "current/model-interface/mistralai_mistral_common/docs__usage__experimental.md__d1581aae7f1d__9db9a26128ca.md",
+          "sha": "d1581aae7f1d44345cab6332c8d207c4768e4018",
+          "tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778"
+        },
+        "docs/usage/images.md": {
+          "blob_sha": "bd82c32538dffd4dba2a68701432978652289436",
+          "commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "content_hash": "457de127297d702fa3b4c68a56bbe71d6c3a3ee9514a6e498cc04fd620168168",
+          "entity_id": "external_doc_mistralai_mistral_common_docs_usage_images_md",
+          "observed_blob_sha": "bd82c32538dffd4dba2a68701432978652289436",
+          "observed_commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "observed_tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778",
+          "output": "current/model-interface/mistralai_mistral_common/docs__usage__images.md__bd82c32538df__9db9a26128ca.md",
+          "sha": "bd82c32538dffd4dba2a68701432978652289436",
+          "tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778"
+        },
+        "docs/usage/requests.md": {
+          "blob_sha": "729725f2635bd12c876d20211bb7a1d4d1bf2f70",
+          "commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "content_hash": "ef6a64ba71b9a37676bf92f4ecb6556bb1a7167de9630c043c35de4884bac70a",
+          "entity_id": "external_doc_mistralai_mistral_common_docs_usage_requests_md",
+          "observed_blob_sha": "729725f2635bd12c876d20211bb7a1d4d1bf2f70",
+          "observed_commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "observed_tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778",
+          "output": "current/model-interface/mistralai_mistral_common/docs__usage__requests.md__729725f2635b__9db9a26128ca.md",
+          "sha": "729725f2635bd12c876d20211bb7a1d4d1bf2f70",
+          "tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778"
+        },
+        "docs/usage/tokenizers.md": {
+          "blob_sha": "cbf355c39d27c471b0470abe0e1ff5f509e20874",
+          "commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "content_hash": "2db9c4704149a6d1b41273b9be848c57c5c1133d9b480254b8a496fab9c5dff0",
+          "entity_id": "external_doc_mistralai_mistral_common_docs_usage_tokenizers_md",
+          "observed_blob_sha": "cbf355c39d27c471b0470abe0e1ff5f509e20874",
+          "observed_commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "observed_tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778",
+          "output": "current/model-interface/mistralai_mistral_common/docs__usage__tokenizers.md__cbf355c39d27__9db9a26128ca.md",
+          "sha": "cbf355c39d27c471b0470abe0e1ff5f509e20874",
+          "tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778"
+        },
+        "docs/usage/tools.md": {
+          "blob_sha": "2b6baf125a06e8c2ba43df51b24a2c0f027fa195",
+          "commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "content_hash": "66de279a4fc46844f2cfafd10a930dc562e7a731bba7bc44f4d535a14ac3717b",
+          "entity_id": "external_doc_mistralai_mistral_common_docs_usage_tools_md",
+          "observed_blob_sha": "2b6baf125a06e8c2ba43df51b24a2c0f027fa195",
+          "observed_commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "observed_tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778",
+          "output": "current/model-interface/mistralai_mistral_common/docs__usage__tools.md__2b6baf125a06__9db9a26128ca.md",
+          "sha": "2b6baf125a06e8c2ba43df51b24a2c0f027fa195",
+          "tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778"
+        },
+        "src/mistral_common/protocol/instruct/chunk.py": {
+          "blob_sha": "1659ce42fbc0c6fcccef46bfe0a4b7f601ac1b36",
+          "commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "content_hash": "d4aeb1818c43b37c37fcd80f7d9ef3acca268cfb792740e04869ae8f69eb73fa",
+          "entity_id": "external_doc_mistralai_mistral_common_src_mistral_common_protocol_instruct_chunk_py",
+          "observed_blob_sha": "1659ce42fbc0c6fcccef46bfe0a4b7f601ac1b36",
+          "observed_commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "observed_tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778",
+          "output": "current/model-interface/mistralai_mistral_common/src__mistral_common__protocol__instruct__chunk.py__1659ce42fbc0__9db9a26128ca.md",
+          "sha": "1659ce42fbc0c6fcccef46bfe0a4b7f601ac1b36",
+          "tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778"
+        },
+        "tests/unit/protocol/instruct/test_chunk.py": {
+          "blob_sha": "ba09e3c46f567d76714f4cf3bf9093814bf05fad",
+          "commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "content_hash": "f8b8bf4a3577561dd338f3ee31cc7169eb4ee529569904a2a1e1ba88cdc35683",
+          "entity_id": "external_doc_mistralai_mistral_common_tests_unit_protocol_instruct_test_chunk_py",
+          "observed_blob_sha": "ba09e3c46f567d76714f4cf3bf9093814bf05fad",
+          "observed_commit_sha": "9db9a26128ca9956cede7d59a5d5d37ae4fea330",
+          "observed_tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778",
+          "output": "current/model-interface/mistralai_mistral_common/tests__unit__protocol__instruct__test_chunk.py__ba09e3c46f56__9db9a26128ca.md",
+          "sha": "ba09e3c46f567d76714f4cf3bf9093814bf05fad",
+          "tree_sha": "035f9fc5d65c3445a82b3a2e88396e8507b41778"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:56:00.067268+00:00"
+    },
+    "pyg-team/pytorch_geometric": {
+      "documents": {
+        "README.md": {
+          "blob_sha": "778c259846b778cf8ddb1e28cc0cbfc1cf9e972c",
+          "commit_sha": "45d0d08c62e787291af7cb2e107930795e44481f",
+          "content_hash": "f933b53f11893e2d848d61a90e56964298ba5f738401ac76a22eb8635ce16626",
+          "entity_id": "external_doc_pyg_team_pytorch_geometric_readme_md",
+          "observed_blob_sha": "778c259846b778cf8ddb1e28cc0cbfc1cf9e972c",
+          "observed_commit_sha": "45d0d08c62e787291af7cb2e107930795e44481f",
+          "observed_tree_sha": "b9088bad0afa31536bae4bf699dd466ab47a2f63",
+          "output": "current/graph-neural-networks/pyg_team_pytorch_geometric/README.md__778c259846b7__45d0d08c62e7.md",
+          "sha": "778c259846b778cf8ddb1e28cc0cbfc1cf9e972c",
+          "tree_sha": "b9088bad0afa31536bae4bf699dd466ab47a2f63"
+        },
+        "test/nn/conv/test_gat_conv.py": {
+          "blob_sha": "327557604094e3a8503208afa44ac8a14ae40c24",
+          "commit_sha": "45d0d08c62e787291af7cb2e107930795e44481f",
+          "content_hash": "ce6eb425809b0531f741bd9ee446f6cea34be7f2f2f49696ba02489e70b3d891",
+          "entity_id": "external_doc_pyg_team_pytorch_geometric_test_nn_conv_test_gat_conv_py",
+          "observed_blob_sha": "327557604094e3a8503208afa44ac8a14ae40c24",
+          "observed_commit_sha": "45d0d08c62e787291af7cb2e107930795e44481f",
+          "observed_tree_sha": "b9088bad0afa31536bae4bf699dd466ab47a2f63",
+          "output": "current/graph-neural-networks/pyg_team_pytorch_geometric/test__nn__conv__test_gat_conv.py__327557604094__45d0d08c62e7.md",
+          "sha": "327557604094e3a8503208afa44ac8a14ae40c24",
+          "tree_sha": "b9088bad0afa31536bae4bf699dd466ab47a2f63"
+        },
+        "test/nn/conv/test_gcn_conv.py": {
+          "blob_sha": "8529ae6a21d3a05d73665dec6f713a3dbe0c1def",
+          "commit_sha": "45d0d08c62e787291af7cb2e107930795e44481f",
+          "content_hash": "4388e6b6d2b88aeb64778998e377241151499518592715dcb9c57fb80e4dfc47",
+          "entity_id": "external_doc_pyg_team_pytorch_geometric_test_nn_conv_test_gcn_conv_py",
+          "observed_blob_sha": "8529ae6a21d3a05d73665dec6f713a3dbe0c1def",
+          "observed_commit_sha": "45d0d08c62e787291af7cb2e107930795e44481f",
+          "observed_tree_sha": "b9088bad0afa31536bae4bf699dd466ab47a2f63",
+          "output": "current/graph-neural-networks/pyg_team_pytorch_geometric/test__nn__conv__test_gcn_conv.py__8529ae6a21d3__45d0d08c62e7.md",
+          "sha": "8529ae6a21d3a05d73665dec6f713a3dbe0c1def",
+          "tree_sha": "b9088bad0afa31536bae4bf699dd466ab47a2f63"
+        },
+        "test/nn/conv/test_message_passing.py": {
+          "blob_sha": "c1c8d222b3d09102614ba1c4bf6c0f72d8a855b9",
+          "commit_sha": "45d0d08c62e787291af7cb2e107930795e44481f",
+          "content_hash": "88e37d464e859afb9087e993190cea3898236bdb03d49f25def707326930499c",
+          "entity_id": "external_doc_pyg_team_pytorch_geometric_test_nn_conv_test_message_passing_py",
+          "observed_blob_sha": "c1c8d222b3d09102614ba1c4bf6c0f72d8a855b9",
+          "observed_commit_sha": "45d0d08c62e787291af7cb2e107930795e44481f",
+          "observed_tree_sha": "b9088bad0afa31536bae4bf699dd466ab47a2f63",
+          "output": "current/graph-neural-networks/pyg_team_pytorch_geometric/test__nn__conv__test_message_passing.py__c1c8d222b3d0__45d0d08c62e7.md",
+          "sha": "c1c8d222b3d09102614ba1c4bf6c0f72d8a855b9",
+          "tree_sha": "b9088bad0afa31536bae4bf699dd466ab47a2f63"
+        },
+        "torch_geometric/nn/conv/gat_conv.py": {
+          "blob_sha": "29d47f598b358e2ddc319cf7db0abec33217936a",
+          "commit_sha": "45d0d08c62e787291af7cb2e107930795e44481f",
+          "content_hash": "73d3aa3a1968334dfabd5f7ee94602492f41f2574173f69214cfe41cb5ba58b9",
+          "entity_id": "external_doc_pyg_team_pytorch_geometric_torch_geometric_nn_conv_gat_conv_py",
+          "observed_blob_sha": "29d47f598b358e2ddc319cf7db0abec33217936a",
+          "observed_commit_sha": "45d0d08c62e787291af7cb2e107930795e44481f",
+          "observed_tree_sha": "b9088bad0afa31536bae4bf699dd466ab47a2f63",
+          "output": "current/graph-neural-networks/pyg_team_pytorch_geometric/torch_geometric__nn__conv__gat_conv.py__29d47f598b35__45d0d08c62e7.md",
+          "sha": "29d47f598b358e2ddc319cf7db0abec33217936a",
+          "tree_sha": "b9088bad0afa31536bae4bf699dd466ab47a2f63"
+        },
+        "torch_geometric/nn/conv/gcn_conv.py": {
+          "blob_sha": "daad18a2a58414bd88bf505501d8e5224336c931",
+          "commit_sha": "45d0d08c62e787291af7cb2e107930795e44481f",
+          "content_hash": "305dd662ec4bb881e1d035aa7c854d883a02d850e6b3a52fd64e5adb94b5e80d",
+          "entity_id": "external_doc_pyg_team_pytorch_geometric_torch_geometric_nn_conv_gcn_conv_py",
+          "observed_blob_sha": "daad18a2a58414bd88bf505501d8e5224336c931",
+          "observed_commit_sha": "45d0d08c62e787291af7cb2e107930795e44481f",
+          "observed_tree_sha": "b9088bad0afa31536bae4bf699dd466ab47a2f63",
+          "output": "current/graph-neural-networks/pyg_team_pytorch_geometric/torch_geometric__nn__conv__gcn_conv.py__daad18a2a584__45d0d08c62e7.md",
+          "sha": "daad18a2a58414bd88bf505501d8e5224336c931",
+          "tree_sha": "b9088bad0afa31536bae4bf699dd466ab47a2f63"
+        },
+        "torch_geometric/nn/conv/message_passing.py": {
+          "blob_sha": "ba68fbc07dbfed6e3acb41c57757815d89f67356",
+          "commit_sha": "45d0d08c62e787291af7cb2e107930795e44481f",
+          "content_hash": "35e1e8e689646cd6752f973eb82d3c186e6116a9070997fd2748665c1c01cdb5",
+          "entity_id": "external_doc_pyg_team_pytorch_geometric_torch_geometric_nn_conv_message_passing_py",
+          "observed_blob_sha": "ba68fbc07dbfed6e3acb41c57757815d89f67356",
+          "observed_commit_sha": "45d0d08c62e787291af7cb2e107930795e44481f",
+          "observed_tree_sha": "b9088bad0afa31536bae4bf699dd466ab47a2f63",
+          "output": "current/graph-neural-networks/pyg_team_pytorch_geometric/torch_geometric__nn__conv__message_passing.py__ba68fbc07dbf__45d0d08c62e7.md",
+          "sha": "ba68fbc07dbfed6e3acb41c57757815d89f67356",
+          "tree_sha": "b9088bad0afa31536bae4bf699dd466ab47a2f63"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:56:15.868674+00:00"
+    },
+    "speechbrain/speechbrain": {
+      "documents": {
+        "README.md": {
+          "blob_sha": "9b636e267c87ba9baa23483b05192cffe7e1a5da",
+          "commit_sha": "c672b6607d195b1fd2bf6e66c4b1eb281798bc02",
+          "content_hash": "559e574782ef1315a87585bd516f22df3387834a7fbb9fddc5fb608b34bfcb22",
+          "entity_id": "external_doc_speechbrain_speechbrain_readme_md",
+          "observed_blob_sha": "9b636e267c87ba9baa23483b05192cffe7e1a5da",
+          "observed_commit_sha": "c672b6607d195b1fd2bf6e66c4b1eb281798bc02",
+          "observed_tree_sha": "ff87bce97c41f00df15e8bdbc8ba849fcc8b4723",
+          "output": "current/adversarial-audio-models/speechbrain_speechbrain/README.md__9b636e267c87__c672b6607d19.md",
+          "sha": "9b636e267c87ba9baa23483b05192cffe7e1a5da",
+          "tree_sha": "ff87bce97c41f00df15e8bdbc8ba849fcc8b4723"
+        },
+        "recipes/LJSpeech/TTS/vocoder/hifigan/train.py": {
+          "blob_sha": "beef218473a5cab02e1f566e7dad5ce1acf8d2f7",
+          "commit_sha": "c672b6607d195b1fd2bf6e66c4b1eb281798bc02",
+          "content_hash": "0732d0c840c8dd28900c1a9f188c8741fda021bf2c427d0779c94cd04d4e502e",
+          "entity_id": "external_doc_speechbrain_speechbrain_recipes_ljspeech_tts_vocoder_hifigan_train_py",
+          "observed_blob_sha": "beef218473a5cab02e1f566e7dad5ce1acf8d2f7",
+          "observed_commit_sha": "c672b6607d195b1fd2bf6e66c4b1eb281798bc02",
+          "observed_tree_sha": "ff87bce97c41f00df15e8bdbc8ba849fcc8b4723",
+          "output": "current/adversarial-audio-models/speechbrain_speechbrain/recipes__LJSpeech__TTS__vocoder__hifigan__train.py__beef218473a5__c672b6607d19.md",
+          "sha": "beef218473a5cab02e1f566e7dad5ce1acf8d2f7",
+          "tree_sha": "ff87bce97c41f00df15e8bdbc8ba849fcc8b4723"
+        },
+        "speechbrain/lobes/models/HifiGAN.py": {
+          "blob_sha": "28aa49337dca8755fa8442a6faadc46ae3339b62",
+          "commit_sha": "c672b6607d195b1fd2bf6e66c4b1eb281798bc02",
+          "content_hash": "707683469d5c0dfb316b1dc57eeb0560c657eb45a56632de15853663eb4d5475",
+          "entity_id": "external_doc_speechbrain_speechbrain_speechbrain_lobes_models_hifigan_py",
+          "observed_blob_sha": "28aa49337dca8755fa8442a6faadc46ae3339b62",
+          "observed_commit_sha": "c672b6607d195b1fd2bf6e66c4b1eb281798bc02",
+          "observed_tree_sha": "ff87bce97c41f00df15e8bdbc8ba849fcc8b4723",
+          "output": "current/adversarial-audio-models/speechbrain_speechbrain/speechbrain__lobes__models__HifiGAN.py__28aa49337dca__c672b6607d19.md",
+          "sha": "28aa49337dca8755fa8442a6faadc46ae3339b62",
+          "tree_sha": "ff87bce97c41f00df15e8bdbc8ba849fcc8b4723"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:56:21.846056+00:00"
+    }
+  },
   "schema_version": 5
 }
