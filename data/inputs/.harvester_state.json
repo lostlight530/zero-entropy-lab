@@ -67,19 +67,19 @@
     "NVIDIA/TensorRT-LLM": {
       "documents": {
         "README.md": {
-          "blob_sha": "85ec9e829bc1343cb929ba52655259cdea842fbd",
-          "commit_sha": "bbd787ac5880ea1ecb166767af97719dfaa38a96",
+          "blob_sha": "58775668e78c9c8cd6452e660a3799fb9e23bf43",
+          "commit_sha": "b62e6f16553a7127a7029eaafa5a3b9ec1d0d4a8",
           "content_hash": "06fa30254c26f79c6a6b890f54efc6bde7d5e492f29a4aa6b89adb238fd94101",
           "entity_id": "external_doc_nvidia_tensorrt_llm_readme_md",
-          "observed_blob_sha": "85ec9e829bc1343cb929ba52655259cdea842fbd",
-          "observed_commit_sha": "bbd787ac5880ea1ecb166767af97719dfaa38a96",
-          "observed_tree_sha": "efd1d22a124e434bcc954eda9f912cb7b748a7d4",
-          "output": "current/serving-inference/nvidia_tensorrt_llm/README.md__85ec9e829bc1__bbd787ac5880.md",
-          "sha": "85ec9e829bc1343cb929ba52655259cdea842fbd",
-          "tree_sha": "efd1d22a124e434bcc954eda9f912cb7b748a7d4"
+          "observed_blob_sha": "58775668e78c9c8cd6452e660a3799fb9e23bf43",
+          "observed_commit_sha": "b62e6f16553a7127a7029eaafa5a3b9ec1d0d4a8",
+          "observed_tree_sha": "e24c9240004bfc70795869fc93b824bc6c344cd4",
+          "output": "current/serving-inference/nvidia_tensorrt_llm/README.md__58775668e78c__b62e6f16553a.md",
+          "sha": "58775668e78c9c8cd6452e660a3799fb9e23bf43",
+          "tree_sha": "e24c9240004bfc70795869fc93b824bc6c344cd4"
         }
       },
-      "last_checked_at": "2026-12-19T00:58:04.775706+00:00"
+      "last_checked_at": "2026-12-28T01:47:38.378893+00:00"
     },
     "OpenHands/software-agent-sdk": {
       "documents": {
@@ -594,19 +594,19 @@
     "huggingface/smolagents": {
       "documents": {
         "README.md": {
-          "blob_sha": "df7423d38a4a914ade56abe0bbd0bb17afff2ce7",
-          "commit_sha": "0d5bf340c2799e5c8954d69b5760b9126f2041ff",
+          "blob_sha": "1c6efdf89a60b23d8d8b78f2829c5b6f2eb8aa84",
+          "commit_sha": "e31bf18292d54d7708759a6b026f88f7cf06b6cc",
           "content_hash": "97ccb67c4573e1db50af8151db49edc1e73c6d4189de59ddf86eeabeb7c8dcea",
           "entity_id": "doc_huggingface_smolagents_readme_md_7c8af38d981a",
-          "observed_blob_sha": "df7423d38a4a914ade56abe0bbd0bb17afff2ce7",
-          "observed_commit_sha": "0d5bf340c2799e5c8954d69b5760b9126f2041ff",
-          "observed_tree_sha": "28e511280dc3817315099a6514aa0e370cdea915",
-          "output": "current/memory-context-sandbox/huggingface_smolagents/README.md__df7423d38a4a__0d5bf340c279.md",
-          "sha": "df7423d38a4a914ade56abe0bbd0bb17afff2ce7",
-          "tree_sha": "28e511280dc3817315099a6514aa0e370cdea915"
+          "observed_blob_sha": "1c6efdf89a60b23d8d8b78f2829c5b6f2eb8aa84",
+          "observed_commit_sha": "e31bf18292d54d7708759a6b026f88f7cf06b6cc",
+          "observed_tree_sha": "57c1c585c328be1e512eb0fe78128d6be6d5002b",
+          "output": "current/memory-context-sandbox/huggingface_smolagents/README.md__1c6efdf89a60__e31bf18292d5.md",
+          "sha": "1c6efdf89a60b23d8d8b78f2829c5b6f2eb8aa84",
+          "tree_sha": "57c1c585c328be1e512eb0fe78128d6be6d5002b"
         }
       },
-      "last_checked_at": "2026-12-15T15:51:06.462802+00:00"
+      "last_checked_at": "2026-12-28T01:47:44.199089+00:00"
     },
     "huggingface/transformers": {
       "documents": {
@@ -2922,16 +2922,16 @@
     "stanfordnlp/dspy": {
       "documents": {
         "CHANGELOG.md": {
-          "blob_sha": "2d2e80a456e10ebd07b5bb223f5382104ae79044",
-          "commit_sha": "d6efe94560c759487afc4c7f746f3cd9ad74e128",
-          "content_hash": "0e3ff0f61698ab35f0e803a99dae21bfbd4a92fcb1cd4129b419fa674dd924e1",
+          "blob_sha": "cfc9ee92b293c840b4684ba0ef6b3903ea78836f",
+          "commit_sha": "a2b11f7e0ba3a27d6ee8b63539a3756daa97a3a1",
+          "content_hash": "a04a353291211a61893ca12ed57a6017c48d573b2f94c365ed3eabb23091d861",
           "entity_id": "external_doc_stanfordnlp_dspy_changelog_md",
-          "observed_blob_sha": "2d2e80a456e10ebd07b5bb223f5382104ae79044",
-          "observed_commit_sha": "d6efe94560c759487afc4c7f746f3cd9ad74e128",
-          "observed_tree_sha": "48462b9eb6c4cfff1fab72b56c1c9577eafa5057",
-          "output": "current/memory-context-sandbox/stanfordnlp_dspy/CHANGELOG.md__2d2e80a456e1__d6efe94560c7.md",
-          "sha": "2d2e80a456e10ebd07b5bb223f5382104ae79044",
-          "tree_sha": "48462b9eb6c4cfff1fab72b56c1c9577eafa5057"
+          "observed_blob_sha": "cfc9ee92b293c840b4684ba0ef6b3903ea78836f",
+          "observed_commit_sha": "a2b11f7e0ba3a27d6ee8b63539a3756daa97a3a1",
+          "observed_tree_sha": "5468cd671b80571e62835dadbfb9b125f988880a",
+          "output": "current/memory-context-sandbox/stanfordnlp_dspy/CHANGELOG.md__cfc9ee92b293__a2b11f7e0ba3.md",
+          "sha": "cfc9ee92b293c840b4684ba0ef6b3903ea78836f",
+          "tree_sha": "5468cd671b80571e62835dadbfb9b125f988880a"
         },
         "README.md": {
           "blob_sha": "f92d3311e085fed87af6c724b2d43e2076b57cc6",
@@ -2946,7 +2946,7 @@
           "tree_sha": "f2aaa4579dd491ded4f6d01d34c90063d417779d"
         }
       },
-      "last_checked_at": "2026-12-27T01:05:27.978361+00:00"
+      "last_checked_at": "2026-12-28T01:47:45.582161+00:00"
     },
     "stepfun-ai/StepDeepResearch": {
       "documents": {
