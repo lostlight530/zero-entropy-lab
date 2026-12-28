@@ -23,6 +23,9 @@
       ],
       "ignore_patterns": [],
       "layer": "model-execution",
+      "notice_custody": {
+        "LICENSE": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+      },
       "primary_owner": "zero",
       "promotion_approved": true,
       "region": "global",
@@ -46,6 +49,9 @@
       ],
       "ignore_patterns": [],
       "layer": "model-interface",
+      "notice_custody": {
+        "LICENSE": "4adcee9c2e8b32a8bba89210ecf9bede1bf993ba"
+      },
       "primary_owner": "zero",
       "promotion_approved": true,
       "region": "global",
@@ -71,10 +77,121 @@
       ],
       "ignore_patterns": [],
       "layer": "model-execution",
+      "notice_custody": {
+        "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      },
       "primary_owner": "zero",
       "promotion_approved": true,
       "region": "china",
       "repo": "deepseek-ai/DeepInfer",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "libreyolo/models/yolo9/loss.py",
+        "libreyolo/models/yolo9/model.py",
+        "libreyolo/models/yolo9/nn.py",
+        "libreyolo/models/yolo9/trainer.py",
+        "tests/unit/test_yolo9_training_stability.py"
+      ],
+      "ignore_patterns": [],
+      "layer": "object-detection",
+      "notice_custody": {
+        "LICENSE": "5a650e51d50eac7b66df6149b50c9ef2b5cabe45",
+        "NOTICE": "7e5da146d364150369f78ad857bf4f06cc55b8cc",
+        "THIRD_PARTY_NOTICES.txt": "7abc8bc598a6fd52edef19ea7c4d1580265a35cf"
+      },
+      "primary_owner": "zero",
+      "promotion_approved": true,
+      "region": "global",
+      "repo": "LibreYOLO/libreyolo",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "timm/models/resnet.py",
+        "timm/models/vision_transformer.py"
+      ],
+      "ignore_patterns": [],
+      "layer": "vision-architectures",
+      "notice_custody": {
+        "LICENSE": "4336819097f8777b9ca64ebe49bc0bc77ae3c5f5"
+      },
+      "primary_owner": "zero",
+      "promotion_approved": true,
+      "region": "global",
+      "repo": "huggingface/pytorch-image-models",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "test/nn/conv/test_gat_conv.py",
+        "test/nn/conv/test_gcn_conv.py",
+        "test/nn/conv/test_message_passing.py",
+        "torch_geometric/nn/conv/gat_conv.py",
+        "torch_geometric/nn/conv/gcn_conv.py",
+        "torch_geometric/nn/conv/message_passing.py"
+      ],
+      "ignore_patterns": [],
+      "layer": "graph-neural-networks",
+      "notice_custody": {
+        "LICENSE": "1f622cff1ea1df457a7a99aff1e2b875e112604d"
+      },
+      "primary_owner": "zero",
+      "promotion_approved": true,
+      "region": "global",
+      "repo": "pyg-team/pytorch_geometric",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "keras/src/layers/rnn/gru.py",
+        "keras/src/layers/rnn/gru_test.py",
+        "keras/src/layers/rnn/lstm.py",
+        "keras/src/layers/rnn/lstm_test.py",
+        "keras/src/layers/rnn/rnn.py",
+        "keras/src/layers/rnn/rnn_test.py"
+      ],
+      "ignore_patterns": [],
+      "layer": "sequence-networks",
+      "notice_custody": {
+        "LICENSE": "f49a4e16e68b128803cc2dcea614603632b04eac"
+      },
+      "primary_owner": "zero",
+      "promotion_approved": true,
+      "region": "global",
+      "repo": "keras-team/keras",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "recipes/LJSpeech/TTS/vocoder/hifigan/train.py",
+        "speechbrain/lobes/models/HifiGAN.py"
+      ],
+      "ignore_patterns": [],
+      "layer": "adversarial-audio-models",
+      "notice_custody": {
+        "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      },
+      "primary_owner": "zero",
+      "promotion_approved": true,
+      "region": "global",
+      "repo": "speechbrain/speechbrain",
       "status": "core",
       "trust_level": "reviewed"
     }
