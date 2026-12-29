@@ -35,6 +35,30 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 - 当前 Special inventory: 30 (original 9 + 21 retrospective mappings verified 2026-11-27; no new controlled experiment or independent window)
 - 2026 H2 elapsed event-month Special inventory: July 7 / August 7 / September 7 / October 5 / November 4. December NOT_DUE; no future events populated.
 
+
+### Special corpus evidence map / 特殊专题证据谱系（2026-12-30）
+
+A fixed-tree read of the [30 historical Special records](https://github.com/lostlight530/zero-entropy-lab/tree/22e41898ec45df170091f2453a3375d1bbd05804/ballast/special) confirms 21 documents explicitly identify November 27 as the actual verification date, 3 explicitly identify September 20, and 6 do not expose that field in the same structured form. The July 25 event document separately says it was added July 26; a document date, supplement date and execution date cannot be substituted for each other. This is document coverage, not independent controlled trial coverage.
+
+下表按主要的结算证据问题建立阅读入口，一个记录只计入一组，便于逐项返回原文中的 Authority and identity map、事实边界、来源与未验证事项
+
+| Primary proof question | Preserved Special records | Guard against this invalid conclusion |
+| --- | --- | --- |
+| Task/attempt admission and session continuity | [07-25 wide outage](special/2026-07-25-openai-wide-service-events.md), [07-27 multi-incident](special/2026-07-27-openai-multi-incident-recovery-boundaries.md), [07-31 enterprise conversations](special/2026-07-31-openai-enterprise-conversation-settlement.md), [08-04 conversation persistence](special/2026-08-04-openai-conversation-persistence.md), [09-14 managed sessions](special/2026-09-14-openai-agents-managed-session-recovery.md), [11-12 new runs](special/2026-11-12-openai-workspace-agent-run-start.md) | Aggregate recovery or admission of a new run proves all earlier tasks completed |
+| Current authority and execution boundary | [07-21 containment](special/2026-07-21-openai-hugging-face-authority-containment.md), [07-29 developer-site access](special/2026-07-29-openai-developer-site-access-anomaly.md), [08-13 agent control](special/2026-08-13-frontier-agent-control-boundaries.md), [08-21 EVE sandbox](special/2026-08-21-deepmind-eve-sandbox-boundary.md), [08-23 zero trust](special/2026-08-23-zero-trust-agent-execution-boundaries.md), [08-28 AI automation](special/2026-08-28-xai-always-on-agent-completion-boundaries.md), [11-19 session renewal](special/2026-11-19-github-session-renewal.md) | Access, a product claim, activity, sandbox success or renewal in one context authorizes the same operation in another |
+| Failure domain, retry and ownership | [07-14 VMware](special/2026-07-14-gcp-vmware-failover.md), [08-20 control/data plane](special/2026-08-20-gcp-west-control-data-plane.md), [09-01 network isolation](special/2026-09-01-gcp-central-network-isolation.md), [09-29 shared network](special/2026-09-29-openai-shared-network-rollout.md), [10-08 write recurrence](special/2026-10-08-gcs-write-recurrence.md), [10-19 staged recovery](special/2026-10-19-gcp-london-staged-recovery.md), [10-30 retry storm](special/2026-10-30-github-retry-storm-queue-drain.md) | One successful probe or aggregate recovery cancels every retry obligation, stale owner or unresolved effect |
+| Exact set and historical reconciliation | [07-23 query latency](special/2026-07-23-secops-query-latency.md), [08-28 stale rule identity](special/2026-08-28-secops-rule-editor-stale-identity.md), [09-13 processing backlog](special/2026-09-13-google-secops-processing-backlog.md), [09-15 export backfill](special/2026-09-15-google-secops-export-backfill.md), [09-24 case linkage](special/2026-09-24-secops-case-linkage-sync.md), [10-14 ingestion retry](special/2026-10-14-google-secops-ingestion-retry.md) | Returned count, healthy current ingestion or successful search proves all exact historical members and relationships were restored |
+| Durable economic and software-object effects | [09-18 charges/refunds](special/2026-09-18-openai-agent-api-overbilling-refunds.md), [10-10 cost backlog](special/2026-10-10-openai-compliance-costs-backlog.md), [11-16 merge timeout](special/2026-11-16-github-pr-merge-timeouts.md), [11-25 LFS object](special/2026-11-25-github-lfs-retry-object.md) | Transport retry, service recovery or attempted remediation proves exact prior effect, settlement, receipt and current postcondition |
+
+These groups contain 6 + 7 + 7 + 6 + 4 = 30 document units. They are a reading classification, not newly assigned CASE IDs or an effect-frequency denominator. Cross-group mechanisms can coexist in one incident, and no new causal relationship is claimed.
+
+这些历史案例提供待检验的控制问题而不是供应商内部实现结论；未来受控实验若要提升结论等级，仍须单独证明 effect identity、authority、freshness、retention、current completion 与验证者独立性
+
+For example, the September 15 backfill record distinguishes new healthy ingestion from the earlier missing set; the November 16 merge record identifies PR, merge SHA and exact-head Actions as separate settlement authorities; the November 19 session-renewal record explicitly does not establish per-object authorization or effect receipts. These are complementary gaps, not three independent reproductions of a shared hypothesis. See [Cases](CASES.md) for existing controlled mechanisms and [Notes](NOTES.md) for already established long-term findings.
+
+This review read archived documents only: no external incident was re-collected, no experiment rerun, no CASE support or finding promoted, and no periodic record or original Special changed.
+
+
 ### 方法与研究资料 / Research references
 
 - 当前方法: [METHOD.md](METHOD.md)
