@@ -225,3 +225,7 @@ Reason: 保证 Agent 在发生幻觉或故障时不会对宿主系统造成实�
 - 确认写入的文件仅限 aegis-cortex/2026-07-A5-drift-reflect.md。
 - 确认本记录明确指出了将外部理论风险 (多 Agent 失效) 冒充本地紧急问题的错误，并做出了纠正。
 - 确认遵循了缺失容忍协议，并未掩盖或编造 06-11, 28-30 的运行数据，以及 W30 的运行数据。
+
+## Historical custody note — 2026-12-29
+
+The [July archive manifest](../historical-audits/04-evidence-and-closure-ledgers/2026-07-31--july--archive-manifest.md) records exact-object restoration of 18 dated A1/A2 files (July 6–11 and 28–30) and W30 A4 from pre-deletion Git history. Current path presence does not establish that these inputs were available to this historical execution; the original gap, coverage, degradation and evidence limitations above remain at their recorded cutoff. No retrospective execution or scientific acceptance is inferred
