@@ -150,3 +150,7 @@ BOUNDARY_CHECK
 确认未越界：YES
 确认未实施宿主修改：YES
 确认未直接升级长期纪律：YES
+
+## Historical custody note — 2026-12-29
+
+The [July archive manifest](../historical-audits/04-evidence-and-closure-ledgers/2026-07-31--july--archive-manifest.md) records exact-object restoration of 18 dated A1/A2 files (July 6–11 and 28–30) and W30 A4 from pre-deletion Git history. Current path presence does not establish that these inputs were available to this historical execution; the original gap, coverage, degradation and evidence limitations above remain at their recorded cutoff. No retrospective execution or scientific acceptance is inferred
