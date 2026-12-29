@@ -14,19 +14,17 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 `AGI-scale action integrity` 是下一阶段研究尺度, 不是 AGI capability claim. 它表示未来长期自主 Agent 会跨越更长时间, 更多工具, 更多 authority domain 与更多 delegated action, 因而需要比普通 retry 更严格的 execution proof.
 
-## Current structural view — 2026-12-29 AS_OF
+## Current structural view — 2026-12-30 AS_OF
 
-- [Latest Daily](records/2026-12-29.md) — 无更新可能是无效输入而非已取得历史回执
-- 29 dated December artifacts: 25 original Dec01–25 Daily deliveries, two Dec26/27 reconstructions, two actual Dec28/29 SUBSTITUTE records; original Dec26 and Dec27 execution UNKNOWN
-- Four bounded SQLite controls; independent replication NOT_EXECUTED, month OPEN
-
-- [12/27 历史重建](records/2026-12-27.md) — 原执行 UNKNOWN，实际 12/28 有界复核，不新增原始执行窗口
+- [Latest Daily](records/2026-12-30.md) — SQL RETURNING 回执与提交后状态分离
+- 30 dated December artifacts: 25 original Dec01–25, two Dec26/27 reconstructions, three actual Dec28–30 SUBSTITUTE records; original Dec26/27 execution UNKNOWN
+- Two bounded SQLite controls, no independent replication, December OPEN
 
 ## 当前入口
 
 ### 日报与月度 / Daily and monthly
 
-- 最新 Daily: [2026-12-29｜无更新可能是无效输入而非已取得历史回执](records/2026-12-29.md)
+- 最新 Daily: [2026-12-30｜SQL RETURNING 回执与提交后状态分离](records/2026-12-30.md)
 - 当前月度事实源: [2026-12｜月度索引](records/2026-12.md)
 - 上一月事实源: [2026-11](records/2026-11.md)
 
@@ -53,6 +51,20 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 - 前期 handoff 证据绑定修正: [2026-11-05 case-to-trace](corrections/2026-11-05-handoff-case-trace-binding-postmerge.md)
 - 前期合并后修正对账: [2026-10-30 PR #754 post-merge reconciliation](corrections/2026-10-30-pubsub-merge-reconciliation.md)
 - 2026-09-26 至 2026-10-01 已形成新的 6 日 derived audit, 其中 2026-09-26 为 RECONSTRUCTION / NOT_RUN / UNVERIFIED. 该 audit 仅做派生审计, 新增实验数量 0, 新增长期结论数量 0, 不重复创建重叠 audit
+
+<details>
+<summary>2026-12-29 retained snapshot</summary>
+
+### Prior structural view — 2026-12-29 AS_OF
+
+- [Latest Daily](records/2026-12-29.md) — 无更新可能是无效输入而非已取得历史回执
+- 29 dated December artifacts: 25 original Dec01–25 Daily deliveries, two Dec26/27 reconstructions, two actual Dec28/29 SUBSTITUTE records; original Dec26 and Dec27 execution UNKNOWN
+- Four bounded SQLite controls; independent replication NOT_EXECUTED, month OPEN
+
+- [12/27 历史重建](records/2026-12-27.md) — 原执行 UNKNOWN，实际 12/28 有界复核，不新增原始执行窗口
+
+
+</details>
 
 ## 每日研究生产
 
