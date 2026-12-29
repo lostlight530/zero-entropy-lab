@@ -15,3 +15,21 @@
 - 规范文档说明项目意图与约束，不自动证明代码已实现相应行为
 - 有日期的研究记录保留原始观察时间，不应被当作当前运行状态
 - 运行结论必须对应具体提交、命令、环境和实际执行证据
+
+## Current implementation boundary / 当前实现对照（2026-12-30）
+
+The constitution is the project's philosophical and engineering constraint record, not a machine-generated inventory of every current component. The following crosswalk is grounded in the [fixed repository revision](https://github.com/lostlight530/zero-entropy-lab/tree/22e41898ec45df170091f2453a3375d1bbd05804) and leaves that original text unchanged.
+
+| Constitution concept | Native source and verification entry | Bounded interpretation |
+| --- | --- | --- |
+| Zero-dependency kernel and SQLite memory | [Cortex](../src/kernel/memory/cortex.py), [ledger-write regression](../tests/test_ledger_write_contract.py) | Standard-library implementation with an append-path integrity boundary; malformed trailing ledger evidence is preserved and append fails, rather than silently declaring success |
+| Nexus HTTP and protocol experiments | [Nexus](../src/kernel/protocol/nexus.py), [MCP protocol tests](../tests/test_mcp_zero.py), [transition declaration](../src/kernel/protocol/transition_contract.py) | The local HTTP surface and declared transition shape have explicit implementation contracts; local discovery/invocation tests do not establish a public production deployment or universal MCP conformance |
+| Source-state and historical custody | [Harvester](../src/kernel/sensory/harvester.py), [phase 01 archive](../AGI/observation-history/phase-01/README.md), [archive custody tests](../tests/test_nexus_archive_custody.py) | Active source validation and preservation of historical bytes are separate responsibilities; current phase-01 custody does not authorize reuse of its sources in active harvesting |
+| Deterministic lifecycle settlement | [Lifecycle guard](../src/kernel/orchestration/lifecycle_guard.py), [lifecycle tests](../tests/test_lifecycle_guard.py) | Nominal cycle identity, semantic delta versus derived hash-chain change and world-line no-apply are different from proof of successful downstream application |
+
+- “Zero entropy” is a design metaphor; the system may still encounter uncertain external state, ambiguous evidence or changes outside its atomic boundary
+- Current `data/` owns live inputs, knowledge and memory surfaces, while the sealed AGI observation archive owns a fixed historical representation; duplicate-looking historical and current path names must not be treated as one source
+- Human-facing Markdown and machine-readable ledger records have different purposes, and current owning implementation determines their executable acceptance conditions
+- 本对照仅确认现行源码与回归测试所表达的可检验边界，不把代码存在、测试文本命中或历史叙事写成本轮生产运行结果
+
+The historical constitution's directory and formatting language remains in its original context. Consult [Ballast method](../ballast/METHOD.md) for action-integrity study boundaries, not as evidence that all of its abstract mechanisms have been implemented in the kernel.
