@@ -15,3 +15,30 @@
 - 规范文档说明项目意图与约束，不自动证明代码已实现相应行为
 - 有日期的研究记录保留原始观察时间，不应被当作当前运行状态
 - 运行结论必须对应具体提交、命令、环境和实际执行证据
+
+## Current implementation boundary / 当前实现对照（2026-12-30）
+
+The constitution is the project's philosophical and engineering constraint record, not a machine-generated inventory of every current component. The following crosswalk is grounded in the [fixed repository revision](https://github.com/lostlight530/zero-entropy-lab/tree/22e41898ec45df170091f2453a3375d1bbd05804) and leaves that original text unchanged.
+
+| Constitution concept | Native source and verification entry | Bounded interpretation |
+| --- | --- | --- |
+| Zero-dependency kernel and SQLite memory | [Cortex](../src/kernel/memory/cortex.py), [ledger-write regression](../tests/test_ledger_write_contract.py) | The Cortex file imports Python standard-library modules and local helpers; the named ledger regression specifies a malformed trailing line, expects `ValueError`, and asserts original temporary-file bytes remain unchanged; not proof of all ledger writes or a production failure |
+| Nexus HTTP and protocol experiments | [Nexus](../src/kernel/protocol/nexus.py), [MCP protocol tests](../tests/test_mcp_zero.py), [transition declaration](../src/kernel/protocol/transition_contract.py) | The named HTTP/MCP tests specify loopback defaults, authorization and local tool discovery/invocation. `TransitionDeclaration` separately validates and serializes declared fields and fingerprints them without performing the action; neither proves public deployment or universal MCP conformance |
+| Source-state and historical custody | [Harvester](../src/kernel/sensory/harvester.py), [phase 01 archive](../AGI/observation-history/phase-01/README.md), [archive custody tests](../tests/test_nexus_archive_custody.py) | The archive test checks archived-path manifest entries against exact Git bytes and distinguishes `native_retained`; the separate pending-phase fixture requires no harvest and rejects stale source state, not a claim about every future configuration |
+| Deterministic lifecycle settlement | [Lifecycle guard](../src/kernel/orchestration/lifecycle_guard.py), [lifecycle tests](../tests/test_lifecycle_guard.py) | The named tests specify nominal slot, semantic versus derived hash-chain delta, world-line no-apply and rejected evidence versus runtime failure; interpreting a receipt is not evidence of successful downstream application |
+
+- “Zero entropy” is a design metaphor; the system may still encounter uncertain external state, ambiguous evidence or changes outside its atomic boundary
+- Current `data/` owns live inputs, knowledge and memory surfaces, while the sealed AGI observation archive owns a fixed historical representation; duplicate-looking historical and current path names must not be treated as one source
+- Human-facing Markdown and machine-readable ledger records have different purposes, and current owning implementation determines their executable acceptance conditions
+- 本次只读源码与测试定义，没有重新执行这些测试，不把代码存在、测试定义或历史叙事写成本轮生产运行结果
+
+The historical constitution's directory and formatting language remains in its original context. Consult [Ballast method](../ballast/METHOD.md) for action-integrity study boundaries, not as evidence that all of its abstract mechanisms have been implemented in the kernel.
+
+## Native ledger restoration and cleanup / 原生账本恢复与清理
+
+| Entry point | Implemented boundary and existing regression |
+| --- | --- |
+| `rebuild_active_ledger` | Reads the canonical top-level entity and relation JSONL files, fully validates and stages records before restoring bounded batches; relation endpoints must exist in the active ledger, not merely the existing database. It reports parsed rows separately from inserted entities and relations, with existing or duplicate rows combined in `existing_or_duplicate`; it does not clear the existing database or promise a single atomic transaction for every restore. See [Nexus](../src/kernel/protocol/nexus.py) and [runtime hygiene tests](../tests/test_runtime_hygiene.py) |
+| `cleanup_kernel_intermediates` | Cleans only Python tooling caches and bytecode within `src/kernel/` and `tests/`, excluding symlink directories and symlink bytecode targets; it preserves SQLite files and does not traverse data, independent research or historical archives. See [cleanup tests](../tests/test_kernel_cache_cleanup.py) |
+
+中文：恢复先完整校验活动实体与关系账本，再分批恢复至现有索引，不等于删除索引重建，也不以解析条数替代实际插入条数；清理只针对内核与测试目录中可再生的 Python 缓存和字节码，保留 SQLite 与历史证据
