@@ -14,23 +14,23 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 `AGI-scale action integrity` 是下一阶段研究尺度, 不是 AGI capability claim. 它表示未来长期自主 Agent 会跨越更长时间, 更多工具, 更多 authority domain 与更多 delegated action, 因而需要比普通 retry 更严格的 execution proof.
 
-## Current structural view — 2026-12-30 AS_OF
+## Current structural view — 2026-12-31 AS_OF
 
-- [Latest Daily](records/2026-12-30.md) — SQL RETURNING 回执与提交后状态分离
-- 30 dated December artifacts: 25 original Dec01–25, two Dec26/27 reconstructions, three actual Dec28–30 SUBSTITUTE records; original Dec26/27 execution UNKNOWN
+- [Latest Daily](records/2026-12-31.md) — 直接受影响行与触发器效果集合分离
+- 31 dated December artifacts: 25 original Dec01–25, two Dec26/27 reconstructions, four actual Dec28–31 SUBSTITUTE records; original Dec26/27 execution UNKNOWN
 - Two bounded SQLite controls, no independent replication, December OPEN
 
 ## 当前入口
 
 ### 日报与月度 / Daily and monthly
 
-- 最新 Daily: [2026-12-30｜SQL RETURNING 回执与提交后状态分离](records/2026-12-30.md)
+- 最新 Daily: [2026-12-31｜直接受影响行与触发器效果集合分离](records/2026-12-31.md)
 - 当前月度事实源: [2026-12｜月度索引](records/2026-12.md)
 - 上一月事实源: [2026-11](records/2026-11.md)
 
 ### 周期审查与专题 / Cycle reviews and special topics
 
-- 最新派生周期审查: [12/19–12/24](audits/2026-12-19--2026-12-24.md)，[12/13–12/18](audits/2026-12-13--2026-12-18.md)，[12/07–12/12](audits/2026-12-07--2026-12-12.md)，不增加执行或研究计数；[W49 基线](audits/2026-11-30--2026-12-06.md)保留
+- 最新派生周期审查: [12/25–12/30](audits/2026-12-25--2026-12-30.md)，[12/19–12/24](audits/2026-12-19--2026-12-24.md)，[12/13–12/18](audits/2026-12-13--2026-12-18.md)，[12/07–12/12](audits/2026-12-07--2026-12-12.md)，不增加执行或研究计数；[W49 基线](audits/2026-11-30--2026-12-06.md)保留
 - 最新特殊专题: [2026-11-25 Git LFS 对象上传重试与 digest 验证](special/2026-11-25-github-lfs-retry-object.md)
 - 当前 Special inventory: 30 (original 9 + 21 retrospective mappings verified 2026-11-27; no new controlled experiment or independent window)
 - 2026 H2 elapsed event-month Special inventory: July 7 / August 7 / September 7 / October 5 / November 4. December NOT_DUE; no future events populated.
@@ -67,6 +67,17 @@ These are recorded document boundaries, not new provider observations or an arti
 - 前期 handoff 证据绑定修正: [2026-11-05 case-to-trace](corrections/2026-11-05-handoff-case-trace-binding-postmerge.md)
 - 前期合并后修正对账: [2026-10-30 PR #754 post-merge reconciliation](corrections/2026-10-30-pubsub-merge-reconciliation.md)
 - 2026-09-26 至 2026-10-01 已形成新的 6 日 derived audit, 其中 2026-09-26 为 RECONSTRUCTION / NOT_RUN / UNVERIFIED. 该 audit 仅做派生审计, 新增实验数量 0, 新增长期结论数量 0, 不重复创建重叠 audit
+
+<details>
+<summary>Dec30 retained snapshot</summary>
+
+## Current structural view — 2026-12-30 AS_OF
+
+- [Latest Daily](records/2026-12-30.md) — SQL RETURNING 回执与提交后状态分离
+- 30 dated December artifacts: 25 original Dec01–25, two Dec26/27 reconstructions, three actual Dec28–30 SUBSTITUTE records; original Dec26/27 execution UNKNOWN
+- Two bounded SQLite controls, no independent replication, December OPEN
+
+</details>
 
 <details>
 <summary>2026-12-29 retained snapshot</summary>
