@@ -35,6 +35,22 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 - 当前 Special inventory: 30 (original 9 + 21 retrospective mappings verified 2026-11-27; no new controlled experiment or independent window)
 - 2026 H2 elapsed event-month Special inventory: July 7 / August 7 / September 7 / October 5 / November 4. December NOT_DUE; no future events populated.
 
+
+### Preserved Special source coverage / 保留专题来源覆盖（2026-12-30）
+
+A fixed-tree read of the [30 historical Special documents](https://github.com/lostlight530/zero-entropy-lab/tree/22e41898ec45df170091f2453a3375d1bbd05804/ballast/special) found 21 documents with a structured actual-verification-date field of November 27, 3 with September 20, and 6 without that same field. These are literal document fields, not independent proof of the original external-source retrieval or experiment execution. The [July 25 event document](special/2026-07-25-openai-wide-service-events.md) separately records initial addition and query on July 26 and status checks on July 27–28; a document's event date, recording date and verification dates are distinct.
+
+原有 Special 字段用于外部事件与研究对象映射，不改写五项 action-integrity 研究边界，不将文档归组当作新增正式 CASE、独立试验或长期结论
+
+| Retained source | Its explicit boundary | Excluded inference |
+| --- | --- | --- |
+| [September 15 export backfill](special/2026-09-15-google-secops-export-backfill.md) | The prior record retains the provider timeline conflict and distinguishes new export recovery from historical missing-event completion | No exact per-event completion, duplicate-row or destination completeness proof |
+| [November 16 merge timeout](special/2026-11-16-github-pr-merge-timeouts.md) | Its Authority and identity map lists PR API, Git graph, branch head and exact-head Actions as necessary object-level receipt surfaces | No actual individual merge receipt, approved target or workflow outcome was collected in that Special |
+| [November 19 session renewal](special/2026-11-19-github-session-renewal.md) | It explicitly states the direct incident-detail link was not successfully opened; the historical account used the official same-title report | Specific session identity, actual authorization revocation, historical effect and per-object receipts remain unknown |
+| [November 25 LFS objects](special/2026-11-25-github-lfs-retry-object.md) | It separates normal Git graph from LFS object-store receipt authority | No per-object write/readback or authorization proof |
+
+These are recorded document boundaries, not new provider observations or an artificial partition of 30 documents. See the existing [Methods](METHOD.md), [Cases](CASES.md) and [Notes](NOTES.md) for the owning research mechanisms and promotion threshold. No Special, Daily, CASE or NOTES state changed.
+
 ### 方法与研究资料 / Research references
 
 - 当前方法: [METHOD.md](METHOD.md)
