@@ -33,3 +33,12 @@ The constitution is the project's philosophical and engineering constraint recor
 - 本次只读源码与测试定义，没有重新执行这些测试，不把代码存在、测试定义或历史叙事写成本轮生产运行结果
 
 The historical constitution's directory and formatting language remains in its original context. Consult [Ballast method](../ballast/METHOD.md) for action-integrity study boundaries, not as evidence that all of its abstract mechanisms have been implemented in the kernel.
+
+## Native ledger restoration and cleanup / 原生账本恢复与清理
+
+| Entry point | Implemented boundary and existing regression |
+| --- | --- |
+| `rebuild_active_ledger` | Reads the canonical top-level entity and relation JSONL files, fully validates and stages records before restoring bounded batches; relation endpoints must exist in the active ledger, not merely the existing database. It reports parsed rows separately from inserted entities and relations, with existing or duplicate rows combined in `existing_or_duplicate`; it does not clear the existing database or promise a single atomic transaction for every restore. See [Nexus](../src/kernel/protocol/nexus.py) and [runtime hygiene tests](../tests/test_runtime_hygiene.py) |
+| `cleanup_kernel_intermediates` | Cleans only Python tooling caches and bytecode within `src/kernel/` and `tests/`, excluding symlink directories and symlink bytecode targets; it preserves SQLite files and does not traverse data, independent research or historical archives. See [cleanup tests](../tests/test_kernel_cache_cleanup.py) |
+
+中文：恢复先完整校验活动实体与关系账本，再分批恢复至现有索引，不等于删除索引重建，也不以解析条数替代实际插入条数；清理只针对内核与测试目录中可再生的 Python 缓存和字节码，保留 SQLite 与历史证据
