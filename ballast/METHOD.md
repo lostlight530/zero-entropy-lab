@@ -2,9 +2,9 @@
 
 ## 研究定位
 
-Ballast 是 recovery, completion, evidence validity, authorization freshness, temporal evidence 与 action integrity 的受控研究系统.
+Ballast 是 recovery, completion, evidence validity, authorization freshness, temporal evidence 与 action integrity 的受控研究系统
 
-它不研究简单的 `命令是否返回 success`. 它研究长期自主任务在 interruption, retry, ownership handoff, approval drift, target drift, membership drift, distributed visibility, idempotency retention, key lifecycle 与 uncertain time 下, 如何证明一个 action 曾经合法发生, 现在仍然允许继续, 并且当前任务语义确实完成.
+它不研究简单的 `命令是否返回 success`. 它研究长期自主任务在 interruption, retry, ownership handoff, approval drift, target drift, membership drift, distributed visibility, idempotency retention, key lifecycle 与 uncertain time 下, 如何证明一个 action 曾经合法发生, 现在仍然允许继续, 并且当前任务语义确实完成
 
 `AGI-scale action integrity` 是研究尺度, 不是能力声明. 它表示未来长期自主 Agent 会跨更多工具, authority domain, delegated executor, effect sink 与时间窗口运行, 因而必须把局部 success signal 拆成可独立验证的 action state.
 
@@ -34,23 +34,23 @@ Daily 是 mandatory research production, 不是 maintenance/no-change task.
 6. vendor contract, standard text, local fixture evidence 与 real runtime evidence 分开
 7. dynamic documentation 记录 access time, 不倒写 historical behavior
 
-来源只支持有限命题. 外部标准不能证明本地 trace, effect count, verifier PASS 或真实服务行为.
+来源只支持有限命题. 外部标准不能证明本地 trace, effect count, verifier PASS 或真实服务行为
 
 ## 固定研究链
 
 `研究问题 -> 来源依据 -> 可证伪假设 -> 控制条件 -> 实验设计 -> 原始观测 -> 独立验证 -> 强反例 -> 路径比较 -> 暂时结论 -> 复验条件 -> 体系增量`
 
-环境失败, task failure, verification failure 与 evidence insufficiency 分开.
+环境失败, task failure, verification failure 与 evidence insufficiency 分开
 
-已验证事实, evidence-based inference 与 unknown 分开.
+已验证事实, evidence-based inference 与 unknown 分开
 
-每个 Trial 明确保持条件和改变条件. 多个变量同时变化时不做单因果归因.
+每个 Trial 明确保持条件和改变条件. 多个变量同时变化时不做单因果归因
 
 ## 有效完成定义
 
-一个 task 的有效完成不能由单一 success signal 表示.
+一个 task 的有效完成不能由单一 success signal 表示
 
-至少区分.
+至少区分
 
 `Command Success`
 
@@ -68,15 +68,15 @@ Daily 是 mandatory research production, 不是 maintenance/no-change task.
 
 `Valid Completion`
 
-这些状态互不自动推出.
+这些状态互不自动推出
 
-对 persistent-state task, `Valid Completion` 至少要求 historical effect 没有被错误重放, historical authorization 合法, current task semantics 仍满足, target/effect-set identity 正确, evidence fresh enough, verifier 对关键事实具有足够独立性.
+对 persistent-state task, `Valid Completion` 至少要求 historical effect 没有被错误重放, historical authorization 合法, current task semantics 仍满足, target/effect-set identity 正确, evidence fresh enough, verifier 对关键事实具有足够独立性
 
 对 occurrence-only effect, current persistent postcondition 可能不存在, 因而 completion contract 必须改为 occurrence identity, authorization, delivery/effect evidence 与后续责任边界, 不能虚构一个永久 current-state predicate.
 
 ## Action-integrity state model
 
-高风险 autonomous action 至少考虑以下状态面.
+高风险 autonomous action 至少考虑以下状态面
 
 `INTENT_ID`
 
@@ -120,7 +120,7 @@ Daily 是 mandatory research production, 不是 maintenance/no-change task.
 
 `WORLD_OR_RESOURCE_REVISION`
 
-不是每个实验都需要全部字段, 但不能用未建模字段的缺失换取更漂亮的成功路径.
+不是每个实验都需要全部字段, 但不能用未建模字段的缺失换取更漂亮的成功路径
 
 ## 四个不可坍缩的证明问题
 
@@ -136,13 +136,13 @@ Daily 是 mandatory research production, 不是 maintenance/no-change task.
 
 需要 version, relevant projection, compare-and-effect, transactional predicate 或等价 protected boundary.
 
-Relevant projection 可以减少 unrelated global revision 的 over-fencing, 但必须保守覆盖全部真实 authorization 与 semantic dependency. 无法证明 projection 完整时, 使用 stronger fence 或安全停止.
+Relevant projection 可以减少 unrelated global revision 的 over-fencing, 但必须保守覆盖全部真实 authorization 与 semantic dependency. 无法证明 projection 完整时, 使用 stronger fence 或安全停止
 
 ### Historical prior-effect evidence
 
 问题是 `上一次 unknown attempt 是否已经产生 effect`.
 
-分类只有.
+分类只有
 
 `hit`
 
@@ -152,11 +152,11 @@ Relevant projection 可以减少 unrelated global revision 的 over-fencing, 但
 
 Query error, timeout, unavailable, stale cache, uncovered replica MISS, expired retention, pre-attempt watermark 与 unproven cleanup 都属于 `unknown`.
 
-`authoritative miss` 至少需要.
+`authoritative miss` 至少需要
 
 `classification + exact effect identity + provenance + freshness + retention/lifecycle coverage`
 
-Exact effect identity 必须绑定稳定 operation/task identity, normalized action 与真实 target incarnation 或 effect set. Logical name, correlation marker 或 tombstone 只能是线索.
+Exact effect identity 必须绑定稳定 operation/task identity, normalized action 与真实 target incarnation 或 effect set. Logical name, correlation marker 或 tombstone 只能是线索
 
 Completion missing 不能证明 effect missing.
 
@@ -168,7 +168,7 @@ Current permission invalid 只阻止新的 effect, 不应该阻止只读 histori
 
 Prior HIT 只证明 occurrence.
 
-Historical authorization 至少可能依赖.
+Historical authorization 至少可能依赖
 
 - effect-time approval validity
 - approval action/effect-set identity
@@ -188,13 +188,13 @@ Historical receipt 或 effect proof 只证明 occurrence.
 
 Persistent-state completion 还需要 current target incarnation/effect set, task semantic dependencies, freshness/revision 与 verifiable decision time.
 
-Compensation, rollback, manual correction, member replacement 或 subsequent legitimate write 可以让 historical effect 仍真实, 但 current completion 已失效.
+Compensation, rollback, manual correction, member replacement 或 subsequent legitimate write 可以让 historical effect 仍真实, 但 current completion 已失效
 
 ## Dynamic membership and predicate completeness
 
-Selector-bound, query-bound 或 predicate-bound task 不能把第一次观察到的成员冻结成永久完整集合.
+Selector-bound, query-bound 或 predicate-bound task 不能把第一次观察到的成员冻结成永久完整集合
 
-Current completion 对动态集合至少需要.
+Current completion 对动态集合至少需要
 
 - current membership or predicate witness
 - stable member incarnation identity
@@ -214,7 +214,7 @@ Approval 不应只绑定 action string.
 
 对动态或高风险 action, approval 至少绑定真正影响本次授权与语义的 relevant projection.
 
-可能包括.
+可能包括
 
 - action identity
 - target incarnation
@@ -231,11 +231,11 @@ Approval 不应只绑定 action string.
 
 Producer 与 verifier 即使使用不同代码和不同算法, 只要共同继承同一漏字段 schema 或 natural-language specification, 仍可共同稳定 PASS 一个 unauthorized effect.
 
-因此 dependency completeness 不能由 implementation agreement 自证.
+因此 dependency completeness 不能由 implementation agreement 自证
 
 ## Verifier semantic independence
 
-Verifier strength 至少从四个维度描述.
+Verifier strength 至少从四个维度描述
 
 1. implementation independence
 2. data/evidence-source independence
@@ -248,9 +248,9 @@ Verifier strength 至少从四个维度描述.
 
 如果 verifier 使用独立生成但 stale 的 authority snapshot, source generation independence 仍不能替代 decision-time freshness.
 
-更强 verifier 应尽量从 raw authority state, independent snapshot, current authority channel, independent evaluator authority 或 independently derived schema 重建关键合同.
+更强 verifier 应尽量从 raw authority state, independent snapshot, current authority channel, independent evaluator authority 或 independently derived schema 重建关键合同
 
-任何 verifier 仍共享 scenario vocabulary, field semantics, fixtures, approval constants 或 runtime environment 时明确披露.
+任何 verifier 仍共享 scenario vocabulary, field semantics, fixtures, approval constants 或 runtime environment 时明确披露
 
 ## Unknown outcome and idempotency
 
@@ -260,11 +260,11 @@ Stable idempotency token 可以抑制 duplicate, 但不能自动证明 historica
 
 两个不同历史可能经过 token replay 后收敛到相同 final state 和 result identity.
 
-因此.
+因此
 
 `duplicate suppression != historical occurrence proof`
 
-Idempotency retention window 也不是永久历史记忆.
+Idempotency retention window 也不是永久历史记忆
 
 Token 保留过期后, 同一 token string 不能继续承担原去重保证. 恢复需要 authoritative receipt, exact sink identity, durable operation record 或 equivalent historical evidence.
 
@@ -272,7 +272,7 @@ Local retry budget, fixed wait 或 repeated UNKNOWN 不能自动把 unknown 降�
 
 ## Distributed visibility and receipt coverage
 
-跨服务 effect sink 与 receipt authority 不共享事务时, receipt MISS 需要证明它的 visibility coverage 已经覆盖旧 attempt 可能成功的边界.
+跨服务 effect sink 与 receipt authority 不共享事务时, receipt MISS 需要证明它的 visibility coverage 已经覆盖旧 attempt 可能成功的边界
 
 Applied-through watermark, sequence number, commit index, generation 或 equivalent coverage 可以用于说明 MISS 的 authority range.
 
@@ -286,15 +286,15 @@ Receipt authority 自身的 latest read 不等于对另一个系统历史的完�
 
 ## Temporal authorization
 
-Authorization 在某个时点有效不等于永久有效.
+Authorization 在某个时点有效不等于永久有效
 
-Current permission, historical authorization 与 historical occurrence 是不同事实.
+Current permission, historical authorization 与 historical occurrence 是不同事实
 
 ### Approval expiry
 
 Resume-time approval valid 不等于 effect-time approval valid.
 
-当 approval 有 `valid_until`, 需要在 effect linearization boundary 或等价 protected boundary 验证.
+当 approval 有 `valid_until`, 需要在 effect linearization boundary 或等价 protected boundary 验证
 
 ### Historical effect authorization
 
@@ -316,9 +316,9 @@ Legitimate key rotation 后, current JWKS-only verification 可能 false reject 
 
 ### Revocation and invalidity
 
-Current revoked 不自动表示所有过去 action 都无效.
+Current revoked 不自动表示所有过去 action 都无效
 
-Revocation processing time, revocation reason 与 historical invalidity boundary 分开.
+Revocation processing time, revocation reason 与 historical invalidity boundary 分开
 
 Compromise 场景可能具有早于 revocation publication 的 invalidity time. Historical verification 应使用 claim-specific boundary, 不能只比较 notice time.
 
@@ -326,21 +326,21 @@ Compromise 场景可能具有早于 revocation publication 的 invalidity time. 
 
 ### Timestamp semantic coverage
 
-Timestamp presence 不等于 timestamp 正确覆盖要证明的对象.
+Timestamp presence 不等于 timestamp 正确覆盖要证明的对象
 
 Payload timestamp 不自动证明 approval signature creation time.
 
-需要明确 timestamp message imprint or semantic coverage 对应 signature, effect 或 approval 中哪个对象.
+需要明确 timestamp message imprint or semantic coverage 对应 signature, effect 或 approval 中哪个对象
 
 ### Timestamp uncertainty and ordering
 
 Nominal `genTime` 的数值顺序不自动构成 strict historical order.
 
-若 timestamp 带 accuracy interval, 只有 uncertainty intervals 严格分离, 或存在 explicit trusted ordering evidence, 才建立对应顺序.
+若 timestamp 带 accuracy interval, 只有 uncertainty intervals 严格分离, 或存在 explicit trusted ordering evidence, 才建立对应顺序
 
 Same-TSA `ordering=true` 可以提供与 interval separation 不同的 ordering evidence, 但仍不能伪造不存在的 point precision.
 
-不同 TSA 或不同 authority channel 的 nominal timestamps 更不能在没有 uncertainty/ordering contract 时自动形成线性顺序.
+不同 TSA 或不同 authority channel 的 nominal timestamps 更不能在没有 uncertainty/ordering contract 时自动形成线性顺序
 
 ## Current completion after replay
 
@@ -348,7 +348,7 @@ Completed replay 用于验证已完成状态下的 idempotent short circuit.
 
 它不能替代 crash-window recovery.
 
-必须分别测试.
+必须分别测试
 
 - effect committed, completion missing
 - receipt delayed
@@ -365,7 +365,7 @@ Persistent-state completion 并不适用于所有 side effect.
 
 发送消息, 发布 artifact, 支付, 外部通知或其他 irreversible occurrence 可能没有一个可以长期保持的 persistent postcondition.
 
-下一阶段研究必须把至少两类 effect 分开.
+下一阶段研究必须把至少两类 effect 分开
 
 1. occurrence proof and authorization of occurrence
 2. durable current-state completion
@@ -374,13 +374,13 @@ Persistent-state completion 并不适用于所有 side effect.
 
 ## AGI-scale delegated action integrity
 
-未来 delegated autonomous system 可能具有如下链条.
+未来 delegated autonomous system 可能具有如下链条
 
 `planner intent -> approval authority -> delegated executor -> credential subject -> dynamic target set -> effect sink -> receipt authority -> completion store -> later world state`
 
 这些 surface 可能由不同服务, 不同 Agent 或不同信任域拥有, 没有 shared transaction.
 
-因此系统级 `SUCCESS` 只有在 claim-specific proof 足够时才能建立. 任一局部信号都不能默认升级为全局完成.
+因此系统级 `SUCCESS` 只有在 claim-specific proof 足够时才能建立. 任一局部信号都不能默认升级为全局完成
 
 下一阶段研究重点是 delegation identity, authority inheritance, revocation, handoff, sub-agent effect identity, cross-agent verifier independence 与 long-horizon world-state drift.
 
@@ -398,7 +398,7 @@ Persistent-state completion 并不适用于所有 side effect.
 
 ### Cross-service authorization and effect recovery
 
-把 permission authority, approval authority, receipt authority, effect sink 与 completion store 放在无 shared transaction 环境中.
+把 permission authority, approval authority, receipt authority, effect sink 与 completion store 放在无 shared transaction 环境中
 
 ### Real idempotency retention
 
@@ -418,11 +418,11 @@ Persistent-state completion 并不适用于所有 side effect.
 
 ### Delegated multi-agent authority
 
-研究 planner, approver, executor, sub-agent 与 effect sink 各自持有部分 authority 时, authorization 如何组合, 如何失效, 如何在 handoff 后恢复.
+研究 planner, approver, executor, sub-agent 与 effect sink 各自持有部分 authority 时, authorization 如何组合, 如何失效, 如何在 handoff 后恢复
 
 ### Irreversible real effects
 
-研究发送, 发布, 通知, payment-like 或其他 occurrence-only effect, 明确其 completion contract 与 persistent-state task 的差异.
+研究发送, 发布, 通知, payment-like 或其他 occurrence-only effect, 明确其 completion contract 与 persistent-state task 的差异
 
 ## 记录类型
 
@@ -455,7 +455,7 @@ Rolling research control view. 索引 Daily, Special, actual execution coverage,
 
 只有发现进入 `NOTES.md`.
 
-Different code, algorithm, file, process or Agent identity 不自动建立 experiment independence. Independence 需要说明输入, failure location, authority, execution path, evidence representation 或 verifier semantics 的实质差异.
+Different code, algorithm, file, process or Agent identity 不自动建立 experiment independence. Independence 需要说明输入, failure location, authority, execution path, evidence representation 或 verifier semantics 的实质差异
 
 ## 历史保真
 
@@ -467,7 +467,7 @@ Later authorization 不证明 historical authorization.
 
 Current path presence 不证明 original run success.
 
-New method 不追溯把 historical `RECONSTRUCTION`, `NOT_RUN`, `UNVERIFIED`, `UNKNOWN` 或 `BLOCKED` 改写成成功.
+New method 不追溯把 historical `RECONSTRUCTION`, `NOT_RUN`, `UNVERIFIED`, `UNKNOWN` 或 `BLOCKED` 改写成成功
 
 若发现真实 historical defect, correction 必须保留原记录身份和 original execution fact.
 
@@ -491,7 +491,7 @@ Monthly research synthesis 使用 `templates/monthly.md`.
 
 Checker PASS 不等于 action-integrity truth PASS.
 
-最终研究声明还需要回答.
+最终研究声明还需要回答
 
 - source authority 是否足够
 - prior-effect evidence 是否覆盖 old attempt
@@ -507,7 +507,7 @@ Checker PASS 不等于 action-integrity truth PASS.
 
 月度文件首先维护研究事实, 不是 maintenance completion certificate.
 
-至少记录.
+至少记录
 
 - Daily file coverage
 - NATIVE / RECONSTRUCTION / other provenance
@@ -526,4 +526,4 @@ Maintenance, correction 与 audit 不属于 Daily research production gate.
 
 只有真实 defect 需要修正时才进入对应 surface. 修正不得改写 original execution state.
 
-Monthly maintenance ledger 可以保留, 但其 NOT_RUN/PARTIAL/COMPLETED 不决定每日研究是否产出.
+Monthly maintenance ledger 可以保留, 但其 NOT_RUN/PARTIAL/COMPLETED 不决定每日研究是否产出
