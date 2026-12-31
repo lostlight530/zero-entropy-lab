@@ -31,10 +31,21 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 ### 周期审查与专题 / Cycle reviews and special topics
 
 - 最新派生周期审查: [12/25–12/30](audits/2026-12-25--2026-12-30.md)，[12/19–12/24](audits/2026-12-19--2026-12-24.md)，[12/13–12/18](audits/2026-12-13--2026-12-18.md)，[12/07–12/12](audits/2026-12-07--2026-12-12.md)，不增加执行或研究计数；[W49 基线](audits/2026-11-30--2026-12-06.md)保留
-- 最新特殊专题: [2026-11-25 Git LFS 对象上传重试与 digest 验证](special/2026-11-25-github-lfs-retry-object.md)
-- 当前 Special inventory: 30 (original 9 + 21 retrospective mappings verified 2026-11-27; no new controlled experiment or independent window)
-- 2026 H2 elapsed event-month Special inventory: July 7 / August 7 / September 7 / October 5 / November 4. December NOT_DUE; no future events populated.
+- 最新特殊专题: [2026-12-30 Runner 配置效果回填与作业分配结算](special/2026-12-30-github-runner-backfill-queue.md)
+- 当前 Special inventory: 35 (historical 30 + 5 independently scoped December public-event mappings, verified 2026-12-31; no new controlled experiment or independent window)
+- 2026 H2 current event-month Special inventory: July 7 / August 7 / September 7 / October 5 / November 4 / December 5. Natural month remains OPEN.
 
+
+
+### December Special readback / 12月专题入口（2026-12-31）
+
+- [2026-12-04 Codex Cloud 恢复后旧尝试的效果确认](special/2026-12-04-openai-codex-cloud-start-resume.md) — BL-S-20261204
+- [2026-12-15 Skills 已安装与执行权限及实际效果的分离](special/2026-12-15-openai-private-skill-load.md) — BL-S-20261215
+- [2026-12-18 事件延迟、重送与逐效果结算](special/2026-12-18-openai-delayed-event-delivery.md) — BL-S-20261218
+- [2026-12-27 云会话恢复后文件效果与保管责任](special/2026-12-27-claude-cloud-session-file-custody.md) — BL-S-20261227
+- [2026-12-30 Runner 配置效果回填与作业分配结算](special/2026-12-30-github-runner-backfill-queue.md) — BL-S-20261230
+
+五项独立专题共读取六个官方事件页面，OpenAI、Claude、GitHub 三个原始发布者；GitHub 两项相关公告作为同一专题，不重复计事件；本次实际核验日为12/31，与已存在 Daily 日期窗口共享，新增实验、独立执行窗口、CASE 与 NOTES 计数均为0，December OPEN
 
 ### Preserved Special source coverage / 保留专题来源覆盖（2026-12-30）
 
