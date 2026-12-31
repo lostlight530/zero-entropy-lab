@@ -22,6 +22,10 @@ Keep the current flat filenames under this directory: `YYYY-MM-DD-A1-reliability
 
 [2026-W53 A3](2026-W53-A3-discipline-decide.md) and [A4](2026-W53-A4-protocol-act.md) retain their original cutoffs and full Dec28–Jan03 week identity; January's first three days still belong to this week. New records require actual evidence under the existing [policy](EVIDENCE_POLICY.md), not the creation of a new directory or scheduler
 
+- January 1 accepted dated research delivery: [A1](2027-01-01-A1-reliability-observe.md) and [A2](2027-01-01-A2-doctrine-orient.md) — bounded human-authorized substitutes; downstream source and original predecessor acceptance remain identified in the dated record. Not the independent A-series or a scheduled lifecycle run
+
+The [Oct A6 ledger](2026-10-A6-aegis-memorize.md) lines 2729–2732 preserve quoted producer-relative locators from the [Oct10 Ballast source](../ballast/records/2026-10-10.md), not links owned by the Aegis directory. Their current targets are the [scenario JSON](../ballast/evidence/2026-10-10-scenarios.json), [decision CSV](../ballast/evidence/2026-10-10-decisions.csv), [producer](../ballast/tools/experiment_cronjob_schedule_evidence.js) and [verifier](../ballast/tools/verify_cronjob_schedule_evidence.js). The quoted historical body stays unchanged.
+
 ### Structural checker
 
 `check.py` validates declared artifact structure and repository-boundary markers. It does not prove semantic correctness, local incident absence, external truth, tool-effect success, or universal reliability.

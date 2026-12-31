@@ -37,6 +37,12 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 - The next potential six-day derived interval begins December 31 and extends through January 5, following the retained [Dec25–30 review](audits/2026-12-25--2026-12-30.md); do not create a duplicate or overlapping audit simply because the calendar year changed
 - Special topics continue under `special/` according to their own event and verification dates. [Method](METHOD.md), [Daily template](templates/daily.md) and [monthly template](templates/monthly.md) remain the active contract
 
+### Evidence retention / 证据保管路径
+
+- Daily records may retain the actual source locator, runnable control, selected machine-readable rows and original stdout in the dated Markdown body, or point to separately retained evidence and producer/verifier files when available. A directory is not an execution denominator.
+- The [Dec1 deferred-foreign-key JSON](evidence/2026-12-01-deferred-fk.json) is a separately retained original output with its [owning Daily](records/2026-12-01.md) and [producer source](tools/research_deferred_fk_2026_12_01.py). The separate evidence directory is not required to have a new file for every date.
+- The [Jan1 actual control](records/2027-01-01.md) retains its code and raw machine rows in its own body; no duplicate JSON, replay, external occurrence, or independent-verifier credit is implied. Missing original bytes remain explicitly unknown.
+
 ## 当前入口
 
 ### 日报与月度 / Daily and monthly
