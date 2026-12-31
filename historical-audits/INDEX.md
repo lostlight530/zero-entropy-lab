@@ -8,18 +8,18 @@ This directory archives historical External Independent GPT audit, reconciliatio
 
 The [December dated directory](2026-12/) retains independent A1/A2 and periodic D-series records. These pointers supplement the February–November history without rewriting its cutoffs. Exact Git blobs below were observed at [main `03cddb5e48df`](https://github.com/lostlight530/zero-entropy-lab/commit/03cddb5e48dfb261a7caa28a833bb2a13f673b85).
 
-| Retained record | Git blob | Window and role |
+| Retained record | Git blob at inspected main | Original time / coverage |
 | --- | --- | --- |
-| [D7 · Dec07](2026-12/2026-12-07-d7-periodic-as-of.md) | `f35572d476cc856da348c8ce3fc9ea4d08ce07d8` | Partial-day AS_OF record |
-| [D10 · Dec10](2026-12/2026-12-10-d10-periodic-as-of.md) | `83af7150109a8cbfdec2214b4edc198b701796c4` | PARTIAL_WINDOW / AS_OF |
-| [D14 · Dec01–14](2026-12/2026-12-15-d14-dec01-14-pattern-review.md) | `bc78b93795cb579d458354ab5ab05a930e6d6986` | Actual retrospective delivery Dec15; not a Dec14 run |
-| [D20 · Dec20](2026-12/2026-12-20-d20-periodic-as-of.md) | `6859c6b66a57722527b535a6616f4814a409007e` | Supplemental manual AS_OF |
-| [D28 · Dec28](2026-12/2026-12-28-d28-periodic-as-of.md) | `9e14e4cfa0de23264c654d2214de00a9cdb0f411` | Supplemental manual AS_OF |
-| [D30 · Dec30](2026-12/2026-12-30-d30-periodic-as-of.md) | `a8af6e2094e1a5b2f3c78e086d215d02a6f32bbf` | Registered D30 AS_OF; not natural-month final |
-| [A1 · Dec31](2026-12/2026-12-31-a1-source-content-review.md) | `2c4bc64bd855864259a6a08f1d5630cde6096513` | Closed source window Dec01–30; not D-series |
-| [A2 · Dec31](2026-12/2026-12-31-a2-month-content-review.md) | `1ae3dfb5449e59a407ee1248b2e11bf45d7bc323` | Relation window Dec01–31 AS_OF; not monthly final |
+| [D7 · Dec07](2026-12/2026-12-07-d7-periodic-as-of.md) | `f35572d476cc856da348c8ce3fc9ea4d08ce07d8` | Logical Dec01–07 AS_OF; exact observation time not retained in source |
+| [D10 · Dec10](2026-12/2026-12-10-d10-periodic-as-of.md) | `83af7150109a8cbfdec2214b4edc198b701796c4` | Evidence cutoff `2026-12-10T11:18:19+08:00`; PARTIAL_WINDOW / AS_OF |
+| [D14 · Dec01–14](2026-12/2026-12-15-d14-dec01-14-pattern-review.md) | `bc78b93795cb579d458354ab5ab05a930e6d6986` | Logical Dec01–14; actual review Dec15; exact observation time not retained; not a Dec14 run |
+| [D20 · Dec20](2026-12/2026-12-20-d20-periodic-as-of.md) | `6859c6b66a57722527b535a6616f4814a409007e` | Compilation `2026-12-20T02:04:04+00:00`; supplemental AS_OF, Dec20 original pair not retained at pin |
+| [D28 · Dec28](2026-12/2026-12-28-d28-periodic-as-of.md) | `9e14e4cfa0de23264c654d2214de00a9cdb0f411` | UTC readback/compilation 2026-12-28T13:51Z–13:55Z; supplemental AS_OF |
+| [D30 · Dec30](2026-12/2026-12-30-d30-periodic-as-of.md) | `a8af6e2094e1a5b2f3c78e086d215d02a6f32bbf` | Evidence cutoff `2026-12-29T16:15:48.066Z`; registered D30 AS_OF, not natural-month final |
+| [A1 · Dec31](2026-12/2026-12-31-a1-source-content-review.md) | `2c4bc64bd855864259a6a08f1d5630cde6096513` | Actual AS_OF `2026-12-30T16:33:52.210Z`; logical Dec01–30 source window; [#1192](https://github.com/lostlight530/zero-entropy-lab/pull/1192) merged (250 additions), 227 registry rows |
+| [A2 · Dec31](2026-12/2026-12-31-a2-month-content-review.md) | `1ae3dfb5449e59a407ee1248b2e11bf45d7bc323` | Actual AS_OF `2026-12-30T16:35:39.871Z`; logical Dec01–31 relation window; [#1193](https://github.com/lostlight530/zero-entropy-lab/pull/1193) merged (257 additions), 231 relation rows |
 
-D20 and D28 are supplemental, not replacements for the registered cadence. D30 is a distinct as-of audit; W53 and December remain open at the Dec31 early-day cut. This navigation does not add a task, rerun original observations, or assign new line credit or independent scientific acceptance.
+Logical dates use Asia/Shanghai; actual timestamps are kept in their recorded timezone and are not inferred from PR times. D20 and D28 are supplemental; D30 is a separate as-of audit. Dec31 A2 records acquisition after A1 accepted readback; its original relation count is not the number of independent scientific findings. W53 and December remain OPEN at the original Dec31 cut. This index records navigation only, not new executions, line credit, or month-final acceptance.
 
 ## Scope boundaries
 
