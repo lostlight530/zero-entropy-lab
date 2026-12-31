@@ -73,4 +73,19 @@ The early months do not inherit the later formal cadence. October/November indep
 
 The February–November table above retains its original cut. The [December continuation](INDEX.md#december-navigation--2026-12-31-as_of) routes to the existing A1/A2 and D-series owners. Aegis retains 368 Daily, 52 Weekly (W27–W52) and 10 Monthly (July–November) dated paths; Ballast retains 164 dated Daily artifacts from July21 through December31. W53 and December monthly closure remain OPEN, not FINAL
 
-2026-12-31 retrospective local structural run of [the existing checker](../aegis-cortex/check.py) (last changed September 2, `88053098`) across all 430 dated Aegis records, excluding samples: before this repair, 53/430 (229 diagnostics) failed. December30 documentary fields are clarified in place with original PR/blob references; the December set now passes 62/62. Historical unresolved structural diagnostics remain 51/430 (219 diagnostics): September 3 files / 9 diagnostics, October 17 / 59, November 24 / 92, and Weekly 7 / 59. The aggregate checker remains nonzero; the later readback does not establish which original checks ran or validate factual claims. No reconstructed execution or retroactive acceptance is inferred
+2026-12-31 retrospective local structural run of [the existing checker](../aegis-cortex/check.py) (last changed September 2, `88053098`) across all 430 dated Aegis records, excluding samples: before this repair, 53/430 (229 diagnostics) failed. December30 documentary fields are clarified in place with original PR/blob references; the December Daily set now passes 62/62 and December Weekly W49–W52 separately passes 8/8. Historical unresolved structural diagnostics remain 51/430 (219 diagnostics): September 3 files / 9 diagnostics, October 17 / 59, November 24 / 92, and Weekly 7 / 59. The aggregate checker remains nonzero; the later readback does not establish which original checks ran or validate factual claims. No reconstructed execution or retroactive acceptance is inferred
+
+### Retained artifact inventory by logical month
+
+Counts below identify retained paths only. Weekly/derived period records are grouped once by ISO week or review-window end date, not by PR delivery date. The diagnostics pairs are failed files / checker messages after the December 30 clarification; they are not original execution results. Every dated Ballast record is referenced in its respective monthly index; derived audits need not be independent experiments. February–June applicable machine evidence remains in the earlier table; named research cadence had not started
+
+| Month | Native Daily paths | Native Weekly paths | Native Monthly paths | Ballast Daily / monthly index / special / derived audit | Independent A1/A2 dated paths | Daily diagnostics | Weekly diagnostics |
+| --- | ---: | ---: | ---: | --- | --- | --- | --- |
+| 07 | 62 | 8 | 2 | 11 / 1 / 7 / 2 | N/A | 0/0 | 0/0 |
+| 08 | 62 | 10 | 2 | 31 / 1 / 7 / 10 | N/A | 0/0 | 0/0 |
+| 09 | 60 | 8 | 2 | 30 / 1 / 7 / 4 | Monthly A1/A2 pair | 3/9 | 3/21 |
+| 10 | 62 | 8 | 2 | 31 / 1 / 5 / 6 | 10/9 | 17/59 | 3/34 |
+| 11 | 60 | 10 | 2 | 30 / 1 / 4 / 5 | 29/29 | 24/92 | 1/4 |
+| 12 | 62 | 8 | 0 (OPEN) | 31 / 1 / 0 / 5 | 31/31 | 0/0 | 0/0 |
+
+October dates lacking a separate retained canonical record (A1: 22 and 29; A2: 22, 29 and 30 within October20–31) are not proof of unexecuted reviews. See [October27 reconciliation](2026-10/2026-10-27-a1-a2-coverage-reconciliation.md) and [period receipt correction](01-corrections-and-errata/2026-11-30--periodic-delivery-and-cutoff--reconciliation.md) for original, successor and missing-receipt distinctions. November dated originals start Nov02; the Nov01 successor belongs to October31. December's D30 retained 60 original A1/A2 paths/blobs through Dec30, with the Dec31 original pair linked separately in the December continuation. Neither artifact count nor diagnostic clearance amounts to natural-month or scientific acceptance
