@@ -7,7 +7,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22791081.svg)](https://doi.org/10.5281/zenodo.22791081)
 
-[Open Research / 开放科研](./OPEN_RESEARCH.md) · [Research Template / 科研模板](./RESEARCH_TEMPLATE.md)
+[Workflow Visualizer / 工作流展示](https://lostlight530.github.io/zero-entropy-lab/) · [Documentation / 文档目录](./docs/README.md) · [Open Research / 开放科研](./OPEN_RESEARCH.md) · [Research Template / 科研模板](./RESEARCH_TEMPLATE.md)
 
 > **"Restraint is the ultimate form of digital violence."**
 
@@ -29,11 +29,12 @@ Zero dependency is an implementation constraint. It is not a claim that inputs, 
 
 ## Research and Evidence Surfaces
 
-- [Documentation index](./docs/README.md) — finite navigation for the repository constitution and dated research records.
 The repository separates implementation, external-source evidence, local state, and research interpretation.
 
 - [`aegis-cortex/README.md`](./aegis-cortex/README.md) is the durable guide to the Aegis reliability/evidence research surface and separates its long-lived policy from time-scoped A1–A6 artifacts.
 - [`aegis-cortex/EVIDENCE_POLICY.md`](./aegis-cortex/EVIDENCE_POLICY.md) defines the current reliability-evidence vocabulary and the boundary between external risk, local preventive records, local incidents, execution evidence, and unresolved state.
+- [Ballast / 行动完整性研究](./ballast/README.md) gives its own daily, monthly, cycle-review and special-topic routes; its research evidence remains distinct from Aegis and the kernel.
+- [Governance / 维护导航](./governance/README.md) routes current maintenance responsibilities. [Research and maintenance history / 科研与维护历史索引](./historical-audits/RESEARCH_MAINTENANCE_HISTORY_INDEX.md) routes dated native, A-series and D-series evidence.
 - [`data/inputs/ARCHIVE_AND_HARVESTER.md`](./data/inputs/ARCHIVE_AND_HARVESTER.md) defines current snapshot, archive, ledger, cache, and ingestion semantics for repository-owned external inputs.
 - [`SECURITY.md`](./SECURITY.md) defines the private security-reporting route and supported disclosure boundary.
 - [`RELEASE_POLICY.md`](./RELEASE_POLICY.md), [`CITATION.cff`](./CITATION.cff), and [`codemeta.json`](./codemeta.json) describe the public software publication and citation surface.
@@ -97,12 +98,9 @@ See `data/inputs/ARCHIVE_AND_HARVESTER.md` for the archive contract.
 
 ## Citation and Publication Identity
 
-The DOI above identifies an archived Zero-Entropy Lab software publication. Use an exact Git revision in addition to the DOI when a result depends on a specific implementation state.
+The DOI above identifies the Zero-Entropy Lab software family (concept DOI). Cite the corresponding archived version DOI and its tagged source revision when a result depends on that publication; cite the exact Git revision for subsequent implementation states. See [Release and Archival Policy](RELEASE_POLICY.md) for the version-specific identifiers.
 
 A DOI is a stable publication identifier. It does not by itself establish scientific validity, local incident evidence, execution success, semantic equivalence with later `main`, or independent reproduction.
-
----
-© Zero-Entropy Lab | Built for the Edge, Built for the Future
 
 ## Archived checkpoint — 2026-10-14
 
@@ -112,3 +110,6 @@ A DOI is a stable publication identifier. It does not by itself establish scient
 ## First observation phase / 第一代观测历史
 
 [Phase 01 accumulated research results and original evidence](AGI/observation-history/phase-01/README.md)
+
+---
+© Zero-Entropy Lab | Built for the Edge, Built for the Future
