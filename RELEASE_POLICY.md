@@ -93,3 +93,13 @@ The [DataCite family record](https://api.datacite.org/dois/10.5281/zenodo.227910
 | [`v2026.12-20-d20-as-of-evidence-checkpoint`](https://github.com/lostlight530/zero-entropy-lab/releases/tag/v2026.12-20-d20-as-of-evidence-checkpoint) | 2026-12-20 | `2026-12-20T06:06:23Z` | [`0556cfbc9de0acb78744a0a4a726fbdca409c63e`](https://github.com/lostlight530/zero-entropy-lab/commit/0556cfbc9de0acb78744a0a4a726fbdca409c63e) | [`10.5281/zenodo.25440815`](https://doi.org/10.5281/zenodo.25440815) |
 
 This is a metadata/reference reconciliation of existing records, not a new publication, archive-byte checksum verification, runtime replay, natural-month or annual close. The last listed release is the December 20 as-of evidence checkpoint. `CITATION.cff` and CodeMeta continue to identify the family DOI and the original September 16 baseline date. Refer to the version DOI and its tagged source commit for the corresponding archived snapshot.
+
+## Current archival pointer — 2027-01-01 metadata readback
+
+The ten-version table above retains its earlier observation boundary. The later eleventh archival release is now linked below; the [exact DataCite version record](https://api.datacite.org/dois/10.5281/zenodo.25826815) returns HTTP 200, Issued 2026-12-31, findable Software, `IsVersionOf` concept DOI `10.5281/zenodo.22791081` and `IsSupplementTo` the matching GitHub tag source URL. GitHub release publication time and direct tag commit were separately read.
+
+| GitHub release / tag | DataCite issued date | GitHub `published_at` (UTC) | Tagged source commit | Version DOI |
+| --- | --- | --- | --- | --- |
+| [`v2026.12-31-evidence-snapshot`](https://github.com/lostlight530/zero-entropy-lab/releases/tag/v2026.12-31-evidence-snapshot) | 2026-12-31 | `2026-12-31T08:11:00Z` | [`ac4d1501f665a5e850e65635d6a402b55ecb23e3`](https://github.com/lostlight530/zero-entropy-lab/commit/ac4d1501f665a5e850e65635d6a402b55ecb23e3) | [`10.5281/zenodo.25826815`](https://doi.org/10.5281/zenodo.25826815) |
+
+This forward metadata pointer does not revise the prior ten-version cutoff, verify archive bytes, create another release or change the family DOI or original CFF/CodeMeta publication date.
