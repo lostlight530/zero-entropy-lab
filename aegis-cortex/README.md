@@ -16,6 +16,12 @@ Dated A1/A2 and week/month A3–A6 files are point-in-time research artifacts. T
 
 Later reconciliation may strengthen or narrow current interpretation but must not manufacture an earlier local incident, successful run, or source that was not available at the time.
 
+### 2027 calendar handoff / 2027 年目录接续
+
+Keep the current flat filenames under this directory: `YYYY-MM-DD-A1-reliability-observe.md`, `YYYY-MM-DD-A2-doctrine-orient.md`, `YYYY-Www-A3-discipline-decide.md`, `YYYY-Www-A4-protocol-act.md`, `YYYY-MM-A5-drift-reflect.md` and `YYYY-MM-A6-aegis-memorize.md`. The current checker interprets ISO week and calendar-month identity; no new year subdirectory or duplicate filename series is introduced
+
+[2026-W53 A3](2026-W53-A3-discipline-decide.md) and [A4](2026-W53-A4-protocol-act.md) retain their original cutoffs and full Dec28–Jan03 week identity; January's first three days still belong to this week. New records require actual evidence under the existing [policy](EVIDENCE_POLICY.md), not the creation of a new directory or scheduler
+
 ### Structural checker
 
 `check.py` validates declared artifact structure and repository-boundary markers. It does not prove semantic correctness, local incident absence, external truth, tool-effect success, or universal reliability.
