@@ -1,6 +1,6 @@
 # Documentation Navigation / 文档导航
 
-本目录只保留两份长期文档。仓库根目录 README 是当前项目入口；代码、活动契约、测试和工作流决定实际实现状态
+本目录分别保留核心约束、专题历史与公开展示维护入口；仓库根目录 README 是当前项目入口，代码、活动契约、测试和工作流决定实际实现状态
 
 ## Constitution / 核心约束
 
@@ -9,6 +9,11 @@
 ## Dated research record / 有日期的研究记录
 
 - [Reliable Agent Runtime — 2026-10-28](brain/CS_COMMEMORATION_2026-10-28_RELIABLE_AGENT_RUNTIME.md) — 明确标注为静态核查和学科研究纪念，不是本轮运行报告、历史重写或第三方认证
+
+## Public Pages presentation / 公开展示
+
+- [当前公开展示维护指南 / Current public-surface maintenance guide](public-surface/README.md) — [根页面源码](../index.html) 是维护入口；[Pages 部署工作流](../.github/workflows/deploy.yml) 将根页面复制到部署目录并核验上传产物身份；该工作流由 main push 或手动触发，不是全部原生运行时或实时页面可用性证明
+- [Workflow-first redesign review (2026-11-13)](public-surface/2026-11-13-zero-workflow-first-review.md) — 有日期的展示调整证据；[改版前原始 HTML](public-surface/2026-11-13-pre-workflow-first-index.html) 是封存原件，不是第二个在线入口
 
 ## Interpretation boundary / 阅读边界
 
