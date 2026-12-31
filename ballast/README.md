@@ -14,16 +14,26 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 `AGI-scale action integrity` 是下一阶段研究尺度, 不是 AGI capability claim. 它表示未来长期自主 Agent 会跨越更长时间, 更多工具, 更多 authority domain 与更多 delegated action, 因而需要比普通 retry 更严格的 execution proof.
 
-## Current structural view — 2026-12-31 AS_OF
+## Current structural view — 2027-01-01 AS_OF
+
+- [Latest Daily](records/2027-01-01.md) — 单行更新成功不证明来源见证唯一
+- [January partial research view](records/2027-01.md) — one actual SUBSTITUTE Daily, 6 bounded SQLite controls, no independent replication, January OPEN
+
+<details>
+<summary>2026-12-31 retained snapshot</summary>
+
+### Prior structural view — 2026-12-31 AS_OF
 
 - [Latest Daily](records/2026-12-31.md) — 直接受影响行与触发器效果集合分离
 - 31 dated December artifacts: 25 original Dec01–25, two Dec26/27 reconstructions, four actual Dec28–31 SUBSTITUTE records; original Dec26/27 execution UNKNOWN
 - Two bounded SQLite controls, no independent replication, December OPEN
 
+</details>
+
 ## 2027 January navigation / 2027 年 1 月接续
 
 - Keep the existing flat Daily and monthly paths under `records/`: Daily `2027-01-DD.md`, monthly view `2027-01.md`; add the evidence only after actual production, not as reserved future files
-- Retain the [December 2026 research view](records/2026-12.md) and [December 31 Daily](records/2026-12-31.md) as the latest retained evidence baseline without retroactive closure
+- Retain the [December 2026 research view](records/2026-12.md) and [December 31 Daily](records/2026-12-31.md) as a retained evidence baseline without retroactive closure
 - The next potential six-day derived interval begins December 31 and extends through January 5, following the retained [Dec25–30 review](audits/2026-12-25--2026-12-30.md); do not create a duplicate or overlapping audit simply because the calendar year changed
 - Special topics continue under `special/` according to their own event and verification dates. [Method](METHOD.md), [Daily template](templates/daily.md) and [monthly template](templates/monthly.md) remain the active contract
 
@@ -31,9 +41,9 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 ### 日报与月度 / Daily and monthly
 
-- 最新 Daily: [2026-12-31｜直接受影响行与触发器效果集合分离](records/2026-12-31.md)
-- 当前月度事实源: [2026-12｜月度索引](records/2026-12.md)
-- 上一月事实源: [2026-11](records/2026-11.md)
+- 最新 Daily: [2027-01-01｜单行更新成功不证明来源见证唯一](records/2027-01-01.md)
+- 当前月度事实源: [2027-01｜月度索引](records/2027-01.md)
+- 上一月事实源: [2026-12](records/2026-12.md)
 
 ### 周期审查与专题 / Cycle reviews and special topics
 
