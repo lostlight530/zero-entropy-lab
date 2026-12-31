@@ -12,7 +12,7 @@
 
 ## Public Pages presentation / 公开展示
 
-- [Current public-surface maintenance guide](public-surface/README.md) — 当前根 `index.html` 的维护入口、原始页面封存与部署边界，不是原生运行时
+- [当前公开展示维护指南 / Current public-surface maintenance guide](public-surface/README.md) — [根页面源码](../index.html) 是维护入口；[Pages 部署工作流](../.github/workflows/deploy.yml) 将根页面复制到部署目录并核验上传产物身份；该工作流由 main push 或手动触发，不是全部原生运行时或实时页面可用性证明
 - [Workflow-first redesign review (2026-11-13)](public-surface/2026-11-13-zero-workflow-first-review.md) — 有日期的展示调整证据；[改版前原始 HTML](public-surface/2026-11-13-pre-workflow-first-index.html) 是封存原件，不是第二个在线入口
 
 ## Interpretation boundary / 阅读边界
