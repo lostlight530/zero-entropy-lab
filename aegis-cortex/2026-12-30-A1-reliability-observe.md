@@ -28,6 +28,9 @@ Environment: CPython 3.12.16
 [Current evidence contract](EVIDENCE_POLICY.md)
 
 ## EXTERNAL_SOURCE_RECORDS
+Source ID: CPYTHON-TASKS-2c2462af
+URL: https://github.com/python/cpython/blob/2c2462afc5d978d31f3d073001fc202d269917ff/Lib/asyncio/tasks.py
+Uncertainty: single bounded local interpreter control, not actual remote effect or retry safety evidence
 Source: [CPython asyncio/tasks.py](https://github.com/python/cpython/blob/2c2462afc5d978d31f3d073001fc202d269917ff/Lib/asyncio/tasks.py)
 Blob: `0b22e28d8e04692bfd7e1611c0230204df49da19`
 Evidence Tier: PRIMARY_IMPLEMENTATION
@@ -36,7 +39,7 @@ Confidence: VERIFIED_FOR_BOUNDED_LIBRARY_SEMANTICS_ONLY
 
 shield wraps the inner future; cancellation of the outer await does not necessarily cancel the inner task. wait_for timeout only concerns its immediate awaited future.
 
-## RAW_SIGNAL_LOG
+## RAW_RELIABILITY_SIGNAL_LOG
 
 Falsifiable expectation: if waiter timeout proves worker cancellation or no later effect, the inner task cannot subsequently finish and append its marker.
 
@@ -71,3 +74,7 @@ No host production, external effect, independent scientific acceptance, or nativ
 
 ## NEXT_HANDOFF
 Second-stage orientation only after exact acceptance and fresh current-main readback; use a distinct control to test explicit cancellation of the inner task.
+
+## Forward structural clarification — 2026-12-31
+
+The originally merged body ([PR #1179](https://github.com/lostlight530/zero-entropy-lab/pull/1179), head `ab7e73ae4244bfbe9afb2f6db052f7d327a360ed`, [original record](https://github.com/lostlight530/zero-entropy-lab/blob/12ba5e73b60c63f4af609bdd29c5860ebfa8fba4/aegis-cortex/2026-12-30-A1-reliability-observe.md) at blob `6fd3a600083f6895e95a7c4460bdba71a84de2c4`) retains its original execution and readback identity. This 2026-12-31 UTC / 2026-12-31 Asia/Shanghai maintenance clarification makes existing evidence fields explicit for the structural checker; no new experiment, original acceptance or changed runtime result is claimed. Historical consumers citing the original blob continue to refer to that version.
