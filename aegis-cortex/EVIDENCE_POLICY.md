@@ -49,7 +49,7 @@ Use:
 
 `VERIFY_MEMORY_TRUE != EVERY_ROW_CRYPTOGRAPHICALLY_VERIFIED`.
 
-A valid HMAC establishes field consistency against the configured key, not external identity, authorization, source truth, or hardened secret management.
+The HMAC comparison establishes consistency of the serialized row payload against the configured key, not external identity, authorization, source truth, or hardened secret management. The fallback is public and cannot establish adversarial integrity; a valid result is not proof of secret-backed verification. The current delimiter-joined encoding maps absent names or descriptions to empty strings and does not independently bind the field boundaries. A stronger integrity guarantee would require an unambiguous versioned encoding and an explicitly managed key. The local API authentication contract is separate from this row-level compatibility check.
 
 ## 4. Host retrieval/reasoning labels are local signals
 
@@ -262,7 +262,9 @@ See `2026-W35-partial-reconciliation.md`.
 
 Formal August A5/A6 remains `OPEN` until the natural monthly lifecycle has actual evidence.
 
-## 16. Active daily and weekly record contract
+<a id="16-active-daily-and-weekly-record-contract"></a>
+
+## 17a. Active daily and weekly record contract
 
 New A1 and A2 records identify evidence class, source identity, claim-specific authority, independent verification, local incident evidence, host applicability, original execution status, current path status, and record provenance.
 

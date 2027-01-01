@@ -4,7 +4,7 @@
 
 现有原件入口
 
-- [2026-09-02--maintenance-record](2026-09-02--maintenance-record.md)
+- [2026-09-02--maintenance-record](2026-09-02--maintenance-record.md)：原件表内相对路径以当时的 [aegis-cortex 固定源码目录](https://github.com/lostlight530/zero-entropy-lab/tree/ebdc2f55c1b472e2ba10c0465f8aeeb076f682d8/aegis-cortex) 为解释基址，迁移后保留旧引用原文；现行入口见 [aegis-cortex](../../aegis-cortex/README.md)，不能用现行文件替代历史证据
 - [2026-09-06--jules-cadence--reconciliation](2026-09-06--jules-cadence--reconciliation.md)
 - [2026-09-06--jules-content-contract--reconciliation](2026-09-06--jules-content-contract--reconciliation.md)
 - [2026-09-10--sep-01-10--cadence-reconciliation](2026-09-10--sep-01-10--cadence-reconciliation.md)
