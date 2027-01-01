@@ -20,7 +20,8 @@ The current `#flow` plate draws the same eight summary phases on separate Zero/K
 - Aegis/ Ballast are protected research/runtime boundaries; the homepage need not link to an Aegis research document from the old history footer
 - Do not rewrite historical numbers, journal/log rows or original snapshot contents to satisfy visual-design edits
 - Chinese visible homepage strings contain no `U+3002` full stop; decimal notation, code paths and preserved archives are unaffected
-- Verify all local anchors, language toggling, historical counts, workflow-source URLs, browser viewport layout and successful Pages deployment before release
+- The existing Pages deploy workflow runs the [stdlib public-surface validator](verify-zero-public-surface.py) before preparing the artifact: eight native selectors, independent SVG lane marks, exact pinned workflow source links, bilingual control/panel labels, default no-JavaScript readability, static selector wiring, local anchors and the retained archive/text-link projection. Run `python3 -B docs/public-surface/verify-zero-public-surface.py` from the repository root before proposing a display edit; changes to the historical baseline need an explicit provenance correction, not a cosmetic update
+- Browser interaction, language toggling at runtime, viewport layout and successful Pages deployment remain separate release checks; the stdlib gate does not execute JavaScript or the native lifecycle
 - Never remove the pre-redesign snapshot, `AGI/**`, protected research directories or data ledgers under a generic "cleanup" label
 
 Prior frontend update: [PR #860](https://github.com/lostlight530/zero-entropy-lab/pull/860)
