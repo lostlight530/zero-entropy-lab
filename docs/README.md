@@ -56,7 +56,7 @@ The historical constitution's directory and formatting language remains in its o
 
 ## Directory ownership and navigation / 目录职责与例外
 
-- [AGI 历史入口](../AGI/README.md) · [原生实现](../src/kernel/README.md) · [历史审计](../historical-audits/INDEX.md) · [测试入口](../tests/README.md) · [GitHub 配置](../.github/README.md)
+- [AGI 历史入口](../AGI/README.md) · [原生实现](../src/kernel/README.md) · [历史审计](../historical-audits/INDEX.md) · [测试入口](../tests/README.md) · [GitHub 配置](../.github/INDEX.md)
 - [实际输入]( ../data/inputs/README.md)、知识账本和报告的叶级机器分区不重复写 README；特别是 current 的递归 Markdown 数量属于生命周期检查对象
 - Phase 01 的固定 MANIFEST 库存、工作流 backups 与 revisions/snapshots 保留原件和既定目录，不进入子层新增说明；真实历史导航由对应 [Phase 01](../AGI/observation-history/phase-01/README.md) 、[工作流](../AGI/workflows/README.md) 及备份与修订入口承载
 - [公开展示维护](public-surface/README.md) 管理实际部署资源，根 HTML 为独立部署，旧 src/assets 已有专属历史入口
