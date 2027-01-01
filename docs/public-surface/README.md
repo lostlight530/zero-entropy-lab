@@ -12,6 +12,8 @@ The old file is an intentional archive, **not a second deployed entrypoint or de
 
 The current workflow-first page presents both independently operated native lifecycles, including the accepted 2026-12-27 Python 3.13 workflow maintenance revision and forward AGI indexes. Source-code maintenance does not create a synthetic workflow version. The original August exhibit remains untouched.
 
+The current `#flow` plate draws the same eight summary phases on separate Zero/Kernel and Welcome/Brain lanes. Selecting either the phase button or a graphical mark reveals the original phase description plus the two revision-pinned YAML line ranges; every entry and link remains visible without JavaScript. The diagram reads corresponding source steps, not a synchronized execution, runtime trace or shared state. Rebuild/ingest and ponder/evolve may share a YAML step; the source links intentionally identify those shared step ranges within each independent host.
+
 ## Maintenance contract
 
 - Source and stage logic are independently scoped to each repository's actual lifecycle YAML, without claiming a shared agent state
