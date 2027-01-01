@@ -53,3 +53,26 @@ The historical constitution's directory and formatting language remains in its o
 - [ChatGPT fourth-anniversary reflection](../CHATGPT_4TH_ANNIVERSARY.md) — one-time dated commemorative research, not a current task
 - [Historical workflow lineage](../AGI/workflows/README.md) — historical source custody, not current runtime instructions
 - The historical Constitution references former `src/scripts/` and `src/styles/` directories; those are not present on current main. Preserve the original document without applying its old paths or filenames to the current data/report contracts.
+
+## Directory ownership and navigation / 目录职责与例外
+
+- [AGI 历史入口](../AGI/README.md) · [原生实现](../src/kernel/README.md) · [历史审计](../historical-audits/INDEX.md) · [测试入口](../tests/README.md) · [GitHub 配置](../.github/README.md)
+- [实际输入]( ../data/inputs/README.md)、知识账本和报告的叶级机器分区不重复写 README；特别是 current 的递归 Markdown 数量属于生命周期检查对象
+- Phase 01 的固定 MANIFEST 库存、工作流 backups 与 revisions/snapshots 保留原件和既定目录，不进入子层新增说明；真实历史导航由对应 [Phase 01](../AGI/observation-history/phase-01/README.md) 、[工作流](../AGI/workflows/README.md) 及备份与修订入口承载
+- [公开展示维护](public-surface/README.md) 管理实际部署资源，根 HTML 为独立部署，旧 src/assets 已有专属历史入口
+- Kernel 五层各自保留直接源码说明，实际知识摄取与原生执行另行验证，不把代码或说明的存在等同运行
+
+本轮新增目录说明均为维护导航，不计作新的科研执行或历史证据
+
+## Native data directory ownership
+
+根目录 `data/*` 由现行 gitignore 保护，仅明确准入的子目录保留，故 data 根说明位于当前文档，不强制添加忽略路径
+
+当前活动数据由原生 Kernel 和既有生命周期产生，导航与实际状态分离
+
+- [inputs](../data/inputs/README.md) 管理当前批准的原始输入、历史归档与来源通知
+- [knowledge](../data/knowledge/README.md) 管理真值账本和索引重建关系
+- [memories](../data/memories/README.md) 管理既有认知报告及原生记忆
+- `data/cortex.db` 是可从账本重建的、Git 忽略的 SQLite 派生索引，不等同原始账本及历史归档
+
+现行写入与接受由 本文件现行资料合同 与 [原生内核](../src/kernel/README.md) 管理，生成对象仅在真实执行/受控纠错时更新，不增加示例数据
