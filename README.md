@@ -25,7 +25,9 @@ Zero dependency is an implementation constraint. It is not a claim that inputs, 
 2. **Protocol (`src/kernel/protocol/`)**: Local protocol experiments, transition declarations, and lifecycle commands.
 3. **Sensory and data inputs (`src/kernel/sensory/`, `data/inputs/`)**: Explicit source profiles, bounded ingestion, and archive handling.
 4. **Reasoning (`src/kernel/cognitive/`)**: Graph-based structural analysis and local heuristics.
-5. **Portal (`index.html`)**: Independent presentation surface.
+5. **Portal (`index.html`)**: Independent presentation surface. The [eight-phase workflow reader](https://lostlight530.github.io/zero-entropy-lab/#flow) draws separate Zero/Kernel and Welcome/Brain lanes, with native selection and pinned YAML step links for each host. Reading selections do not run or combine workflows; all eight phase entries remain readable without JavaScript.
+
+   八阶段阅读图以两条独立泳道定位 Zero Kernel 与 Welcome Brain 的固定 YAML 对应步骤，可用键盘或点击选择；无 JavaScript 时仍展示八阶段与源码入口，不触发或合并两仓工作流
 
 ## Research and Evidence Surfaces
 
