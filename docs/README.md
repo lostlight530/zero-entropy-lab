@@ -73,6 +73,6 @@ The historical constitution's directory and formatting language remains in its o
 - [inputs](../data/inputs/README.md) 管理当前批准的原始输入、历史归档与来源通知
 - [knowledge](../data/knowledge/README.md) 管理真值账本和索引重建关系
 - [memories](../data/memories/README.md) 管理既有认知报告及原生记忆
-- [cortex.db](../data/cortex.db) 是可从账本重建的 SQLite 派生索引，不等同原始账本及历史归档
+- `data/cortex.db` 是可从账本重建的、Git 忽略的 SQLite 派生索引，不等同原始账本及历史归档
 
 现行写入与接受由 本文件现行资料合同 与 [原生内核](../src/kernel/README.md) 管理，生成对象仅在真实执行/受控纠错时更新，不增加示例数据
