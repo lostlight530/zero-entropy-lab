@@ -33,13 +33,13 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 ## 2027 January navigation / 2027 年 1 月接续
 
 - Keep the existing flat Daily and monthly paths under `records/`: Daily `2027-01-DD.md`, monthly view `2027-01.md`; add the evidence only after actual production, not as reserved future files
-- Retain the [December 2026 research view](records/2026-12.md) and [December 31 Daily](records/2026-12-31.md) as a retained evidence baseline without retroactive closure
+- Retain the [December 2026 research view](records/2026-12.md) and [December 31 Daily](records/2026-12-31.md) as original AS_OF evidence; see the separate [post-period documentary settlement](records/2026-12.md#january-1-post-period-documentary-settlement), not retroactive scientific closure
 - The next potential six-day derived interval begins December 31 and extends through January 5, following the retained [Dec25–30 review](audits/2026-12-25--2026-12-30.md); do not create a duplicate or overlapping audit simply because the calendar year changed
 - Special topics continue under `special/` according to their own event and verification dates. [Method](METHOD.md), [Daily template](templates/daily.md) and [monthly template](templates/monthly.md) remain the active contract
 
 ### Evidence retention / 证据保管路径
 
-- Daily records may retain the actual source locator, runnable control, selected machine-readable rows and original stdout in the dated Markdown body, or point to separately retained evidence and producer/verifier files when available. A directory is not an execution denominator.
+- Daily records may retain the actual source locator, runnable control, selected machine-readable rows and original stdout in the dated Markdown body, or point to separately retained evidence and producer/verifier files when available. A directory is not an execution denominator. Retained evidence may be original output, selected captured fields, a verifier receipt, or a bounded counterexample/replay; the owning Daily or correction establishes its class. Producer and verifier scripts under [tools](tools/) are retained when used or needed for a recorded replay/checker change, not as a daily file quota.
 - The [Dec1 deferred-foreign-key JSON](evidence/2026-12-01-deferred-fk.json) is a separately retained original output with its [owning Daily](records/2026-12-01.md) and [producer source](tools/research_deferred_fk_2026_12_01.py). The separate evidence directory is not required to have a new file for every date.
 - The [Jan1 actual control](records/2027-01-01.md) retains its code and raw machine rows in its own body; no duplicate JSON, replay, external occurrence, or independent-verifier credit is implied. Missing original bytes remain explicitly unknown.
 
@@ -49,14 +49,15 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 - 最新 Daily: [2027-01-01｜单行更新成功不证明来源见证唯一](records/2027-01-01.md)
 - 当前月度事实源: [2027-01｜月度索引](records/2027-01.md)
-- 上一月事实源: [2026-12](records/2026-12.md)
+- 上一月事实源: [2026-12](records/2026-12.md)（原 AS_OF 与后验文档结算分列）
+- 修证入口：[Oct28 merge reconciliation](corrections/2026-10-28-azure-copy-merge-reconciliation.md) · [Oct28 post-merge correction](corrections/2026-10-28-azure-copy-postmerge.md) · [Dec09 structural correction](corrections/2026-12-09-structural-contract-round1.md) · [Dec19 local controls](corrections/2026-12-19-local-control-evidence.md)，依照 [METHOD](METHOD.md#separate-maintenance-and-correction-surface) 实际缺陷触发，原执行与修证实际时间分离，新增 Daily、Trial、独立窗口均为零
 
 ### 周期审查与专题 / Cycle reviews and special topics
 
 - 最新派生周期审查: [12/25–12/30](audits/2026-12-25--2026-12-30.md)，[12/19–12/24](audits/2026-12-19--2026-12-24.md)，[12/13–12/18](audits/2026-12-13--2026-12-18.md)，[12/07–12/12](audits/2026-12-07--2026-12-12.md)，不增加执行或研究计数；[W49 基线](audits/2026-11-30--2026-12-06.md)保留
 - 最新特殊专题: [2026-12-30 Runner 配置效果回填与作业分配结算](special/2026-12-30-github-runner-backfill-queue.md)
 - 当前 Special inventory: 35 (historical 30 + 5 independently scoped December public-event mappings, verified 2026-12-31; no new controlled experiment or independent window)
-- 2026 H2 current event-month Special inventory: July 7 / August 7 / September 7 / October 5 / November 4 / December 5. Natural month remains OPEN.
+- 2026 H2 current event-month Special inventory: July 7 / August 7 / September 7 / October 5 / November 4 / December 5. The original AS_OF classification remains OPEN at its own cutoff; the month has since elapsed and its documentary-only settlement is linked above.
 
 
 

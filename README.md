@@ -109,7 +109,7 @@ A DOI is a stable publication identifier. It does not by itself establish scient
 
 ## First observation phase / 第一代观测历史
 
-[Phase 01 accumulated research results and original evidence](AGI/observation-history/phase-01/README.md)
+[Phase 01 accumulated research results and original evidence](AGI/observation-history/phase-01/README.md) · [Historical workflow lineage and retained revisions](AGI/workflows/README.md) — historical custody, distinct from the [active native lifecycle](.github/workflows/nexus-life-cycle.yml)
 
 ---
 © Zero-Entropy Lab | Built for the Edge, Built for the Future

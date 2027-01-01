@@ -47,3 +47,9 @@ The historical constitution's directory and formatting language remains in its o
 | `cleanup_kernel_intermediates` | Cleans only Python tooling caches and bytecode within `src/kernel/` and `tests/`, excluding symlink directories and symlink bytecode targets; it does not directly select ordinary SQLite files, but removes each named cache directory as a whole, including any SQLite file stored inside it. SQLite preservation therefore applies outside those disposable directories; it does not traverse data, independent research or historical archives. See [cleanup tests](../tests/test_kernel_cache_cleanup.py) |
 
 中文：恢复先完整校验活动实体与关系账本，再分批恢复至现有索引，不等于删除索引重建，也不以解析条数替代实际插入条数；清理只针对内核与测试目录中的 Python 缓存和字节码，不直接选中普通 SQLite 文件，但命名缓存目录整棵删除，置于其中的 SQLite 文件不受保留保证，独立科研和历史证据目录不进入清理范围
+
+## Retained and current entry points
+
+- [ChatGPT fourth-anniversary reflection](../CHATGPT_4TH_ANNIVERSARY.md) — one-time dated commemorative research, not a current task
+- [Historical workflow lineage](../AGI/workflows/README.md) — historical source custody, not current runtime instructions
+- The historical Constitution references former `src/scripts/` and `src/styles/` directories; those are not present on current main. Preserve the original document without applying its old paths or filenames to the current data/report contracts.

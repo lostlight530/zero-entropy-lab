@@ -22,3 +22,7 @@ The current workflow-first page presents both independently operated native life
 - Never remove the pre-redesign snapshot, `AGI/**`, protected research directories or data ledgers under a generic "cleanup" label
 
 Prior frontend update: [PR #860](https://github.com/lostlight530/zero-entropy-lab/pull/860)
+
+## Retained predecessor asset
+
+The [old background asset](../../src/assets/background.png) is retained with its [historical homepage reference](https://github.com/lostlight530/zero-entropy-lab/blob/b5ed094ecb3952493c985d574a72b6a2f4f88101/index.html#L40). The current Pages workflow copies the root HTML and does not deploy this predecessor asset. Preserve historical identity; no current dependency or deletion is asserted.
