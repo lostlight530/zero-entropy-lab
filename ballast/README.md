@@ -1101,3 +1101,9 @@ One original bounded local Python/SQLite experiment, 3 scenarios and 11 primitiv
 - December OPEN; twelve dated Daily paths do not mean twelve independent semantic replications. CASE/NOTES promotion NONE
 
 </details>
+
+## Directory-local navigation / 各目录自身说明
+
+[Derived audits](audits/README.rst) · [Corrections](corrections/README.md) · [Retained evidence](evidence/README.md) · [Daily and Monthly records](records/README.md) · [Public-event studies](special/README.rst) · [Templates](templates/README.md) · [Research tools](tools/README.md)
+
+派生周期与专题目录使用 RST 导航，保留现行 Markdown 研究文件名约束；新增说明不是科研执行，不改变原始记录身份或计数
