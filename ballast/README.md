@@ -14,7 +14,12 @@ Ballast 不把命令成功, transport success, terminal state 或 success string
 
 `AGI-scale action integrity` 是下一阶段研究尺度, 不是 AGI capability claim. 它表示未来长期自主 Agent 会跨越更长时间, 更多工具, 更多 authority domain 与更多 delegated action, 因而需要比普通 retry 更严格的 execution proof.
 
-## Current structural view — 2027-01-02 AS_OF
+## Current structural view — 2027-01-03 AS_OF
+
+- [Latest Daily](records/2027-01-03.md) — 零变更回执不能证明重复请求等价; actual SUBSTITUTE, January OPEN
+- [January partial research view](records/2027-01.md) — three actual date units, no independent replication
+
+## Prior structural view — 2027-01-02 AS_OF
 
 - [Latest Daily](records/2027-01-02.md) — 单目标排序提交不能证明优先级见证唯一
 - [January partial research view](records/2027-01.md) — two actual SUBSTITUTE Daily units, 6 + 9 bounded SQLite controls, no independent replication, January OPEN
