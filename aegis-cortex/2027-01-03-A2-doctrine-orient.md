@@ -69,6 +69,9 @@ END 2027-01-02T16:06:55.277580+00:00
 ## NO_DECISION_SECTION
 Both tasks return normally, but the cancellation count remains one in the no-clear case and zero when explicitly cleared. Count is not terminal status; external effects or authority untested.
 
+Local Applicability: RESEARCH_ONLY_NOT_TESTED_ON_HOST
+Remaining Uncertainty: real external effect, authorization, distributed recovery and retry safety not established.
+
 ## NEXT_HANDOFF
 Record child identity, current request count and terminal state independently.
 
