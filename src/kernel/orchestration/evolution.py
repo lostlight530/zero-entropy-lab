@@ -117,11 +117,21 @@ class Evolver:
             f.write("\n".join(content))
         logging.info(f"Cognitive Report generated: {filename}")
 
+    @staticmethod
+    def _is_loose_input(path):
+        # Root-level navigation and the ingestion contract are not source inputs.
+        return (
+            path.is_file()
+            and path.name.endswith(".md")
+            and not path.name.startswith(".")
+            and path.name not in {"README.md", "ARCHIVE_AND_HARVESTER.md"}
+        )
+
     def _scan_inputs(self):
         files = []
         if self.inputs_path.exists():
             for f in self.inputs_path.iterdir():
-                if f.is_file() and f.name.endswith(".md") and not f.name.startswith('.') and f.name != "ARCHIVE_AND_HARVESTER.md":
+                if self._is_loose_input(f):
                     files.append(f)
         return files
 
@@ -141,12 +151,7 @@ class Evolver:
         archive_dir.mkdir(parents=True, exist_ok=True)
 
         for f in self.inputs_path.iterdir():
-            if (
-                f.is_file()
-                and f.name.endswith(".md")
-                and not f.name.startswith(".")
-                and f.name != "ARCHIVE_AND_HARVESTER.md"
-            ):
+            if self._is_loose_input(f):
                 self._move_to_archive(f, archive_dir / f.name)
 
     def _analyze_file_content(self, filepath):
