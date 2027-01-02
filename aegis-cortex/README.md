@@ -79,3 +79,10 @@ Current file presence cannot prove earlier execution. Later success cannot erase
 The host repository has its own software DOI and publication metadata at the repository root. That DOI identifies the archived repository publication; it is not external reliability evidence, local incident evidence, or independent scientific corroboration for Aegis claims.
 
 For the current repository-wide entry point, see [`../README.md`](../README.md). For Aegis semantics, start with [`EVIDENCE_POLICY.md`](./EVIDENCE_POLICY.md).
+
+
+## 2027-01-03 post-period documentary settlement / 12 月后验文档对账
+
+The December Shanghai calendar elapsed at 2027-01-01T00:00:00+08:00; calendar status is CLOSED. The original [A5](2026-12-A5-drift-reflect.md) and [A6](2026-12-A6-aegis-memorize.md) remain unchanged at their original December 31 AS_OF cutoff: OPEN and maintenance PARTIAL. Current documentary readback on January 3 Shanghai compares their retained matrix with fixed [main `4c4b945a5d8dbe6e0a38abe1e928a1a83487aee1`](https://github.com/lostlight530/zero-entropy-lab/commit/4c4b945a5d8dbe6e0a38abe1e928a1a83487aee1): 62/62 December dated Daily path/blob identities and 10/10 intersecting W49–W53 Weekly identities match the original reflection. The original reflection blob is `501918117167d51707bc11cd199615632c185a0d`; the memory blob is `52484b837b88139d41953a8fb36f48006513b68b`. This is inventory identity reconciliation, not new source execution or a complete quality re-evaluation.
+
+Monthly maintenance remains PARTIAL; Dec21 A2 dependency not met and Dec26 original A1/A2 unknown, W50 DEGRADED, original no-decision and unresolved authorization/effect/independent verification are preserved. W53 retains the full Dec28–Jan03 week and remains OPEN at this actual January 3 partial-day read; no claim of weekly closure, new durable promotion, or host memory/contract change. The January 3 async cancellation fixtures revisit related historical questions and do not add independent publisher or scientific replication credit. No missing historical observation is backfilled.
