@@ -380,16 +380,16 @@
     "huggingface/pytorch-image-models": {
       "documents": {
         "README.md": {
-          "blob_sha": "eb9dddaadb6b3ee9545ec8a1182f2169525c3fc1",
-          "commit_sha": "9b7c6b6ce9308896983d5b5191b98f6001d31dac",
-          "content_hash": "f199f1455a7bd56c18dcc206009fc01d4daf06c326fffadb6dd361ba8bf627a1",
+          "blob_sha": "f6e9445daa9128d4e84b0eaa014e508bb7460f57",
+          "commit_sha": "6c1f717c88c9852b61fb08963adabe23cb2b08ca",
+          "content_hash": "56f2b8121509f92a3d0d5d9df2abb58adba76d4961e555464e19264e36867b83",
           "entity_id": "external_doc_huggingface_pytorch_image_models_readme_md",
-          "observed_blob_sha": "eb9dddaadb6b3ee9545ec8a1182f2169525c3fc1",
-          "observed_commit_sha": "9b7c6b6ce9308896983d5b5191b98f6001d31dac",
-          "observed_tree_sha": "8d0310026120480eb3534d6b9b8bad63dc0d9683",
-          "output": "current/vision-architectures/huggingface_pytorch_image_models/README.md__eb9dddaadb6b__9b7c6b6ce930.md",
-          "sha": "eb9dddaadb6b3ee9545ec8a1182f2169525c3fc1",
-          "tree_sha": "8d0310026120480eb3534d6b9b8bad63dc0d9683"
+          "observed_blob_sha": "f6e9445daa9128d4e84b0eaa014e508bb7460f57",
+          "observed_commit_sha": "6c1f717c88c9852b61fb08963adabe23cb2b08ca",
+          "observed_tree_sha": "a25336e20d79f1befd80fce24651cd373a4b0363",
+          "output": "current/vision-architectures/huggingface_pytorch_image_models/README.md__f6e9445daa91__6c1f717c88c9.md",
+          "sha": "f6e9445daa9128d4e84b0eaa014e508bb7460f57",
+          "tree_sha": "a25336e20d79f1befd80fce24651cd373a4b0363"
         },
         "timm/models/resnet.py": {
           "blob_sha": "bc679baf48751cb330444563fc26020b066e8e70",
@@ -416,7 +416,7 @@
           "tree_sha": "e556787f8ef4e0a5841562b4c2506d9624a7943f"
         }
       },
-      "last_checked_at": "2027-01-01T02:18:22.873735+00:00"
+      "last_checked_at": "2027-01-02T02:18:52.838377+00:00"
     },
     "keras-team/keras": {
       "documents": {
