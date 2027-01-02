@@ -1,0 +1,281 @@
+# Independent A2 — zero-entropy-lab — 2027-01-03
+
+## Identity, actual cut and dependency
+
+- Actual fresh main 4d731691ceef84dc944b464b3050d3cad9223196, tree 494bfd4fa9110f266bb1a10f12dcd5cc2198adc7, 2749 tracked blobs, untruncated; acquisition completed 2027-01-02T16:10:46.176Z UTC, natural month OPEN and W53 not yet closed.
+- Independent A1 #1226 accepted merge 45e0093f70712f9e84f593411c8dc5edf504a6fe, head ca3a8caf3c53b5aabfd6e96964a4792e07cb8380, exact A1 blob 5037a05fedc4e0700ca3058ab6c4f3ed076b33ec, actual merge time 2027-01-02T16:05:40Z. Candidate A1 body verified exact after accepted merge before this fresh read. Original additions 300.
+- Separate native/manual actual accepted PR identities: #1227 head cb6252e018d49b5d4baf549c3878eae0a7b4cd73 merge 2f806b88f09196309fcf89aae558f02fd36acb6b; #1228 head 890d2da3bd99021f88705592f6a2939d56f16f7a merge f469f50511c8e9dac174a00725227abe5cb12051; #1229 head 90009dd1de134dc7d8988b58f9bc096ba5993815 merge 4d731691ceef84dc944b464b3050d3cad9223196. Direct main readback and PR gate checks observed; not original scheduled-run provenance.
+- Nine actual dated primary records Jan1–3 present, nine full bodies read; six native Cortex observation/orientation documents, three manual research Daily documents. No duplicate same-day task counting. Each bounded substitute; independent external verification not claimed.
+- Latest prior scheduled lifecycle run 53234824114 success, 2/2 jobs, actual Jan2. Jan3 native schedule not due at this early partial cutoff. No re-run or scheduler changes.
+
+## Current month primary relationship register
+
+- [aegis-cortex/2027-01-01-A1-reliability-observe.md](https://github.com/lostlight530/zero-entropy-lab/blob/4d731691ceef84dc944b464b3050d3cad9223196/aegis-cortex/2027-01-01-A1-reliability-observe.md) — `6dbf375b2c8dd2a493aee1c5debd2c7454cffb27`, 4354 bytes, FULL_BODY_READ, A1 — 2027-01-01 / Wait timeout and pending-task continuation; bounded substitute; unique path not independent source.
+- [aegis-cortex/2027-01-01-A2-doctrine-orient.md](https://github.com/lostlight530/zero-entropy-lab/blob/4d731691ceef84dc944b464b3050d3cad9223196/aegis-cortex/2027-01-01-A2-doctrine-orient.md) — `35924ebcee89f08427f320babfdfbb4fb06292ce`, 5018 bytes, FULL_BODY_READ, A2 — 2027-01-01 / Deadline wrapper and shielded worker terminal divergence; bounded substitute; unique path not independent source.
+- [aegis-cortex/2027-01-02-A1-reliability-observe.md](https://github.com/lostlight530/zero-entropy-lab/blob/4d731691ceef84dc944b464b3050d3cad9223196/aegis-cortex/2027-01-02-A1-reliability-observe.md) — `73a0e9ae6ddbd43c8570115455938fbb38e90044`, 5040 bytes, FULL_BODY_READ, A1 — 2027-01-02 / Aggregate failure versus sibling terminal state; bounded substitute; unique path not independent source.
+- [aegis-cortex/2027-01-02-A2-doctrine-orient.md](https://github.com/lostlight530/zero-entropy-lab/blob/4d731691ceef84dc944b464b3050d3cad9223196/aegis-cortex/2027-01-02-A2-doctrine-orient.md) — `b0de9afaeade81be871720a68e22931ad530bd0f`, 5547 bytes, FULL_BODY_READ, A2 — 2027-01-02 / Cancellation before aggregate completion versus after failure; bounded substitute; unique path not independent source.
+- [aegis-cortex/2027-01-03-A1-reliability-observe.md](https://github.com/lostlight530/zero-entropy-lab/blob/4d731691ceef84dc944b464b3050d3cad9223196/aegis-cortex/2027-01-03-A1-reliability-observe.md) — `6bc7d1d15e909acc94b3fa0945e8f36d5ec05442`, 4089 bytes, FULL_BODY_READ, A1 — 2027-01-03 / Cancellation request versus terminal cancellation; bounded substitute; unique path not independent source.
+- [aegis-cortex/2027-01-03-A2-doctrine-orient.md](https://github.com/lostlight530/zero-entropy-lab/blob/4d731691ceef84dc944b464b3050d3cad9223196/aegis-cortex/2027-01-03-A2-doctrine-orient.md) — `b6856eaa4884251f17226bbf0aaeccfc76168544`, 3572 bytes, FULL_BODY_READ, A2 — 2027-01-03 / Cancellation count and terminal state diverge; bounded substitute; unique path not independent source.
+- [ballast/records/2027-01-01.md](https://github.com/lostlight530/zero-entropy-lab/blob/4d731691ceef84dc944b464b3050d3cad9223196/ballast/records/2027-01-01.md) — `7d7d9a49d831d36c332f942eb2e6e995d6dbf150`, 7268 bytes, FULL_BODY_READ, 2027-01-01｜单行更新成功不证明来源见证唯一; bounded substitute; unique path not independent source.
+- [ballast/records/2027-01-02.md](https://github.com/lostlight530/zero-entropy-lab/blob/4d731691ceef84dc944b464b3050d3cad9223196/ballast/records/2027-01-02.md) — `471fa9805087aab8897327c01ceaf9e57a63c03d`, 8769 bytes, FULL_BODY_READ, 2027-01-02｜单目标排序提交不能证明优先级见证唯一; bounded substitute; unique path not independent source.
+- [ballast/records/2027-01-03.md](https://github.com/lostlight530/zero-entropy-lab/blob/4d731691ceef84dc944b464b3050d3cad9223196/ballast/records/2027-01-03.md) — `e86117922b11c3bd662aa90632ddd03b08b8bf1d`, 4892 bytes, FULL_BODY_READ, 2027-01-03｜零变更回执不能证明重复请求等价; bounded substitute; unique path not independent source.
+
+## Cross-record relationships
+
+- Native async controls progressively separate wait timeout / shielded worker (Jan1), failed aggregate and worker terminal state (Jan2), and cancellation request count versus terminal outcome (Jan3). Same CPython lineage, distinct actual fixtures. Ballast separates unique source witness, priority tie selection and ignored mutation versus exact receipt content. Same SQLite dialect, distinct question.
+- Same-day downstream controls completed only after upstream main readback; current independent aggregation does not rerun them. No external deployment, verified real authority, independent execution replay, or new scientific acceptance.
+
+## Prior custody identity comparisons
+
+- `ballast/records/2027-01-01.md` — `7d7d9a49d831d36c332f942eb2e6e995d6dbf150` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2027-01-01-A1-reliability-observe.md` — `6dbf375b2c8dd2a493aee1c5debd2c7454cffb27` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2027-01-01-A2-doctrine-orient.md` — `35924ebcee89f08427f320babfdfbb4fb06292ce` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2027-01.md` — `9728547d2a958fa92896320cce2726cebe157ec2` → `895711c2304aef78e8ef261337b0979d08730ebf`; both source bodies read (3117/3407 chars); updated navigation and dated research index, not independent execution.
+- `historical-audits/2027-01/2027-01-01-a1-source-content-review.md` — `855f523a5305b8a1d426be5e69c848f90d1b5073` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2027-01/README.md` — `b8d379334f43ae755b2cc395dcb8748a7c4c38f3` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-11-A5-drift-reflect.md` — `01bcfb36e50a210e8ed06cddb2a4046da1875a64` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-11-A6-aegis-memorize.md` — `5c1334e2452afde19f9b01f55901d0f9890d3db1` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-01-A1-reliability-observe.md` — `93ebd77d27bf1b6fea82736497184411034555d9` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-01-A2-doctrine-orient.md` — `dad521be52e2df8a07292b17b2d87cb893454bd4` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-02-A1-reliability-observe.md` — `1397b76a5e88bcff34f935707577b2dfa4c8c6dc` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-02-A2-doctrine-orient.md` — `7450a8854e9d9014d45f1e1abcc212a39c02de43` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-03-A1-reliability-observe.md` — `d056e52e754add740e40ba1c9e154f38f525f855` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-03-A2-doctrine-orient.md` — `e03f5ec3ad09edd29cac880eacdcad540e301d75` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-04-A1-reliability-observe.md` — `e20a0780548314a5d06d7dc1c5123dbbe5c83d06` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-04-A2-doctrine-orient.md` — `ddcd8312ad084156c8445852caa5ed2044636193` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-05-A1-reliability-observe.md` — `9d7640058e190badcbf0ee8c9469b805b6e2958e` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-05-A2-doctrine-orient.md` — `a361f8fed25f79137ea3cba9ac213d72c86f94f6` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-06-A1-reliability-observe.md` — `26326faa8553da0b1dc7f61c6ffbd7e95c46b011` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-06-A2-doctrine-orient.md` — `9c1b9281867094d59cdf1bb0dd9ec0b3d4222702` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-07-A1-reliability-observe.md` — `9a202ef70bc20c2e9e199bd24346f3c32250ffff` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-07-A2-doctrine-orient.md` — `ddd3cf290df61be3c04b33ac896d1aeaa5ecaec8` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-08-A1-reliability-observe.md` — `8f59cc3b1a9a8dda634e08f27af088381e4a25dd` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-08-A2-doctrine-orient.md` — `0890b676b135ed643f49aa9ff36924ad80e0694f` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-09-A1-reliability-observe.md` — `c4aa7139546d9084ad417cff07cfb1558865c53d` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-09-A2-doctrine-orient.md` — `6896b556356730c0fa01cc3bab52b478ee4018a6` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-10-A1-reliability-observe.md` — `f277527080ecdcc7c7013a70602cf87bef67a0a2` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-10-A2-doctrine-orient.md` — `3211450376e16afb9719748e7d61eb90349c0de0` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-11-A1-reliability-observe.md` — `651c50eb56cc8e8972e56b1047a9d894252f4b83` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-11-A2-doctrine-orient.md` — `7744279e375aad9477c930a989a7a8edb790f36e` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-12-A1-reliability-observe.md` — `eba9a42be11bf77293bbe24316de9a32f0626b29` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-12-A2-doctrine-orient.md` — `357e904aafa5c0d661db0da1a14af9bbeff534d3` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-13-A1-reliability-observe.md` — `b3ede1fbb2c692b4ad1b5cf51da50cdd3ff62a1d` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-13-A2-doctrine-orient.md` — `7c3751b945bc2e683cbbd2d73512bd55ea39e1d4` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-14-A1-reliability-observe.md` — `dd758243eb155cac9f4a9ebc85f77e45c371c353` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-14-A2-doctrine-orient.md` — `6f1d3ec0ec77b2e9f345312171175a4fef584cd1` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-15-A1-reliability-observe.md` — `f3278adbc7b71fa260e56a3d50e9172a2af34f00` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-15-A2-doctrine-orient.md` — `7d4022317ece0a4a13c41e84bc44355c84ce8371` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-16-A1-reliability-observe.md` — `2eafde08090b92981d30aa7fd5579410377a091d` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-16-A2-doctrine-orient.md` — `f40c6907b2c78ed2f740e02616c9f8945d8ae14e` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-17-A1-reliability-observe.md` — `fd0cfb050336b84d09758244c69034fc3174b0d5` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-17-A2-doctrine-orient.md` — `026c298a876f9bbc3b5c9222097f90e0bc0e578d` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-18-A1-reliability-observe.md` — `ca53a679ec618d41c7c293bc20b73dd5eec54ed6` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-18-A2-doctrine-orient.md` — `9079310b9316196e9d270e7dfac228ab22ecbc81` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-19-A1-reliability-observe.md` — `7ae8e45fcdd851f49aae450860d516ad070374d5` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-19-A2-doctrine-orient.md` — `45da113f3fabb7d304b882fffaa960682ebfb03b` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-20-A1-reliability-observe.md` — `d14781a891cb9bf78d0ca61791c1df22be8fe6ac` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-20-A2-doctrine-orient.md` — `efd31cdb5ab272ce1d75bce01645eef45ee1b22a` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-21-A1-reliability-observe.md` — `929e5920f369f7c181a839ccb07eb3feed287ea4` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-21-A2-doctrine-orient.md` — `c60189d465fd5d8a1d4e34b1e4ee51ab08949c24` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-22-A1-reliability-observe.md` — `00f625edc23a2d636762223716d52dba8e4f56b8` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-22-A2-doctrine-orient.md` — `e20367356d3dbe37fa4b9aa155978072ba5491e7` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-23-A1-reliability-observe.md` — `e1c33ddd8b1f3a79548ca82a6f8de43beeb6f2a7` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-23-A2-doctrine-orient.md` — `3f8137a817acfd261b7259a870c5f2b4d89017f9` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-24-A1-reliability-observe.md` — `aed006392cf2feca0e8d5597a996aeae8ff48cd2` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-24-A2-doctrine-orient.md` — `ea929e59fd8989dcd0ce5b45e16075ddb3f95c41` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-25-A1-reliability-observe.md` — `0940609ff2771045543d82dafae93d2696aa87e4` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-25-A2-doctrine-orient.md` — `e08f40f84de5a73f25eb83c425ffc8825423c7cf` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-26-A1-reliability-observe.md` — `21d8d8bd45d1a8865a0278a75a5556f273b40ef6` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-26-A2-doctrine-orient.md` — `ea56f20d1f4508035f55207deb9d4fc56a841c9d` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-27-A1-reliability-observe.md` — `eff3170424c04b5af55d7149d3bc5173186efd61` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-27-A2-doctrine-orient.md` — `168dbcfcd0bb82e7631fc343646f93a345669365` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-28-A1-reliability-observe.md` — `36098516daf613c655268dddcddd4790d85bccd9` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-28-A2-doctrine-orient.md` — `12433d48f3c861d039ffc6b92e5a543eb97d69dc` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-29-A1-reliability-observe.md` — `32210c45336062508034e76bb9c0deb41a34fa45` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-29-A2-doctrine-orient.md` — `743ad08f2d7712bc5b2981bbe55fe12d71f7779a` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-W49-A3-discipline-decide.md` — `ac3532366aef9b1c1d85029b6dfc24a70b79f6cc` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-W49-A4-protocol-act.md` — `d68b40ca2781a92789bc49b9b2999ad276387388` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-W50-A3-discipline-decide.md` — `cadd83a5a8b7ef9a6836f10d30a8909281803b95` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-W50-A4-protocol-act.md` — `1064ca9f26e40924b1adc9292d4df53920983e9f` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-W51-A3-discipline-decide.md` — `9ae07002a52752d39642d84e9c963001463f3505` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-W51-A4-protocol-act.md` — `e02280628fd0d0a0e6482ea712d870d7badf7f43` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-W52-A3-discipline-decide.md` — `cfa72fcb84169c174f91795f913929230c596ab6` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-W52-A4-protocol-act.md` — `dbf0de2bce3b20e1ec893b2c17dfaae976d8d0b1` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/EVIDENCE_POLICY.md` — `01b1b023006de0b9a7c6e44862b46f993d4a5a1e` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/README.md` — `3b5496f1e0767e423564691a95b887d57dd2aa37` → `11028b4066db3c6045565ade72f3a2659983adeb`; both source bodies read (5880/6089 chars); updated navigation and dated research index, not independent execution.
+- `AGI/observation-history/phase-01/MANIFEST.json` — `1625a0b6dc3a973c5a31da0d1914945217f6cb23` unchanged; prior interpretation inherited, not re-executed.
+- `AGI/observation-history/phase-01/README.md` — `42f52af092fa7852f6a18864cb8d926029d96b33` unchanged; prior interpretation inherited, not re-executed.
+- `AGI/observation-history/phase-01/results/memory/daily-cognitive-report.md` — `c7fb028fd58814c0e27d8c28f1dfd0d587ee728d` unchanged; prior interpretation inherited, not re-executed.
+- `AGI/workflows/revisions/snapshots/nexus-life-cycle/2026-12-27-d50d88973406/nexus-life-cycle.yml` — `f6cb3bab9eaeaeee2f19317374931abcee92b22f` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/audits/2026-11-30--2026-12-06.md` — `c5f5182b678eaa47de394adf9d861d7b5484db56` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/audits/2026-12-07--2026-12-12.md` — `e46956203dcc4acc1b2a40b9638f1e1d0b6351cd` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/audits/2026-12-13--2026-12-18.md` — `0162230ab96ce376e9e25c538488690d5476620f` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/audits/2026-12-19--2026-12-24.md` — `6d41f6a33e106912530a7a39bb07bc7a11d11153` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/CASES.md` — `62aa7b58748f33fadad6fd9ad7328ea097d34d82` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/corrections/2026-12-09-structural-contract-round1.md` — `99bc7296351e1eafd0c43435b2aadea6005d028a` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/corrections/2026-12-19-local-control-evidence.md` — `39028ddd9d81f48b112892b89792aa56717a9b27` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/evidence/2026-12-01-deferred-fk.json` — `cd1e51e93dc0bf4c6e964151d54a04357a61adc8` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/METHOD.md` — `82c480b19f3c5c385da4d642f60842ec1c53a210` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/NOTES.md` — `904ad7454fca65339f26902ea8b229ef19f2e173` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/README.md` — `d812d22e547410cc4aa2b18a3ffeda2d15403ae0` → `40d6e991f4cbaff3a279e88152c63c4f5bdfc5ef`; both source bodies read (74644/74889 chars); updated navigation and dated research index, not independent execution.
+- `ballast/records/2026-12-01.md` — `818bd83ef07f9aa04a6d75f7ef739e0ca8985f41` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-02.md` — `d8e3a3ee84bb14784a52ac55a2e7223fd6b388d4` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-03.md` — `a3d69871375af0c7d6a5273691a6ec47e5f4fdac` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-04.md` — `0f53e97f639967a621dbf79c910091360d886e7b` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-05.md` — `d6ae863795f0352429edf2435fe5ce65893e8bfd` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-06.md` — `b5269732916db153b74e3eebe54c323b0fad631f` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-07.md` — `7e23758fe214a0fb3dcd918c77a05799cf4f433f` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-08.md` — `66ac7d7a498ef067c471b0990f47edb4b3d91885` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-09.md` — `9ca2e28482f94337d442f86133f2564beaaad7b7` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-10.md` — `7fdd7dfb63e4acd7baa6c460d119e72c3392f1a6` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-11.md` — `ed29ea30d13ab268d2584aba095be11d821d99dc` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-12.md` — `3c1cf3c4cd389238446885dc1f1f9716a1e8befa` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-13.md` — `715c6151673a48c1f1d970e46c978df0890632a8` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-14.md` — `2eaf6b86acd0ca8517f2df83a4a340b3c025f103` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-15.md` — `4c41fb79c622ab63fb4e33d40410af9a8ceee4f1` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-16.md` — `a85b34f266b54f33d4418c367ec3bcefb76f04e7` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-17.md` — `99bec46e62626b3e1061d79f89b6a6479dfbb417` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-18.md` — `3bd6550b95b18a57981a24fa6d10097ef9aa8be3` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-19.md` — `4adc2c8a6f603c9f539b53392158dffa1842b12a` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-20.md` — `ce6eb4da06d9e94131cff7840d7dd7526a9fc460` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-21.md` — `15d05bbf381589a4d38acfd8d3e7590ee2f11ded` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-22.md` — `3bfe3bff9ddb8d79ef1588eb063216de9ec77ae5` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-23.md` — `05c14701691b24dbc2a7ce2c15ba85669cdb2123` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-24.md` — `20d51c62b69ec83d6d51092d7aab88446f492006` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-25.md` — `209cac24b4a8c9912e572f590f8b0b1644d3f940` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-26.md` — `d242d6a15cd27c27534b8c965ca9f432511726cf` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-27.md` — `dc8ac82a85001ac1e940034ebd80d93bdf2d92c7` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-28.md` — `8f62bd54fb8019a07a34b0a47fde4180fd626695` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-29.md` — `997c88289503cd69178e48048d57eede06407f75` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12.md` — `460ae541849eb7b5dcbf1cd4134649cfadb7ef53` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/tools/blocked_approval_controls_2026_12_10.py` — `45fa2eaefce39b67938e8f04ba867971d2b12082` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/tools/cancellation_controls_2026_12_11.py` — `1ef715dda1202b1bf206adb7da24846d7b8db393` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/tools/path_identity_controls_2026_12_12.py` — `e1634bf6f0c563841cd9068c7ea780e2570a2705` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/tools/research_deferred_fk_2026_12_01.py` — `68b47712e55d45af725ad7fdc1125cca796cc70f` unchanged; prior interpretation inherited, not re-executed.
+- `data/inputs/source_profiles.json` — `713400c341e3f08ecc6a048d58f1ca31aa78ae19` unchanged; prior interpretation inherited, not re-executed.
+- `data/memories/20261201-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261202-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261203-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261204-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261205-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261206-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261207-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261208-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261209-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261210-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261211-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261212-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261213-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261214-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261215-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261216-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261217-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261218-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261219-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261220-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261221-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261222-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261223-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261224-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261225-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261226-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261227-cognitive-report.md` — Absent direct path at prior/current cuts; inherited archive custody only, no new replay.
+- `data/memories/20261228-cognitive-report.md` — `6f4de28b9df91d3de9cf77a5798671569fefb9a6` unchanged; prior interpretation inherited, not re-executed.
+- `data/memories/MISSION_ACTIVE.md` — `bf0893e46455e8ae819f7caffae0009242cea245` unchanged; prior interpretation inherited, not re-executed.
+- `governance/independent-gpt/README.md` — `b679cf4c71ad343db73bbdf26294818afb85f3e5` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-01-a1-month-start-source-custody.md` — `9a03c4014503e3fed62f00cf00ce42b16127ad07` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-01-a2-month-start-relations-preview.md` — `8414796573e3329cd52fafaf7e3418bc0dc81352` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-02-a1-source-content-review.md` — `58a1da6d8f72b3ca49a08fee71b39a1f0741aa9f` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-02-a2-month-relations-preview.md` — `6f2b80df88a5582cd45fef3d5c81cc86b108c3fe` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-03-a1-source-content-review.md` — `43dfcb57765818f34391ac9db50b34bd3773ecb9` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-03-a2-month-relations.md` — `f1c4ac0dfa604e6c7b78ef2157380487e14a74f8` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-04-a1-source-content-review.md` — `d5734aefc12b1aee6e094c3eb065c0c5b434a716` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-04-a2-month-content-review.md` — `d3c3b582414b5079fa608a5782434e0f9f5856c0` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-05-a1-source-content-review.md` — `a9ee5e2c3c439987c4cb748f88addfd62d4d5f87` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-05-a2-month-content-review.md` — `b2f621798d873dd57d1a3d2d38de9c023e8d8e17` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-06-a1-source-content-review.md` — `8d08a880dc9c4bfd10f08fd6b96e1a37561ee267` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-06-a2-month-content-review.md` — `972b17728e617f5baaf2f2de4b4c61418e92f861` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-07-a1-source-content-review.md` — `869459989016d0952917fe0930c1275cd939f504` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-07-a2-month-content-review.md` — `672a18d66e1ff07755bc764c062a84b0abb23bf9` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-07-d7-periodic-as-of.md` — `f35572d476cc856da348c8ce3fc9ea4d08ce07d8` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-08-a1-source-content-review.md` — `a5bc0531c907daa48ec3c11455000a8c5d880ad5` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-08-a2-month-content-review.md` — `90fea1379d468dd40a5457ca59b4a70996408f9b` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-09-a1-source-content-review.md` — `d3325dfeefe49b20dd6f85438e519a2bf675c61f` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-09-a2-month-content-review.md` — `43fcd9a757056777c023faf0779c041c684f0a9f` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-10-a1-source-content-review.md` — `f29ee6e806b29d7f2ddd1cf130528f427f76aceb` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-10-a2-month-content-review.md` — `a768cc9e7eca3631b3bd6ba3e44bc88d76ecb2e7` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-10-d10-periodic-as-of.md` — `83af7150109a8cbfdec2214b4edc198b701796c4` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-11-a1-source-content-review.md` — `f04619e86c1640356b76a3d0e578cefd2bd5f0eb` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-11-a2-month-content-review.md` — `1ee9ed3bb20951f2281101e65ba475047159c224` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-12-a1-source-content-review.md` — `42bfa167ff6a68706b897f22c794a34bb3517b47` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-12-a2-month-content-review.md` — `87f034596408ad5610551c2e48ee8c21329d65ab` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-13-a1-source-content-review.md` — `6387f7c38608c301deae91f0b119b99bd82f409b` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-13-a2-month-content-review.md` — `1af1778a65b5648954b9b623e41a501985ddfa2c` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-14-a1-source-content-review.md` — `d29ec7a628649c6f93aa5ce9e70d33812cb7656d` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-14-a2-month-content-review.md` — `3f29677db1dbc3abc721f18db45e6fdd449e4f52` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-15-a1-source-content-review.md` — `796a7f38c256813434b9475ea76bc6078c2987ab` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-15-a2-month-content-review.md` — `cf3f62119dab1bb8097798de94f72354a3e0cd6d` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-15-d14-dec01-14-pattern-review.md` — `bc78b93795cb579d458354ab5ab05a930e6d6986` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-16-a1-source-content-review.md` — `af9dfe67428cddc8737ea4eaec79fd6efd85ce5c` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-16-a2-month-content-review.md` — `9627b5dcd26c1674f23603ce9067358280fedd38` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-17-a1-source-content-review.md` — `431277bb6ca7e4e8bbea04062c833b1fb12d3513` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-17-a2-month-content-review.md` — `22f2bcb28a4410bf0070896486f7895687ad12fa` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-18-a1-source-content-review.md` — `57b0a334e254eb26d61576f550336e5807f6a462` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-18-a2-month-content-review.md` — `372b9030e0c1bc2fbd02436ad49fb7713ba058ab` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-19-a1-source-content-review.md` — `375a8e54a14e477661d5d11dc25974dbb1c46a61` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-19-a2-month-content-review.md` — `7c2233117aa9bcdec763383eb1571e8340502b51` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-20-a1-source-content-review.md` — `5a089277ebea15bfb3eae2f8e4c0899a304e1182` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-20-a2-month-content-review.md` — `cbbf2c07d5f95b65c5172afa36ba2b4070d481c2` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-20-d20-periodic-as-of.md` — `6859c6b66a57722527b535a6616f4814a409007e` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-21-a1-source-content-review.md` — `671cfc51c980125be9a7df3c5efa2bd2a49237b0` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-21-a2-month-content-review.md` — `728d172f2c3c85e1ceab8134b91988ede0ac65f0` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-22-a1-source-content-review.md` — `a0b5083d3cd88567bd49c8d7b6e1872c5dbf9183` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-22-a2-month-content-review.md` — `a4bd3003b1214fe7cf596a2da46360941d893b5a` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-23-a1-source-content-review.md` — `e642757ba00b61ca5d97471cc3c8c6a07dff111b` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-23-a2-month-content-review.md` — `9deed61233f829ff77f662a55fea78b4af24d000` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-24-a1-source-content-review.md` — `84bc26b3b60984b835bf0a7dd5c023df79956677` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-24-a2-month-content-review.md` — `92a3fd145d3488c8c2df86708b33cdb35b6d2720` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-25-a1-source-content-review.md` — `38549fc66f05464a537b274cf5a6e743ca0fb8ba` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-25-a2-month-content-review.md` — `67e5df2fa290635a3edc0d15abbb56e0814c7232` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-26-a1-source-content-review.md` — `f64e66f44f759ddb0997c3fba0d07c66ac1e4643` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-26-a2-month-content-review.md` — `4a99e6751410540b21fb0391088f8b542ab5d139` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-27-a1-source-content-review.md` — `dab090d598abce94e9c12295c30eea5bc9339d9b` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-27-a2-month-content-review.md` — `57226aada3379f4c4227eb09492bb5baf925ab5e` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-28-a1-source-content-review.md` — `210ee9c76ce16be33d097e5e40d90054a7145f32` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-28-a2-month-content-review.md` — `94390f61367fd55ae4ce2cde4e9d10e96fd2cb0c` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-28-d28-periodic-as-of.md` — `9e14e4cfa0de23264c654d2214de00a9cdb0f411` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-29-a1-source-content-review.md` — `8b5e3299ea3d4a2d7f9a7e7732dd35b54754fd26` unchanged; prior interpretation inherited, not re-executed.
+- `OPEN_RESEARCH.md` — `e3ab06a77b927387d6c22009578fc14e7eaf58d8` unchanged; prior interpretation inherited, not re-executed.
+- `README.md` — `fd5f18379ace790a4b91801ec47911ea879684ae` unchanged; prior interpretation inherited, not re-executed.
+- `RELEASE_POLICY.md` — `d0e9c8435ce296c1ba66533227bf45ac0db5c974` unchanged; prior interpretation inherited, not re-executed.
+- `RESEARCH_TEMPLATE.md` — `12df2bc6898190042e24993e36d0b9d9fade4e4e` unchanged; prior interpretation inherited, not re-executed.
+- `data/memories/20261229-cognitive-report.md` — `a7fc54610f0c4240229c99b50965734d54764ce3` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-29-a2-month-content-review.md` — `53d74757afbd0afaa0221753f0703a65563f51fe` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/RESEARCH_MAINTENANCE_HISTORY_INDEX.md` — `dd3399611225b3083fb5132d038cd1f0224ef34d` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-30-A1-reliability-observe.md` — `870725b67a6419abe8b57a934da3064e9f4133c9` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-30-A2-doctrine-orient.md` — `f85c9e0a2224f97aa3c7f99d40fb3f9e3f4a62c5` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-30.md` — `d60b5bcd9054bf4523d78c9497a8b232b5e8d09d` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-30-a1-source-content-review.md` — `9831f35a39fc04a8b6f95cf96cfff08982c06066` unchanged; prior interpretation inherited, not re-executed.
+- `data/memories/20261230-cognitive-report.md` — `4aac717ef81339b23b93af647f8d0db2a4384787` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-30-a2-month-content-review.md` — `2cfbc9261e8f094373324d06b4c1255c8ed1cd9a` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-30-d30-periodic-as-of.md` — `a8af6e2094e1a5b2f3c78e086d215d02a6f32bbf` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/audits/2026-12-25--2026-12-30.md` — `62903eba44db1b1201d97d035c33f1d97432e53c` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-31-A1-reliability-observe.md` — `b3359910e24525472af5a101b0af4a0b794cb09b` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-31-A2-doctrine-orient.md` — `be326d285cfc771362fbcf76388f4bbb963b834b` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/records/2026-12-31.md` — `d7d2ba9c79fcb3bb67212f3461e39ffe98e25a7c` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-31-a1-source-content-review.md` — `2c4bc64bd855864259a6a08f1d5630cde6096513` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-A5-drift-reflect.md` — `501918117167d51707bc11cd199615632c185a0d` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-12-A6-aegis-memorize.md` — `52484b837b88139d41953a8fb36f48006513b68b` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-W53-A3-discipline-decide.md` — `bb65572fcd23229f21e9450e3da900cd8077c2cc` unchanged; prior interpretation inherited, not re-executed.
+- `aegis-cortex/2026-W53-A4-protocol-act.md` — `3c5efd888c8c58e31d72d670a797d8035eaf4c51` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/special/2026-12-04-openai-codex-cloud-start-resume.md` — `7b84084d49eaf8e9e559ac04e115ad3b4434d3f7` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/special/2026-12-15-openai-private-skill-load.md` — `ce34360e5a516bb0c3d65e4cb9b0830b3330a2ca` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/special/2026-12-18-openai-delayed-event-delivery.md` — `b125bbebce4cb569c4a0e7fb97fddf5aaa17b820` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/special/2026-12-27-claude-cloud-session-file-custody.md` — `e1b62475c196ab71e37493d2583bd1c0a78ae316` unchanged; prior interpretation inherited, not re-executed.
+- `ballast/special/2026-12-30-github-runner-backfill-queue.md` — `b9f4d74f4d3633f1f4393ce3fceb91420405f759` unchanged; prior interpretation inherited, not re-executed.
+- `data/memories/20261231-cognitive-report.md` — `4eb2d13bf4560fb86ef8235fd1fd2ee0db9ce3d8` unchanged; prior interpretation inherited, not re-executed.
+- `historical-audits/2026-12/2026-12-31-a2-month-content-review.md` — `1ae3dfb5449e59a407ee1248b2e11bf45d7bc323` unchanged; prior interpretation inherited, not re-executed.
+
+## Remaining conditions
+
+- January OPEN under actual partial date, no natural-period finality or D-series. Historical source records unchanged. Keep unknown and unexecuted independent verification separate.
